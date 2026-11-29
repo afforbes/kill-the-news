@@ -1,34 +1,40 @@
 {
- "updated": "2026-11-29T10:54:39.377Z",
+ "updated": "2026-11-29T19:07:16.150Z",
  "headlines": [
   {
-   "text": "Israeli leadership rivals hold talks to break election deadlock",
+   "text": "Man charged with 16-year-old girl's murder",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Spaniards vote in general election with PM Sanchez in tight race",
+   "text": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+   "text": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
    "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
-   "source": "BBC",
-   "sev": 5,
+   "sev": 1,
    "good": false
   },
   {
@@ -38,9 +44,27 @@
    "good": false
   },
   {
-   "text": "The Beach Boys co-founder Mike Love dies aged 85",
+   "text": "Switzerland votes to ease strict arms export rules",
    "source": "BBC",
-   "sev": 3,
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Antonelli wins in Qatar despite offering victory to Russell",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
+   "source": "BBC",
+   "sev": 5,
    "good": false
   },
   {
@@ -56,67 +80,31 @@
    "good": false
   },
   {
-   "text": "The Christmas menu 2026 makeover - from picky bits to pistachio tiramisu",
+   "text": "The return of the vol-au-vent: Britain's biggest Christmas food trends",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "November to end with heavy rain but drought continues into winter for many",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "The Papers: 'Harry meets King' and 'Plea to vax kids'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Glampsite owner who tried to block neighbours from using driveway loses appeal",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Ministers consider new funding to support terror victims",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Binmen save man’s life after he accidentally cuts arm on tin",
+   "text": "More than 150,000 civil servants still chasing pensions a year after admin switch",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Friends were wary of me holidaying with my ex's former wife and kids - but our blended family works",
+   "text": "The Beach Boys co-founder Mike Love dies aged 85",
    "source": "BBC",
-   "sev": 1,
+   "sev": 3,
    "good": false
   },
   {
-   "text": "Fireball steals the show during Thanksgiving drone display",
+   "text": "England hold nerve to seal T20 series victory over Australia",
    "source": "BBC",
    "sev": 1,
-   "good": false
+   "good": true
   },
   {
-   "text": "The nail salon 'fully booked' with men for masculinity challenge",
+   "text": "Lego octopus believed to be from cargo spill 29 years ago found on beach",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -128,51 +116,45 @@
    "good": false
   },
   {
-   "text": "Arsenal v Man City: The title showdown that probably doesn't matter",
+   "text": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+   "text": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Pochettino's Man Utd in crisis after Brentford battering",
+   "text": "'I am here to win' - O'Sullivan targets ninth UK title",
    "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "From Nixon’s ping pong paddle to Obama’s BlackBerry – a history of the US presidency in 20 objects",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Are we in the middle of a crisis of relational intelligence?",
+   "source": "Guardian",
    "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Humbling defeat will help England's continued progress",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Derby day arrives as Liverpool find belief again with Iraola",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Longstaff scores twice as Leeds stay in hunt for Europe",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Ipswich and Villa extend winless runs with draw",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Gibbs-White scores twice as Forest beat struggling Chelsea",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -188,81 +170,57 @@
    "good": false
   },
   {
-   "text": "‘A goose is mostly fat wearing a bird costume’: Grace Dent’s Christmas dinner",
+   "text": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Oracy added to year 6 tests in changes to national curriculum in England",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Blind date: ‘When I saw her, my reaction was wow! Surely that can’t be my date?’",
+   "text": "Man charged with murder of 16-year-old girl in Newham, east London",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Channel 4’s decision to platform Huw Edwards ‘disappointing’, Lucy Powell says",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘I thought I could outsmart biology’: more and more women are freezing their eggs – but what happens next?",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+   "text": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
+   "text": "More than a fifth of Tory voters would back Labour to block Reform, poll finds",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Labour consider charging licence fee to Netflix viewers, reports say – UK politics live",
+   "text": "Arsenal 2-2 Manchester City: Premier League – live",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+   "text": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Help Neets into work or education to limit impact of shrinking population, experts say",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Beach Boys co-founder and singer Mike Love dies aged 85",
-   "source": "Guardian",
-   "sev": 3,
    "good": false
   },
   {
@@ -272,52 +230,52 @@
    "good": false
   },
   {
-   "text": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "‘I’m pleading with three governments to find my son. I beg them to hear my screams’: a mother’s search for her abducted child",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Watching Pretty Woman and Terminator 2 for the first time | The Close Up Culture Swap",
+   "text": "Are Britain’s railways becoming less safe?",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Musketeers, Mariah Carey and the Messiah: the hottest tickets to theatre, comedy, music and more around the UK this Christmas",
+   "text": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+   "text": "Francis Bourgeois looks back: ‘I did get some fairly crude advice from Jeremy Clarkson about presenting The Grand Tour’",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
+   "text": "Mike Love was hard to love – but his influence on the Beach Boys, from R&B to business sense, was undeniable",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "From stocking fillers to showstoppers: 19 gifts we’re loving right now – all on offer for Black Friday",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Since my sister took her own life, people won’t stop asking intrusive questions | Ask Annalisa Barbieri",
+   "text": "Placebo review – indie veterans roll back the years with spine-tingling ‘30th birthday party’",
    "source": "Guardian",
    "sev": 1,
    "good": true
+  },
+  {
+   "text": "Readers reply: is there any way in which ‘manifesting’ can achieve the desired effect?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "This is how we do it: ‘My husband was mean. Jessie tells me I’m beautiful a thousand times a day‘",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘Rugged mountain types swear by these’: 31 winter walking essentials",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "From The Slightest Touch to Bob Dylan: the week in rave reviews",
@@ -344,15 +302,21 @@
    "good": false
   },
   {
-   "text": "Australia v England: fourth men’s Twenty20 cricket international – live",
+   "text": "South Africa 34-40 France: Nations Championship rugby union final – live",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Everton v Liverpool: Premier League – live",
+   "text": "Kimi Antonelli wins 10th race of season at F1 Qatar GP after debris dashes Russell’s hopes",
    "source": "Guardian",
    "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah's 'integrity and decency'",
+   "source": "Mail",
+   "sev": 4,
    "good": false
   },
   {
@@ -383,12 +347,6 @@
    "text": "Granny 'Grinch' of Middlesbrough unmasked: Retired nurse accused of cutting family's Christmas lights says it's nonsense... and insists they went out when she crashed her mobility scooter into their wall",
    "source": "Mail",
    "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah's 'integrity and decency'",
-   "source": "Mail",
-   "sev": 4,
    "good": false
   },
   {
