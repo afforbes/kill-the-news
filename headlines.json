@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:14:17.917Z",
+ "updated": "2026-11-29T02:33:31.499Z",
  "headlines": [
   {
    "text": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
@@ -14,27 +14,51 @@
    "good": false
   },
   {
+   "text": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Argentina's bid to stop Falklands oil drilling rejected",
+   "text": "Pupils to learn financial literacy and how to spot misinformation",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "text": "Ministers consider new funding to support terror victims",
    "source": "BBC",
    "sev": 5,
    "good": false
   },
   {
-   "text": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+   "text": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
    "source": "BBC",
-   "sev": 3,
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The backlash over 'fake' assistance dogs",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -44,25 +68,19 @@
    "good": false
   },
   {
-   "text": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "text": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
    "source": "BBC",
    "sev": 5,
    "good": false
   },
   {
-   "text": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+   "text": "The Papers: 'Harry meets King' and 'Plea to vax kids'",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The AI-powered race to get GTA 6 onto PC before Rockstar",
+   "text": "November to end with heavy rain but drought continues into winter for many",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -74,37 +92,25 @@
    "good": false
   },
   {
-   "text": "More than 50 Labour MPs and peers call for new assisted dying legislation",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Jury directions on rape myths should always be given, new guidance for England and Wales says",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Flu cases are rising - should you get a vaccine now?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Man arrested on suspicion of murdering girl, 16",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Channel 4 executive defends Huw Edwards documentary",
+   "text": "I can't picture myself getting married as a disabled woman",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "More than 50 Labour MPs and peers call for new assisted dying legislation",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Argentina's bid to stop Falklands oil drilling rejected",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -140,12 +146,6 @@
    "good": false
   },
   {
-   "text": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Pochettino's Man Utd in crisis after Brentford battering",
    "source": "BBC",
    "sev": 3,
@@ -158,19 +158,19 @@
    "good": false
   },
   {
-   "text": "All Blacks take revenge on untidy England in Twickenham rain",
+   "text": "Difficult to be positive after Brentford loss - Pochettino",
    "source": "BBC",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "England's inability to switch attack tracks exposed by savvy All Blacks",
+   "source": "BBC",
+   "sev": 3,
    "good": false
   },
   {
    "text": "Russell beats champion Antonelli to Qatar pole",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -194,6 +194,12 @@
    "good": false
   },
   {
+   "text": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
    "text": "Why young people are having less sex, according to an ethicist, a matchmaker … and you",
    "source": "Guardian",
    "sev": 1,
@@ -209,12 +215,6 @@
    "text": "Sisters strike back: have women finally had enough of the caring burden?",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "‘Who asked that? You should be ashamed of yourself!’: Judi Dench answers questions from Ian McKellen, Lorraine Kelly, David Hare and more",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
@@ -248,28 +248,28 @@
    "good": false
   },
   {
+   "text": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "source": "Guardian",
+   "sev": 5,
+   "good": false
+  },
+  {
    "text": "School explosion in eastern Afghanistan kills 10 and wounds 110",
    "source": "Guardian",
    "sev": 6,
    "good": false
   },
   {
-   "text": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Magnitude 5 earthquake hits Los Angeles area",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+   "text": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
    "source": "Guardian",
    "sev": 1,
-   "good": false
+   "good": true
   },
   {
    "text": "‘Andy holds the pen’: will Burnham’s 10-year plan live up to the hype?",
@@ -308,6 +308,12 @@
    "good": false
   },
   {
+   "text": "‘Who asked that? You should be ashamed of yourself!’: Judi Dench answers questions from Ian McKellen, Lorraine Kelly, David Hare and more",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Breathable bedding, cosy cashmere and a best-buy toaster: your favourite Black Friday bargains",
    "source": "Guardian",
    "sev": 1,
@@ -338,27 +344,39 @@
    "good": false
   },
   {
-   "text": "Sititi and Roigard ensure All Blacks stop rot against England in Nations Championship",
+   "text": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘Everyone feels the pressure’: Pochettino admits relegation fears affecting United",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
+   "text": "Meat-and-potatoes England revert to dispiriting type with defeat against All Blacks | Andy Bull",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
+   "text": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Granny 'Grinch' of Middlesbrough unmasked: Retired nurse accused of cutting family's Christmas lights says it's nonsense... and insists they went out when she crashed her mobility scooter into their wall",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Female police officers should 'dress modestly' and not talk to Muslim men, as Nigel Farage says advice is 'proof of two-tier policing'",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah's 'integrity and decency'",
+   "source": "Mail",
+   "sev": 4,
    "good": false
   },
   {
@@ -440,27 +458,9 @@
    "good": false
   },
   {
-   "text": "Female police officers should 'dress modestly' and not talk to Muslim men, as Nigel Farage says advice is 'proof of two-tier policing'",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
    "text": "Dutch Hitler lookalike is sentenced for glorifying the Nazi leader as a 'world wonder without equal'",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah's 'integrity and decency'",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Granny 'Grinch' of Middlesbrough unmasked: Retired nurse accused of cutting family's Christmas lights says it's nonsense... and insists they went out when she crashed her mobility scooter into their wall",
-   "source": "Mail",
-   "sev": 3,
    "good": false
   },
   {
