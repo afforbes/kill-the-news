@@ -1,16 +1,28 @@
 {
- "updated": "2026-11-29T19:07:16.150Z",
+ "updated": "2026-11-30T01:34:14.859Z",
  "headlines": [
+  {
+   "text": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "DWP deploys extra staff with services still offline after cyber attack",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
   {
    "text": "Man charged with 16-year-old girl's murder",
    "source": "BBC",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-   "source": "BBC",
-   "sev": 2,
    "good": false
   },
   {
@@ -20,7 +32,73 @@
    "good": false
   },
   {
-   "text": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
+   "text": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "NHS blood test could help solve thousands of mystery cancer cases",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Samaritans boss rejects calls to halt closures despite row with volunteers",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Harry Styles fan injured after falling from balcony at concert",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "What's a tax code? And why you should check yours",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "France beat Springboks to win Nations Championship in all-time classic",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "The return of the vol-au-vent: Britain's biggest Christmas food trends",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -32,81 +110,33 @@
    "good": false
   },
   {
+   "text": "New deadlines for landlords on serious social housing risks",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Actor and comedian Rosie O'Donnell 'in shock' after Russell Brand guilty verdict",
+   "text": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
    "source": "BBC",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Switzerland votes to ease strict arms export rules",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Antonelli wins in Qatar despite offering victory to Russell",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The backlash over 'fake' assistance dogs",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The return of the vol-au-vent: Britain's biggest Christmas food trends",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "More than 150,000 civil servants still chasing pensions a year after admin switch",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The Beach Boys co-founder Mike Love dies aged 85",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "England hold nerve to seal T20 series victory over Australia",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Lego octopus believed to be from cargo spill 29 years ago found on beach",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -116,27 +146,57 @@
    "good": false
   },
   {
-   "text": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+   "text": "Arsenal not at their best - but do they have realistic title rivals?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
+   "text": "Arsenal and Man City play out controversy-filled draw",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "'I am here to win' - O'Sullivan targets ninth UK title",
+   "text": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
    "source": "BBC",
    "sev": 1,
-   "good": true
+   "good": false
+  },
+  {
+   "text": "Has Scotland got another three-team title race on its hands?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Heal with the Princess of Wales review – Meghan and Harry must be absolutely wailing and weeping at this",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Triumph of the right in Spain will send shockwaves across Europe",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Are we in the middle of a crisis of relational intelligence?",
+   "source": "Guardian",
+   "sev": 3,
    "good": false
   },
   {
@@ -152,39 +212,21 @@
    "good": false
   },
   {
-   "text": "Are we in the middle of a crisis of relational intelligence?",
+   "text": "Spain’s rightwing parties win majority, ending Sánchez era",
    "source": "Guardian",
-   "sev": 3,
-   "good": false
+   "sev": 1,
+   "good": true
   },
   {
-   "text": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+   "text": "Children as young as five to learn digital skills in national curriculum revamp in England",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Spain’s bellwether election will have big repercussions – for Europe and the world",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Oracy added to year 6 tests in changes to national curriculum in England",
+   "text": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Man charged with murder of 16-year-old girl in Newham, east London",
-   "source": "Guardian",
-   "sev": 4,
    "good": false
   },
   {
@@ -194,9 +236,9 @@
    "good": false
   },
   {
-   "text": "Channel 4’s decision to platform Huw Edwards ‘disappointing’, Lucy Powell says",
+   "text": "Man charged with murder of 16-year-old girl in Newham, east London",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 4,
    "good": false
   },
   {
@@ -212,19 +254,13 @@
    "good": false
   },
   {
-   "text": "Arsenal 2-2 Manchester City: Premier League – live",
+   "text": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 5,
    "good": false
   },
   {
    "text": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "How did Cop31 go so wrong? Fossil fuels and global north ‘hypocrisy’ are just the start of it",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -242,13 +278,7 @@
    "good": false
   },
   {
-   "text": "Francis Bourgeois looks back: ‘I did get some fairly crude advice from Jeremy Clarkson about presenting The Grand Tour’",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Mike Love was hard to love – but his influence on the Beach Boys, from R&B to business sense, was undeniable",
+   "text": "Don’t Forget About Me: The Disappearance of Amy Fitzpatrick review – there just aren’t enough facts in this trashy true-crime show",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -260,7 +290,7 @@
    "good": true
   },
   {
-   "text": "Readers reply: is there any way in which ‘manifesting’ can achieve the desired effect?",
+   "text": "Mike Love was hard to love – but his influence on the Beach Boys, from R&B to business sense, was undeniable",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -302,13 +332,25 @@
    "good": false
   },
   {
-   "text": "South Africa 34-40 France: Nations Championship rugby union final – live",
+   "text": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Kimi Antonelli wins 10th race of season at F1 Qatar GP after debris dashes Russell’s hopes",
+   "text": "France score last-gasp try to stun South Africa and win Nations Championship",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Maddison scores direct from a corner as Tottenham win at 10-man Sunderland",
    "source": "Guardian",
    "sev": 1,
    "good": true
