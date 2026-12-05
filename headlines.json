@@ -1,8 +1,20 @@
 {
- "updated": "2026-12-05T08:56:23.080Z",
+ "updated": "2026-12-05T17:53:53.234Z",
  "headlines": [
   {
+   "text": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
    "text": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Man Utd game goes ahead after fan protest blocked team bus",
    "source": "BBC",
    "sev": 2,
    "good": false
@@ -14,21 +26,69 @@
    "good": false
   },
   {
-   "text": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "text": "Three foreigners among eight killed in militant attack on Pakistan mine",
    "source": "BBC",
    "sev": 6,
    "good": false
   },
   {
-   "text": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+   "text": "After the Burnham bounce, is this week the government's first wobble?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
    "source": "BBC",
    "sev": 3,
+   "good": false
+  },
+  {
+   "text": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Girl who died crossing Channel was 11 and Turkish",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Trump renames California forest after film star John Wayne",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -44,99 +104,27 @@
    "good": false
   },
   {
-   "text": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+   "text": "Trump given ‘magnificent’ rug with his face on it",
    "source": "BBC",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Warren Buffett made billions - here's what you can learn from his approach to money",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Hugh Jackman's Norwich City investment: how he fell for an unfashionable club",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Mayor Luke Campbell quits Reform UK",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The Papers: 'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Woman claims £12m lottery prize six months after ticket thrown in bin",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Trump posthumously pardons jazz legend Billie Holiday",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Ebony was living her best life at an Alex Warren concert - the next minute she was gone",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The teenagers campaigning for a GCSE in Romanian",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
    "text": "Postcard finally arrives 37 years after being sent",
    "source": "BBC",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Sober man's mince pie bite sparks label appeal",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Squishies seized as parents warned about safety fears",
+   "source": "BBC",
+   "sev": 2,
    "good": false
   },
   {
@@ -158,28 +146,22 @@
    "good": false
   },
   {
-   "text": "From Anfield to Harvard: Origi on Liverpool and life after football",
+   "text": "Lethargic Liverpool struggle to maintain Iraola intensity",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Trump overcomes O'Sullivan to reach UK semi-finals",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Biting row in heavyweight bout before McKenna defends title",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Bristol hold off Bath to clinch impressive win",
-   "source": "BBC",
+   "text": "The best books of 2026",
+   "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
+  },
+  {
+   "text": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
@@ -188,9 +170,9 @@
    "good": false
   },
   {
-   "text": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+   "text": "Men like Huw Edwards click on sexual images of children and enable a world of degradation. They should know what that’s like | Margaret Simons",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
@@ -200,99 +182,81 @@
    "good": false
   },
   {
-   "text": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+   "text": "The Trip to the Northern Lights: perfect TV for the achingly sad middle-aged man",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Who killed Robert Boulin? Nearly 50 years on, family of French minister hopes to find out",
+   "text": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
    "source": "Guardian",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
+   "text": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "British people are ‘ready to talk’ about closer EU ties, says Louise Haigh",
+   "text": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
+   "text": "‘Exception not the rule’: criminal lawyers defend their record amid scrutiny of ‘rape myths’ in court",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "Smoking cannabis probably causes cancer, says World Health Organization",
+   "text": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "China’s electric vehicle price war is coming to Britain, Geely boss says",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "FT journalists escalate row over order to return to office four days a week",
+   "text": "Manchester United face Coventry after protest delay; Aston Villa 3-3 Crystal Palace: football - live",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "New York City chef dies after being beaten by teens in subway station",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "‘Where truth and justice matter’: Manchester council acknowledges how enslavement shaped city",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Donald Trump posthumously pardons jazz great Billie Holiday",
+   "text": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘A flood without rain?’: A Nepal survivor on the ’tsunami’ that swept her home and livelihood away",
+   "text": "‘I used to put my kids in the car’: the problems faced by female delivery drivers",
    "source": "Guardian",
-   "sev": 5,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+   "text": "Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "‘We can’t live in perpetual fear’: sorrow and resilience in Sydney’s Jewish community a year on from the Bondi massacre",
+   "source": "Guardian",
+   "sev": 4,
    "good": false
   },
   {
@@ -302,31 +266,25 @@
    "good": false
   },
   {
-   "text": "The Trip to the Northern Lights: perfect TV for the achingly sad middle-aged man",
+   "text": "Snacky Christmas: the best foodie stocking fillers for 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Tim Dowling: you say pergola, I say … I’ll never say that word out loud",
+   "text": "A mysterious children’s book convinced me to become a novelist – but I have never been able to track it down",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The disappearance of Agatha Christie – archive, 1926",
+   "text": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The Guide #272: Inside Nan Goldin’s visceral, emotionally-charged new exhibition",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Snowed-in solitude in Finnish Lapland: we had a cabin on our very own island",
+   "text": "Erin O’Connor: ‘My celebrity crush? It’s between Snape from Harry Potter and Jessica Lange’",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -356,7 +314,19 @@
    "good": false
   },
   {
-   "text": "Pochettino faces ‘must-win’ Manchester United clash: Premier League buildup – matchday live",
+   "text": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Manchester United’s Premier League match against Coventry delayed by protest",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
    "source": "Guardian",
    "sev": 1,
    "good": true
