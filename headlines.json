@@ -1,14 +1,8 @@
 {
- "updated": "2026-12-04T17:51:51.160Z",
+ "updated": "2026-12-05T00:50:30.934Z",
  "headlines": [
   {
    "text": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
    "source": "BBC",
    "sev": 3,
    "good": false
@@ -32,21 +26,21 @@
    "good": false
   },
   {
-   "text": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+   "text": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
    "source": "BBC",
-   "sev": 2,
+   "sev": 3,
    "good": false
   },
   {
-   "text": "Watch: Packages stolen from doorways tracked by BBC",
+   "text": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "source": "BBC",
    "sev": 1,
-   "good": false
+   "good": true
   },
   {
-   "text": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "text": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
@@ -56,19 +50,25 @@
    "good": false
   },
   {
+   "text": "Trump posthumously pardons jazz legend Billie Holiday",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Why is the US concerned about the TV licence fee?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Girl dies after Channel small boat crossing attempt",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Chancellor confirms £1.2bn miners' pension cash move",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Celine Dion announces first UK concerts in eight years",
+   "text": "Woman claims £12m lottery prize six months after ticket thrown in bin",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -80,7 +80,7 @@
    "good": false
   },
   {
-   "text": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+   "text": "Dior Dublin show is 'not a cliché', says Jonathan Anderson",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -92,15 +92,15 @@
    "good": false
   },
   {
-   "text": "Weekly quiz: Who gave Trump a rug with his face woven into it?",
+   "text": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The Taliban didn't ban the use of women's names - but it's complicated",
+   "text": "Weekly quiz: Who gave Trump a rug with his face woven into it?",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
@@ -116,43 +116,43 @@
    "good": false
   },
   {
+   "text": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Mayor Luke Campbell quits Reform UK",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Number of places for each country under UK-EU youth travel scheme revealed",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Britannia Hotels admits safety breaches after woman killed by falling wardrobe",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Thousand-carat diamond to tour world before being split and sold off",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Second US judge blocks Trump's plan to build giant arch",
+   "text": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Man charged with 110 online child abuse offences",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "British foosball champion held by US immigration",
+   "text": "Number of places for each country under UK-EU youth travel scheme revealed",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -182,7 +182,7 @@
    "good": false
   },
   {
-   "text": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+   "text": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -200,19 +200,19 @@
    "good": false
   },
   {
-   "text": "Why do we still yearn for Pride and Prejudice’s Mr Darcy? Because he can’t swipe left | Nadia Khomami",
+   "text": "‘There will be sex!’ Doctor Foster returns for a final dose of toxic love, dirty dinner parties and slutdrops",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Ian McKellen fell off a stage two years ago. It could have ended his career – but has been turned into something astonishing",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘A non-negotiable’: 30 kitchen gadgets top chefs swear by",
+   "text": "‘We must have been so off our tits!’ How history’s hippest Christmas album ended up a flop – except for one eternal classic",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -224,51 +224,51 @@
    "good": false
   },
   {
-   "text": "Student obsessed with TV’s Dexter jailed for murder of young woman",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Joshua Kerry pleads not guilty to murder of former minister Ann Widdecombe",
-   "source": "Guardian",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "BBC chief says future in ‘genuine jeopardy’ as US wades into funding row",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Israel’s Eisenkot races to form government before Sunday deadline",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Parents of British table football champion fear for his safety after ‘harrowing’ ICE arrest",
+   "text": "Smoking cannabis probably causes cancer, says World Health Organization",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Girl dies after incident on small boat trying to cross Channel",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "US F-16 fighter jet crashes near strait of Hormuz, US official says",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Rivals recreates Wham!’s Last Christmas, complete with longing looks",
+   "text": "John Bolton sentenced to six months in prison for mishandling classified information",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 3,
    "good": false
   },
   {
-   "text": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+   "text": "Cliff Richard becomes oldest man to have a UK No 1 album: ‘I’m definitely not stopping here’",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
@@ -278,15 +278,15 @@
    "good": false
   },
   {
-   "text": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+   "text": "Sexless and shy: why Pride and Prejudice reboot will divide viewers - The Latest",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "What has gone wrong at UK social housing specialist Vistry Group?",
+   "text": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
@@ -296,9 +296,15 @@
    "good": false
   },
   {
-   "text": "‘There will be sex!’ Doctor Foster returns for a final dose of toxic love, dirty dinner parties and slutdrops",
+   "text": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Rivals recreates Wham!’s Last Christmas, complete with longing looks",
+   "source": "Guardian",
+   "sev": 1,
    "good": false
   },
   {
@@ -320,27 +326,9 @@
    "good": false
   },
   {
-   "text": "Michael Caine’s swaggering style made him as memorable off-screen as on it",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Yotam Ottolenghi gets into the Christmas spirit – plus two exclusive festive recipes",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "From olive oil to prints: 25 Christmas gifts so good we buy them on repeat",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Trump faces the Epstein files … again | Politics Weekly America",
-   "source": "Guardian",
-   "sev": 2,
    "good": false
   },
   {
@@ -356,7 +344,19 @@
    "good": false
   },
   {
+   "text": "Why do we still yearn for Pride and Prejudice’s Mr Darcy? Because he can’t swipe left | Nadia Khomami",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "France’s anti-establishment fervour is showing as wild-card entrants spice up the presidential race | Paul Taylor",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -365,6 +365,18 @@
    "text": "French riot police 'forcibly remove journalists from beach while allowing dozens of migrants to board small boats bound for Britain'",
    "source": "Mail",
    "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Why Harry didn't get his guards back: As sources close to the prince hint at conspiracy to force the Sussexes out, royal security expert says he'll only get what he wants if he stops fighting and becomes a full-time working royal once more",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show - as he is jailed for life",
+   "source": "Mail",
+   "sev": 5,
    "good": false
   },
   {
@@ -383,12 +395,6 @@
    "text": "UK and Norway to form 'joint navy' to fend off Russian submarines as Putin targets North Atlantic undersea cables",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show - as he is jailed for life",
-   "source": "Mail",
-   "sev": 5,
    "good": false
   },
   {
@@ -453,12 +459,6 @@
   },
   {
    "text": "Huw Edwards raked in at least £125,000 from lucrative sidelines in final two years at BBC - even while sex allegations were being investigated",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Why Harry didn't get his guards back: As sources close to the prince hint at conspiracy to force the Sussexes out, royal security expert says he'll only get what he wants if he stops fighting and becomes a full-time working royal once more",
    "source": "Mail",
    "sev": 1,
    "good": false
