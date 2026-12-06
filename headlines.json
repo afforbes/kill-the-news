@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-06T16:32:48.958Z",
+ "updated": "2026-12-06T22:53:35.697Z",
  "headlines": [
+  {
+   "text": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
   {
    "text": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
    "source": "BBC",
@@ -26,13 +32,49 @@
    "good": false
   },
   {
+   "text": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
    "text": "One year on from Bondi Beach shooting, Australia remembers",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
+   "text": "Body of missing child found in pond, say police",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Gambian president wins third term in tight election",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
    "text": "I let an AI agent organise my life and it became weirdly protective of me",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The games that made 2026 and the ones you might have missed",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -42,12 +84,6 @@
    "source": "BBC",
    "sev": 1,
    "good": true
-  },
-  {
-   "text": "The games that made 2026 and the ones you might have missed",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
   },
   {
    "text": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -62,19 +98,13 @@
    "good": false
   },
   {
-   "text": "Why 'housefishing' is making it harder for renters in New York to find a home",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Burnham's meetings with Man City to be published 'shortly', minister says",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "text": "Iran says women can ride motorcycles - but only if they wear a hijab",
    "source": "BBC",
    "sev": 2,
    "good": false
@@ -86,39 +116,27 @@
    "good": false
   },
   {
-   "text": "Chicago Med star Marlyne Barrett dies aged 48",
+   "text": "Hamas military chief killed in overnight Gaza strike",
    "source": "BBC",
-   "sev": 3,
+   "sev": 5,
    "good": false
   },
   {
-   "text": "Man Utd co-chair Glazer says he doesn't blame fans for frustration after protests",
+   "text": "Dozens killed in attacks in Nigerian plateau, local group says",
+   "source": "BBC",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "The Christmas couple spreading joy to others as they remember their own loss",
+   "text": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
    "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Your go-to hangover food could be making you feel worse - four swaps to try instead",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Watch: World's largest wildlife crossing opens in California",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Chinese cuisine gains Unesco cultural heritage status",
-   "source": "BBC",
-   "sev": 1,
+   "sev": 4,
    "good": false
   },
   {
@@ -140,16 +158,34 @@
    "good": false
   },
   {
-   "text": "Trump takes control of UK Championship final against Wu",
+   "text": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Trump defeats Wu to claim third UK title",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Emotional Verstappen passes Piastri for thrilling win",
+   "text": "Extraordinary era is over - but Arsenal set pace in throwback season",
    "source": "BBC",
    "sev": 1,
-   "good": true
+   "good": false
+  },
+  {
+   "text": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "At 69, I’m exactly the age at which my mother, father and brother all died. Is death snapping at my heels?",
@@ -164,13 +200,13 @@
    "good": false
   },
   {
-   "text": "‘I was hallucinating. I’d live on antibiotics’: the awful reality of tonsillitis",
+   "text": "Strike: The Running Grave review – will this bloated drag never end?",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Breaking point: fans were pushed to limit by Manchester United hierarchy’s contempt | Dominic Booth",
+   "text": "‘I was hallucinating. I’d live on antibiotics’: the awful reality of tonsillitis",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -182,7 +218,13 @@
    "good": false
   },
   {
-   "text": "‘You choose a side – darkness or light’: the Russian exile making missiles for Ukraine",
+   "text": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
    "source": "Guardian",
    "sev": 4,
    "good": false
@@ -194,40 +236,34 @@
    "good": false
   },
   {
-   "text": "UK business secretary rejects calls for new law to regulate AI",
+   "text": "Burnham to make decision on BBC funding within days, sources say",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+   "text": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+   "text": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Police advise pro-Palestine protester in Cornwall to add full stop to sign to avoid arrest",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Targeted ‘neighbourhood recovery teams’ in England would stop billions in waste, report says",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Tottenham v Arsenal: Premier League – live",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
+   "good": true
   },
   {
    "text": "Father of man who died from apricot kernel poisoning calls for ban in UK",
@@ -236,9 +272,9 @@
    "good": false
   },
   {
-   "text": "Mariella Frostrup denies racism claims after I’m A Celebrity row",
+   "text": "‘You choose a side – darkness or light’: the Russian exile making missiles for Ukraine",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 4,
    "good": false
   },
   {
@@ -254,7 +290,7 @@
    "good": false
   },
   {
-   "text": "Key players: from Behemoth! to Wicker the new wave of composers making films sound bigger and better than ever",
+   "text": "Key players: from Behemoth! to Wicker, the new wave of composers making films sound bigger and better than ever",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -266,19 +302,13 @@
    "good": false
   },
   {
+   "text": "Our Scottish Hotel review – I want to marry Andy Murray’s general manager",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Tom Gauld on poetic vision – cartoon",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘I’d happily wear it to the pub’: the best men’s skirts for unleashing your inner Harry Styles",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Dining across the divide: ‘We disagreed about Scottish independence. If you’re married to a larger partner you end up playing second fiddle’",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -314,10 +344,16 @@
    "good": false
   },
   {
-   "text": "Max Verstappen hauls his way back to win thrilling Abu Dhabi GP in final race of the season",
+   "text": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
    "text": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
@@ -326,8 +362,20 @@
    "good": false
   },
   {
-   "text": "Fulham come from behind twice for battling point as boos ring out at Everton",
-   "source": "Guardian",
+   "text": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Brits told to check cash stockpiled amid AI bank attack warnings is covered by home insurance after £700m withdrawn since October",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Angela Rayner 'defies' her own advice on single-sex spaces after staff told not to challenge biological males using female facilities",
+   "source": "Mail",
    "sev": 1,
    "good": false
   },
@@ -335,12 +383,6 @@
    "text": "A firing squad of 13... one for each comrade: Soldiers - including one woman - who volunteered to avenge Islamist's massacre of their army colleagues, TOM LEONARD reports",
    "source": "Mail",
    "sev": 3,
-   "good": false
-  },
-  {
-   "text": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
-   "source": "Mail",
-   "sev": 2,
    "good": false
   },
   {
@@ -458,21 +500,9 @@
    "good": false
   },
   {
-   "text": "Brits told to check cash stockpiled amid AI bank attack warnings is covered by home insurance after £700m withdrawn since October",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
    "text": "Bah humbug! Ghosts in Dickens' Christmas Carol 'problematise non-normative bodies'",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Angela Rayner 'defies' her own advice on single-sex spaces after staff told not to challenge biological males using female facilities",
-   "source": "Mail",
-   "sev": 1,
    "good": false
   },
   {
