@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-10T22:23:24.253Z",
+ "updated": "2026-12-11T11:44:50.103Z",
  "headlines": [
   {
-   "text": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "text": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
    "source": "BBC",
    "sev": 2,
    "good": false
@@ -14,13 +32,55 @@
    "good": false
   },
   {
-   "text": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+   "text": "Professional footballers face double the risk of motor neurone disease, long-term study finds",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Fury v Joshua superfight sees all-night trains and extra police as city prepares",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "UK life expectancy at highest-ever level but north-south divide widens",
+   "text": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Internet-famous monkey Punch dies aged one",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "What Fury-AJ superfight tells us about future of boxing",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Chris Mason: Five big moments for PM before Christmas break",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "I was in excruciating pain for years but doctors asked if it was all in my head",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -32,129 +92,63 @@
    "good": false
   },
   {
-   "text": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "text": "'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Don McLean, singer of American Pie, dies at 81",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Police investigating drugging and sexual assault of 18 women in Scotland",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast",
+   "text": "Should you always go to work socials?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+   "text": "Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "See if you can solve the GCHQ Christmas card challenge",
+   "text": "School spent £10k on mentors trained in Apprentice star's unproven technique",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Is it safe for teens to lift weights? What the evidence says",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "President Trump is now an FBI Special Agent - but what does that mean?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "How much crime is there on the New York City subway?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Flu cases in hospital hit record high as NHS warns of tough winter",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "£12m lotto winner furious with mum after winning ticket thrown in the bin",
+   "text": "UK economy stalls in October but overall growth robust",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Boy fell to death in \"tragic accident\" after dad's window mistake, coroner rules",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Construction jobs shielded as visa rules tightened further",
+   "text": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Canada has been quietly building its own foreign spy service, Mark Carney says",
+   "text": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Is a white Christmas forecast for the UK this year?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Burnham insists Man City records will show he acted 'in the right way'",
+   "text": "Eamonn Holmes death like losing a member of my family, says Hunniford",
    "source": "BBC",
-   "sev": 1,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+   "source": "BBC",
+   "sev": 3,
    "good": false
   },
   {
@@ -164,127 +158,37 @@
    "good": false
   },
   {
-   "text": "Deadly Drinks: Who Killed Greta & Arno?",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Fired-up Fury refuses to shake Joshua's hand at weigh-in",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "McLaren to use new footage in £7.7m appeal",
+   "text": "Watch the 20-year-old festive classic on BBC iPlayer now",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘A pretentious verdict that will leave many puzzled and unengaged’: our critic on the Turner prize winner",
+   "text": "Poppy Jay explores the appeal of being a tradwife",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "207? 77? 42? Calculating how many points Man City could be deducted",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "When the world stopped for Cardiff's first Battle of Britain",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Full marks to Burnham: at least he's brave enough to tackle the crises other PMs preferred to forget | Polly Toynbee",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "There is only one way to save the BBC – and Andy Burnham has got it wrong",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Sometimes Labour follows Reform’s playbook on migration. My cartoons help me highlight that | Samuel Ojo",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘I refuse to feel bad about my OBE’: DJ Carl Cox on his scaffolder days, staying punk – and drag racing at 250mph",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Comedy wildlife photography awards 2026 – in pictures",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Eamonn Holmes, breakfast TV host, dies aged 67",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Man who stabbed Salman Rushdie will serve extra 10 years in federal prison",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Iran’s shadow soldiers: the secret network behind Europe terror plots - The Latest",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Flu, Covid or a mystery virus? Why is everyone ill? - video",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Who is Vincent Bolloré, the billionaire who got slapped? | Explainer",
+   "text": "The 100 best female footballers in the world 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -296,68 +200,260 @@
    "good": false
   },
   {
-   "text": "The 50 best albums of 2026",
+   "text": "Experience: I was fed up with delayed trains – so created a game to bet on them",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "As shots rang out, Banjo wanted to run. Instead he took the Bondi pictures seared into Australia’s memory",
+   "text": "The 50 best UK films of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Melissa McCarthy's JonBenét Ramsey drama and is Katseye falling apart? | The Close Up",
+   "text": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The first time I was told to take off my headscarf, I saw how people feel about Muslim women",
+   "text": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Cost of Palantir’s NHS data contract triples to £570m",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "UK economy stalled in October as consumers faced higher energy costs",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Burnham expected to be drawn into battle over new UN secretary general",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "What we learn about violence by listening to the soldiers of NAZA | Jacqueline Rose",
+   "text": "Heat pump grant scheme in England and Wales may run out of money, industry warns",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "This is truly the people’s revenge dress – and it should be preserved for the nation | Coco Khan",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Andy Burnham wants the BBC fully funded and thriving. So this is the speech he should make| Pat Younge",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "AOC is out. So who will represent progressives in 2028? | Panel",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "I’m in New York to say this: ignore the US trolls spreading lies about London | Sadiq Khan",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "I look at the changes in my face and I wonder: has time done this, or four winters of war? | Diana Berg",
+   "text": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Listening to Spotify Wrapped is excruciating. Here’s why I’ll do it anyway | Dave Schilling",
+   "text": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
    "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Guardian’s Anna Isaac named British journalist of the year",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Feuds, fault-lines and crumbling firewalls: a guide to Europe’s advancing far right",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "‘The strings are so relaxing when you’re peeling sprouts’: what do your favourite musicians listen to at Christmas?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Timberlake review – you end up really hoping the scandalised pop star is OK",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The 50 best TV shows of 2026",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The best gins for G&Ts, martinis and negronis, from our taste test of 75",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Friedrich Merz laments the AfD’s shocking victory in Germany – but his party enabled it | Jörg Lau",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "My father, George Orwell, knew how to defeat misinformation. Of course young people should study his work | Richard Blair",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Don McLean’s American Pie is a song so big that it’ll never die | Jesse Hassenger",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Lewis Hamilton’s collision course with Elon Musk sets a much-needed example for us | Emma John",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The key for Democrats in 2028: respect working-class priorities | Joan Williams and Jared Abbott",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'His body just couldn't take it any more': Eamonn's inner circle tell KATIE HIND the devastating story of TV legend's last days, 'helpless' reaction of girlfriend banned from his bedside and Ruth Langsford's tribute",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Don McLean dead at 81: American Pie hitmaker held historic half-century record that was broken by Taylor Swift",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "YouTube clip that's raising even more questions about Burnham and Manchester City as No10 faces growing pressure to release the full dossier now",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "AI could soon target Britons 'one by one', MPs are warned",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Russell Brand's ex-assistant claims she was assaulted by the '6ft 3in toddler' - as rapist rambles about 'good versus evil' in newly released video",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Celebrations in the streets of Tel Aviv as Eisenkot takes power as Israeli PM after ousting Netanyahu",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Detectives make 'significant breakthrough' in case of Met police officer stabbed to death in Covent Garden 35 years ago after finding DNA of suspected killer",
+   "source": "Mail",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Prince Harry's former wildlife charity African Parks condemned in new report after human rights abuses by rangers - previously exposed by the Mail",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Eamonn Holmes' heartbreaking decline: Presenter was unable to 'walk or look after himself' after a string of health setbacks - before suffering a stroke that left him hospitalised for months ahead of his death aged 67",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Rochdale Asian grooming gang including 'ringleader' married father-of-five convicted of raping three young girls",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Judge's praise for parents of teen who murdered Lilly Jones, 14 - after they courageously gave evidence against their own son to secure his conviction",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "BBC doesn't back our boys: SAS chiefs send unprecedented letter accusing Beeb of 'clear lack of impartiality' on Afghanistan & Northern Ireland",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "ALEX BRUMMER: My family's savings are with Hargreaves Lansdown and now I no longer trust them to keep our money safe",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'Controlling' boyfriend who drove his girlfriend to try to take her own life could be freed as early as next year",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Do YOU live in a scam hotspot? Check our interactive map to see how every area compares",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Passports of royals and ex-PMs hacked: Tech expert reveals gaping holes he found in border systems",
+   "source": "Mail",
    "sev": 1,
    "good": false
   },
@@ -368,178 +464,82 @@
    "good": false
   },
   {
-   "text": "Thomas Markle's daughter Samantha reveals how he cut his court-ordered ankle monitor off in a 'life-or-death panic'…and claims jailers are 'playing roulette with his life' as he's moved cross-country",
+   "text": "Mark Wahlberg linked to staggering $59.5 million deal for James Bond-inspired Florida mega mansion",
    "source": "Mail",
-   "sev": 4,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "More people in hospital with flu than EVER before - cases surge another 50% in a week amid fears of 'mystery virus' explosion",
+   "text": "Monopoly is most banned Christmas Day game, with a third of households ditching it over family bust-ups",
    "source": "Mail",
-   "sev": 4,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Banker 'launched savage knife attack on homeless man' who spoke to his wife after couple dined at Mayfair restaurant",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Newlywed Sile was looking forward to starting a family with her husband... then he started vaping, stealing wine and acting like a child. A devastating dementia diagnosis at 39 shattered their whole future",
+   "text": "Revealed: How Eamonn Holmes's sudden death could trigger an ugly family war over his £5million fortune",
    "source": "Mail",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Revealed: Killer mum who let her daughter, three, die in a flea-infested bed crawling with insects now runs boutique hair salon",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "BBC threaten boxing fans they MUST have a TV licence to watch Tyson Fury vs Anthony Joshua live on Netflix in social media warnings - as Andy Burnham weighs up a household levy",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Moment rapist smirks as he's arrested after he and friend filmed themselves on Snapchat attacking woman in her own home - as pair are jailed for a total of 15 years",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Trump launches scathing attack on boy, 13, accused of murdering chef on subway: 'Sick kid'",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "OBITUARY: Eamonn Holmes was the alpha male of morning television. His career was defined by the women in his life, but he enjoyed an easy relationship with few of them...",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Meghan's high fashion lunch summit in Rome: Duchess met with former Balenciaga creative director during her glamorous weekend away - after 'inviting herself' to his Paris show",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Andy Burnham's top aide in Commons security blunder as he's seen entering his phone's passcode during PMQs",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Inside the 'slaughterhouse' hospital where 19 died: Horrific bleeding during operations, accusations of 'murder' and surgeons fighting and on drugs... but scandal of 'Britain's worst hospital' doesn't stop there. Special report by GAVIN MADELEY",
-   "source": "Mail",
-   "sev": 6,
-   "good": false
-  },
-  {
-   "text": "Victoria Beckham's £94,000 date night look: Style mogul teams £92,000 Hermès clutch with dress, heels and sunglasses from her own collection as she leaves members' club with David",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Shabana Mahmood bans all Eritreans from visiting Britain after east African country failed to co-operate in deportation of thousands of small boat migrants",
+   "text": "Now Tesco customers details are stolen in cyber attack - just a day after Hargreaves Lansdown hit",
    "source": "Mail",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Prince Harry is spotted in central London just 500 yards away from King's Clarence House residence - days after he revealed how he wants 'peace and reconciliation' with his family",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Police are pictured outside GK Barry's Surrey home she shared with ex Ella Rutherford days after their bitter split over 'evil' social media",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Revealed: Britain's richest woman Bet365 boss Denise Coates is mystery buyer of £240m Florida beachfront estate that's home to one of America's most expensive mansions",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Britain could be paralysed by an AI cyber-attack in just seven MINUTES, Ministry of Defence's new technology chief warns",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "As Burnham suggests homeless people sleep in chairs to get them off the street, the other unusual solutions to end rough sleeping - including controversial shipping container 'shanty towns' that turned into 'hell on earth'",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Kash Patel's flight to Moscow revealed as details of secret summit with Putin's spy chief emerge",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Andy Burnham's dealings with Manchester City's Emirati owners create diplomatic headache for Britain",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Supernanny Jo Frost hits out at Nicky Hilton for criticising her nanny's lobster lunch choice amid viral drama",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Forget Spain! As temperatures and cost of living continue to rise on the Costa del Sol, here are the expert-approved alternative expat destinations - from the budget Balkans to reasonable Portugal",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "'We have to be ready for war': Military intelligence chief warns UK - and says Britain must be ready to use homing pigeons to combat Putin cyberattack blackouts",
-   "source": "Mail",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "We're not going anywhere! 'Jono' the clown bulldozes wildlife haven to build 'eyesore' caravan site for his family of circus performers - and ignores orders to leave",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Moment 'homophobic' killer, 19, hugs gay man after 'tricking' him back to hotel before pushing him in marina and leaving him to drown",
+   "text": "New York magazine blasted over clumsy woke article on Asian chef's subway murder that saw reporter declare black people 'lower in the racial hierarchy'",
    "source": "Mail",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Princess Diana's iconic 'revenge dress' sells for $7.2m at NYC auction - far above $300,000 estimate - as world waits to learn whether Kim Kardashian has bought it",
+   "text": "Thomas Markle pleads not guilty to child porn charges after abhorrent images found inside Los Angeles storage unit",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Northern Lights Photographer of the Year images are revealed - and they're out of this world",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "He loves tax so much he wants to put a tax on a tax! Burnham won't rule out adding BBC licence fee to council tax - as councils warn it won't work",
+   "text": "Is my water bottle poisoning me? Amid reports that Labour is planning to introduce a 'latte levy' to encourage the use of reusable cups, scientists reveal how they often harbour dangerous mould and bacteria",
    "source": "Mail",
-   "sev": 3,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "So giving friends frights IS always funny! Comedy Wildlife Awards winners are revealed",
+   "text": "Burnham 'talks to Iraq about sending back Britons locked up for joining IS'",
    "source": "Mail",
    "sev": 1,
-   "good": true
+   "good": false
+  },
+  {
+   "text": "Smiles all around! Sweet fox snapped playing in its den",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Luigi Mangione punished with solitary confinement after visitor passed him flash drive to sneak into prison, report claims",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Alastair Campbell's daughter Grace reveals she is boycotting HBO's new Harry Potter series in 'protest against J.K. Rowling'",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "The Morning Poll: Do you play Monopoly with your family at Christmas?",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
   }
  ]
 }
