@@ -1,40 +1,154 @@
 {
- "updated": "2026-12-16T06:26:20.161Z",
+ "updated": "2026-12-16T17:30:13.831Z",
  "headlines": [
   {
-   "text": "Government to propose mandatory £150 fee on all households to fund BBC",
+   "text": "What does the new BBC funding plan mean for you?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Man who plotted terror attacks jailed for 20 years",
+   "source": "BBC",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+   "text": "Tommy Robinson given suspended jail sentence for harassing journalists",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+   "text": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "text": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Landlords who fail to fix properties face fast-track seizure",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Burnham warns AI-led cyber attacks could target bank accounts",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Travelodge criticised for ending bookings for rough sleepers",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "US immigration agent charged with murder over Alex Pretti shooting",
+   "text": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
    "source": "BBC",
-   "sev": 6,
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "How much will the new BBC licence fee cost and who will pay?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Messy politics of funding the BBC far from over",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How other countries fund public service broadcasting",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'Your body's saying no': How weight-loss jabs are changing Christmas",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How a welfare check by a benefits officer uncovered a woman's murder",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "What's behind Marvel's Avengers: Doomsday's bad reviews?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The climbing 'nerd' drawn back to the sport by her Paralympic dream",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How does a jealous ex become a murderer at 18?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Former MP guilty of sexually assaulting staff member",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "source": "BBC",
+   "sev": 3,
    "good": false
   },
   {
@@ -44,105 +158,9 @@
    "good": false
   },
   {
-   "text": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Tesco plans grocery deliveries by drone",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Mother of Henry Nowak's killer to be deported on 9 January",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Divisions over Ukraine overshadow Trump's G20 summit",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "text": "Florida couple charged after pet raccoon kills baby at nursery",
    "source": "BBC",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Grooming gang victim 'prosecuted rather than protected', inquiry hears",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "How much is the BBC licence fee and how could it change?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Clare Balding named as new Desert Island Discs presenter",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -152,133 +170,43 @@
    "good": false
   },
   {
-   "text": "How did poison get into the drinks that killed a couple in Vietnam?",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Cherki's perfect response serves as reminder of magical talent",
+   "text": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Teenager Self becomes second-youngest main-draw winner",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "West Ham co-owner Sullivan faces new sexual misconduct claims",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Former tennis chief banned for 18 years for match-fixing",
+   "text": "Fifa to revamp Peace Prize after Trump controversy",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Betting on rage: the rogue gambling website making millions off toxic online content",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The man who smelled the world: could he transform our health and happiness?",
+   "text": "God’s rainmakers: the Christian tech bros who believe they can reindustrialise America",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Why Europe’s protected areas are increasingly at risk of wildfire",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Vladimir Putin might be the only person left who believes Russia is winning | Rafael Behr",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Best films of 2026 in the UK: No 3 – Two Prosecutors",
+   "text": "The 50 best TV shows of 2026: No 4 – Small Prophets",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "BBC to be funded by all households as Burnham rules out collecting licence fee from council tax",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Mother of Henry Nowak’s killer faces deportation from UK",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "London tube drivers’ strike called off after last-minute talks",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Blasts have shaken the town near this Serbian explosives factory for decades – but this time was different",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Japan’s bears are seen as ‘gifts’ from the gods. And as numbers soar, chefs are putting them on the menu",
+   "text": "Amid the row over a £150 licence fee, know this: a viable BBC is essential to Britain. It’s a battle Labour must win | David Blunkett",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Bring on the parlour and party games: our writers share their top picks for Christmas",
+   "text": "Has JD Vance lost his chance at the presidency?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The King William’s College quiz 2026: can you complete the world’s toughest puzzle?",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -290,255 +218,327 @@
    "good": false
   },
   {
-   "text": "Skyclimber: Scaling the Eiffel Tower review – you will be clutching your sofa for dear life",
+   "text": "Burnham ready to cut public spending to fund 10-year plan as he warns of ‘tough decisions’",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "BBC will die without licence fee overhaul, says Lisa Nandy",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
+   "text": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Coming clean: do you really need to use a washcloth when you shower?",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Summer at grief camp: could 140 bereaved kids help me to finally process my father’s death?",
+   "text": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
    "source": "Guardian",
    "sev": 5,
    "good": false
   },
   {
-   "text": "Why CNews, France’s answer to Fox, should have its licence revoked | Rokhaya Diallo",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The Casey report lays bare the failures in social care for all to see. Now our leaders have no excuse |. Frances Ryan",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Boris emerges from irrelevance, his biggest fear, to spout rubbish on Ukraine | John Crace",
+   "text": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures | Polly Toynbee",
+   "text": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+   "source": "Guardian",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Head of UK coastguard resigns after collapse of plan to strip rescue officers of pay",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Tesco to test delivering groceries to shoppers’ homes by drone",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Betting on rage: the rogue gambling website making millions off toxic online content",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "‘When you move, I’ll find you’: Tommy Robinson’s intimidation playbook",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Beyond the licence fee: five key reforms proposed for the BBC’s future",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Richard Coles on coming out at 16, The Communards and finding God",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Jess Cartner-Morley on fashion: how to nail the day-to-night party dressing",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The lion, the witch and the Woodbine: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Rise of the binfluencer: the quiet heroes saving Britain from anarchy",
    "source": "Guardian",
    "sev": 1,
    "good": true
   },
   {
-   "text": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+   "text": "Off with their heads! On with the roller skates! It’s Alice in Wonderland amped up to 11",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "I know it is the season for giving, but please – for the love of God – don’t give my child plastic crap this Christmas | Joe Hinchliffe",
+   "text": "‘It’s a support system’: families fear loss of south London football pitch",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’ | Nils Pratley",
+   "text": "Bach Collegium Japan’s exhilarating, dancing Messiah is small but perfectly formed",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Burnham goes cold on Brexit reset and reveals he 'can't really say for certain' if he wants Britain to rejoin the EU",
-   "source": "Mail",
+   "text": "What can slime mould teach us about intelligence? - video",
+   "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "BBC tax for every household: Burnham confirms licence fee will be replaced with £150 universal charge whether you watch or not",
+   "text": "We can say it now: Britain has a strong PM again. But Labour must not become a cult of personality | Andy Beckett",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Vladimir Putin might be the only person left who believes Russia is winning | Rafael Behr",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "‘London is falling’ posts are highly influential – but they’re not what they seem | Arwa Mahdawi",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Non-payers of new £150 BBC 'poll tax' face raids from bailiffs after being hunted down using Government data - while poorer households will get £50 off under 'two-tier' system",
    "source": "Mail",
    "sev": 2,
    "good": false
   },
   {
-   "text": "AI cyber attack on banks could leave people unable to withdraw their money, Burnham warns",
+   "text": "ANDREW NEIL: Burnham has no idea of the fury at his £150 poll tax. He thinks he's saved the BBC - more likely it's a death sentence",
    "source": "Mail",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Canadian Prime Minister's wife roasted over her 'beat up' shoes at G20 luncheon",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Trump gushes over Xi Jinping as Chinese President arrives for private dinner after leaders' bromance at G20",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Trump bursts into laughter in rare lighter moment with Carney at G20 despite brutal trade war - as body language expert describes surprising exchange",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "The Sussexes' Christmas card makes it look like as if they're in witness protection, says JAN MOIR... what ARE they trying to tell us?",
+   "text": "So what do YOU think about the BBC tax for every household? Tens of thousands of readers reveal what they really think of Burnham's £150 charge",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Burnham is making us look even weaker than Starmer did, Kemi says: Badenoch blasts 'unserious' PM on Ukraine and shambles over leaked ambassadors memo - then Trump sinks his AI plans",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Eamonn Holmes told me he was being 'hounded' for money. 'The vultures won't leave me alone,' he said. Perhaps without them he'd be alive today, writes SARAH VINE",
+   "text": "Car finance upends FCA - Rathi must now take responsibility for the mayhem, says ALEX BRUMMER",
    "source": "Mail",
    "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Body is found in hunt for five-year-old boy after he vanished from UK golf resort: Police probe 'unexplained' death",
-   "source": "Mail",
-   "sev": 4,
    "good": false
   },
   {
-   "text": "Drunk flight passenger, 30, who was jailed after pulling down her underwear on a packed plane 'has turned to Jesus'",
+   "text": "The six gastropubs named 'ones to watch' among UK's best, from a 16th-century coaching inn to a country boozer serving £28 Sunday roasts",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "No roadmap to lower taxes in Andy Burnham's 10 year plan, as PM forced to deny it will be all 'fluffy'",
    "source": "Mail",
    "sev": 2,
    "good": false
   },
   {
-   "text": "CLARE FOGES: What's so wrong about this G20 picture - and the lingering problem that's never gone away",
+   "text": "All the hidden details in Meghan and Harry's new Christmas card - from Archie's VERY royal £24 slippers to a sentimental bauble",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Trump hit with sweeping 'corruption' probe... after $5million payout to MAGA martyr's family",
+   "text": "Merry Kate-mas: Princess of Wales looks festive in blue velvet as she arrives for King's pre-Christmas lunch - and Beatrice and Eugenie make the guest list too",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Five-year-old boy was found dead at golf resort 'where his parents were getting married later that day'",
    "source": "Mail",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Trump defends relationship with Putin as he dares Zelensky to resign and tussles with Kaitlan Collins over corruption",
+   "text": "Ed Miliband's Net Zero agenda blamed for fresh chaos over critical grid connections leaving hundreds of energy projects 'facing delays'",
    "source": "Mail",
    "sev": 3,
    "good": false
   },
   {
-   "text": "KEMI BADENOCH: PM projects weakness and encourages the Kremlin",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Workers now £172 worse off after a year of real-terms pay cuts",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The Morning Poll: Which Christmas staple do you end up throwing away the most?",
+   "text": "Is the King quietly 'backing' Harry and Meghan? Watch RICHARD EDEN and CHARLOTTE GRIFFITHS clash with REBECCA ENGLISH over a telling clue that Charles could be trying to 'stay on side' with the Sussexes in upstaging row",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "We want sprouts bin and gone! Britain's most divisive vegetable tops the scrapheap at Christmas...",
+   "text": "Supermarket steaks replaced with 'paper' advertising to deter shoplifters as customers forced to make a request for the real thing",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Parents whose 17-year-old son died during sports match at Eton tell of 'agony' at having to wait 10 months for a post-mortem",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "RICHARD EDEN: Jagger's girl pays tribute to chef who took his life",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Harrods predator Mohamed Al-Fayed's Mayfair 'fortress' where he's accused of preying on young women and girls with hidden cameras, secret rooms and spiked cocktails",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Susan Boyle reveals she suffered a mental breakdown due to 'immense' pressure after rising to fame on BGT as she lays bare her struggles in new documentary",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Scientists call for champagne bottles to have SCREW caps instead of corks - as they warn corks can fly out at 50mph and blind people",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Brooke Shields' husband is arrested on DWI charge in Hamptons... and hires Justin Timberlake's lawyer from his Sag Harbor scandal",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Mail joins City of London Police during operation to identify sexual predators, disrupt offending and protect women and girls",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Laughing GP told schoolboy '12-year-olds don't get heart problems' days before youngster died of cardiac arrest, inquest hears",
+   "text": "PCSO who 'stabbed herself to make bogus compensation claim' bought duplicate knife to cover her tracks, court told",
    "source": "Mail",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Embarrassing leaked memo by PM's US ambassador condemns 'Angry Bird' Trump's 'friendship' with Putin",
+   "text": "Billionaire wants to dig 18 holes that will be more than 400ft deep below his 100-bed mansion as part of Britain's most expensive renovation project",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Joanne McNally's fans are left furious as they are charged £8.50 for compulsory cloakroom at her London show amid new bag policy - causing show to be delayed by huge queues",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Royal Christmas cards ranked - from Harry and Meghan's 'sad' Cotswolds portrait to 'relaxed elegance' of Monaco's Princess Charlene and Prince Albert",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Blundering Met Police exposed spouse's Clare's Law domestic abuse data check to their partner",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Albanian fisherman who tried to smuggle 17 migrants into Britain on 40ft luxury yacht jailed for over three years",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Migrant caught with 1,000 child abuse images allowed to stay in Britain after claiming home country of Bahrain would be 'too hot for his wife' - as judge says vile downloads were accidental",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Illegal migrant who raped woman in underpass moved across the country and robbed man while appealing his deportation, court told",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "'Bloodthirsty jihadist' who plotted to kill the King and slaughter schoolchildren and soldiers with weapons he bought on Amazon is sentenced to 20 years",
+   "source": "Mail",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "QUENTIN LETTS: If Labour's the only party backing this outrageous bung at the next election, how will anyone trust the BBC's coverage?",
    "source": "Mail",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Great-grandmother is ordered to remove Christmas baubles from tree outside her bungalow over 'health and safety fears'",
+   "text": "Lambeth Palace reveals contact details of hundreds of high-profile people including politicians and broadcasters in email blunder while sending out Archbishop of Canterbury's Christmas card",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Turkish strongman Erdogan grabs Melania by the wrist in unscripted G20 moment... and her reaction says it all",
+   "text": "Evri staff arrested as fraud squad opens investigation into parcel firm",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "GK Barry's side of the poison break-up with Ella Rutherford revealed: Incensed friends break silence to MOLLY CLAYTON to tell story of arrest, 'downfall' and her true 'power' in ugly war of words",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Rotherham gang who 'efficiently and remorselessly' groomed young girls found guilty of 14 rapes",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Tommy Robinson spared jail yet again despite string of previous convictions after using 'bully-boy tactics' against Daily Mail journalists who exposed his UK riots shame",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Inside Netflix's ruthless $20bn sports takeover: Streaming juggernaut have outgunned Fox Sports for the World Cup and have left rivals looking over their shoulders - so, are their sights set on the Premier League?",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "What happened to ideological schoolgirl in viral 1971 BBC interview. She spoke of smashing the glass ceiling. Now she speaks to the Mail - and reveals her fate may not be what you expect...",
+   "text": "Moment Italian fitness influencer is attacked and tied up by masked gang while working out in her villa before robbers stole £900,000",
    "source": "Mail",
-   "sev": 1,
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Kemi Badenoch's Tories draw LEVEL with Labour in new poll - as Andy Burnham's popularity slides and Reform UK lag seven points behind",
+   "source": "Mail",
+   "sev": 2,
    "good": false
   }
  ]
