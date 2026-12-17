@@ -1,20 +1,80 @@
 {
- "updated": "2026-12-17T16:51:43.933Z",
+ "updated": "2026-12-17T21:05:31.863Z",
  "headlines": [
   {
-   "text": "Watch: Key measures in Burnham's 10-year plan",
+   "text": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "What's in the prime minister's plan?",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "How MI5 stopped an Iran 'assassination' plot in London",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Medical experts submit new report to challenge Letby appeal evidence",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+   "text": "Flu warning ahead of Christmas parties",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Five countries first to receive cash from UN loss and damage climate fund",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Fiona Harvey denies antisemitic harassment of lawyer",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "What's in the prime minister's 10-year plan?",
+   "text": "Medics viewed tiger attack victim's body without permission, inquest told",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Sicily to offer €500 a month to stop young people leaving",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Watch: Plans to abolish the House of Lords prompts Palace statement",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
    "source": "BBC",
    "sev": 2,
    "good": false
@@ -26,61 +86,7 @@
    "good": false
   },
   {
-   "text": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Flu warning ahead of Christmas parties",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "US population grows at lowest rate since records began, as more people leave than enter",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Medical experts submit new report to challenge Letby appeal evidence",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "First ever climate loss and damage funds handed to five countries",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Avengers director tells fans to 'form your own opinions' following poor reviews",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Alleged targeting of Algerians by British Transport Police investigated",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Sicily to offer €500 a month to stop young people leaving",
+   "text": "What is the House of Lords and how is Andy Burnham proposing to change it?",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -98,6 +104,18 @@
    "good": false
   },
   {
+   "text": "Watch: Why has TikTok been fined €1.9 billion?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "A company has been hacked and my data has been stolen - what should I do?",
    "source": "BBC",
    "sev": 1,
@@ -110,43 +128,43 @@
    "good": false
   },
   {
-   "text": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The Spurs player who returned four months after brain surgery",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Philippines' Sara Duterte has been impeached - what happens next?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Pilots were warned of bad weather before fatal Florida jet crash",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+   "text": "US population grows at lowest rate since records began, as more people leave than enter",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "text": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Fly-tippers dump 400 tonnes of waste in woodland",
+   "text": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Alleged targeting of Algerians by British Transport Police investigated",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -158,86 +176,8 @@
    "good": false
   },
   {
-   "text": "Teacher fined for taping children's mouths in Swedish preschool class",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Man sentenced for punching celebrant at son's funeral",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
    "text": "Download now",
    "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Flood Ready: Are We Prepared?",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The 50 best TV shows of 2026: No 3 – Waiting for the Out",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘I was labelled a fun sponge’: Hannah Spencer on the highs and lows of her year as a Green MP",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "She had already decided to die. Then she fell in love",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Burnham’s plan to replace Lords with elected senate risks royal showdown",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Failing water companies to become public-owned or not-for-profit, says Burnham",
-   "source": "Guardian",
    "sev": 1,
    "good": false
   },
@@ -245,78 +185,6 @@
    "text": "Does Andy Burnham’s 10-year plan live up to the hype? Our panel responds",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "US House votes to override Trump’s veto of Epstein bill in bid to make it law without his approval",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Bank of England leaves interest rates on hold at 4%",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "HSBC prevents AI agents from accessing customer accounts",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Man who died with mix of drugs in system was in abusive relationship with NHS doctor, coroner told",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – live",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "The store that lost its way: historic Paris emporium BHV facing collapse",
-   "source": "Guardian",
-   "sev": 4,
    "good": false
   },
   {
@@ -332,15 +200,141 @@
    "good": false
   },
   {
-   "text": "The 50 best albums of 2026 – Laura Snapes, Ben Beaumont-Thomas and Alexis Petridis answer your questions",
+   "text": "Pass the square loo roll! How Shigeru Ban fixed the planet – with cardboard tube schools, shelters, cathedrals and more",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "My friend’s caring responsibilities are unsustainable. What can I do to help him? | Leading questions",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Pass the square loo roll! How Shigeru Ban fixed the planet – with cardboard tube schools, shelters, cathedrals and more",
+   "text": "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant",
    "source": "Guardian",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "With his blueprint for Britain, Burnham is turning left as Europe veers right",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Failing water companies to become public-owned or not for profit, says Burnham",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Smartphone ban and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "BBC’s £500m cost-cutting drive will need to go further, say insiders",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Orcas spotted off Wales coast may have been lured by tuna",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Man who died with mix of drugs in system was in abusive relationship with NHS doctor, coroner told",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Man found guilty of murdering Chloe Mitchell and hiding her remains in wheelie bins",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Paul Ince charged with assaulting a police officer and motoring offences",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Florida woman, 86, arrested 56 years after husband’s beheaded body found on country road",
+   "source": "Guardian",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Epstein files showdown: Trump’s attempt to block release overruled – The Latest",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "The store that lost its way: historic Paris emporium BHV facing collapse",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Why has Andy Burnham’s 10-year plan annoyed the king? – podcast",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "She had already decided to die. Then she fell in love",
+   "source": "Guardian",
+   "sev": 1,
    "good": false
   },
   {
@@ -356,15 +350,87 @@
    "good": false
   },
   {
-   "text": "Why does time speed up as we age? - video",
+   "text": "Avengers: Doomsday v streamers: is cinema winning again? | The Close Up",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Heartbroken funeral worker handed £18,500 bill after losing court fight with late daughter's boyfriend over her cremation as body left frozen for four months",
+   "text": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The 'new money' hotspot of Knutsford: £125m Dubai-backed hotel where WAGS, influencers and The Rooneys are flocking",
    "source": "Mail",
-   "sev": 4,
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Moment fur-coat wearing woman flees after paralysing her best friend by stabbing her in the neck with scissors at a party",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Father of teen killed in A66 crash avoids jail for punching celebrant in the face as he was delivering eulogy at his son's funeral",
+   "source": "Mail",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Burnham puts himself on a collision course with the King as he vows to push ahead with abolishing House of Lords by 2030 - despite Palace raising concerns in stunning intervention",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Even William can't escape London traffic! Prince of Wales was left waiting to turn into Buckingham Palace as he drove himself and Kate to King's lunch in an Audi RS e-tron GT",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'He can't even spell growth': Burnham is mocked for massive embarrassing typo in his 10-year plan to fix Britain by abolishing Lords, sending migrants to middle class areas and undoing Brexit",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "World-famous pub which inspired Daphne du Maurier's Jamaica Inn under threat as it faces licence review after single complaint",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Is this Harry's olive branch to William? Sussexes Christmas card family photo bears a striking resemblance to Diana portrait featuring her sons 34 years ago",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How I lost 8lbs in THREE days. It's a simple diet without fat jabs or calorie counting that promises to burn fat and improve heart health. The results were truly astonishing",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Academic criticises £10 Union Jack beanies and claims they mean 'no-go' for people of colour because the flag is associated with 'white supremacy'",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Early Christmas present for borrowers as Bank of England HOLDS interest rates at 4% - defying expectations of another painful hike",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Rizla maker Imperial Brands rejects £28.5bn mega-bid by Marlboro man - but leaves door open to takeover with analysts naming price of £32bn",
+   "source": "Mail",
+   "sev": 1,
    "good": false
   },
   {
@@ -380,15 +446,27 @@
    "good": false
   },
   {
-   "text": "Moment fur-coat wearing woman flees after paralysing her best friend by stabbing her in the neck with scissors at a party",
+   "text": "Senior detective who upskirted girl of 12 on way home from school jailed for 28 months",
    "source": "Mail",
-   "sev": 3,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Buckingham Palace issues thinly veiled warning as Burnham's Lords abolition plans risk descending into chaos... with Labour admitting they might not survive revolt",
+   "text": "Former England captain Paul Ince, 59, charged with attacking police officer in alleged 2.40am incident - with ex-Man United star set to face court in February",
    "source": "Mail",
-   "sev": 3,
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Princess Eugenie's 'mini-me' son August, five, makes rare royal appearance at King's pre-Christmas",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "She wore blue velvet! Kate stunned in custom Roland Mouret suit teamed with vintage pearls for King's pre-Christmas lunch",
+   "source": "Mail",
+   "sev": 1,
    "good": false
   },
   {
@@ -411,6 +489,12 @@
   },
   {
    "text": "Burnham confirms he will further unravel Brexit as his 10-year plan reveals Labour could fight the next election vowing to rejoin the EU",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Seven in ten UK adults think it is 'unfair' to make households pay for the BBC if they don't use it - according to poll by rival Channel 4 News",
    "source": "Mail",
    "sev": 1,
    "good": false
@@ -440,13 +524,7 @@
    "good": false
   },
   {
-   "text": "Academic criticises £10 Union Jack beanies and claims they mean 'no-go' for people of colour because the flag is associated with 'white supremacy'",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Even William can't escape London traffic! Prince of Wales was left waiting to turn into Buckingham Palace as he drove himself and Kate to King's lunch in an Audi RS e-tron GT",
+   "text": "Cult priest who used his ruthless hold over vulnerable women in his 'rave' church facing lengthy jail term over rapes and assaults dating back years",
    "source": "Mail",
    "sev": 1,
    "good": false
@@ -461,84 +539,6 @@
    "text": "Moment banker wields flick knife after stabbing homeless man outside Mayfair restaurant for making comment to his wife",
    "source": "Mail",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "'He can't even spell growth': Burnham is mocked for massive embarrassing typo in his 10-year plan to fix Britain by abolishing Lords, sending migrants to middle class areas and undoing Brexit",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Is it worth paying more for your Christmas turkey? Experts reveal which supermarkets sell the best quality meat - from the surprisingly good budget buys to the premium ranges worth splashing out on",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "What the Bank of England interest rate hold at 4% means for your mortgage and savings",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Victim's fury as ABH charge against Huntingdon train stabber is dropped by the Crown as it's 'not in the public interest'",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Labour accused of 'spiteful, malicious attack' on middle classes as Burnham's 10-year plan says wealthier areas must accept more asylum seekers",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "The 'new money' hotspot of Knutsford: £125m Dubai-backed hotel where WAGS, influencers and The Rooneys are flocking",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "World-famous pub which inspired Daphne du Maurier's Jamaica Inn under threat as it faces licence review after single complaint",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Early Christmas present for borrowers as Bank of England HOLDS interest rates at 4% - defying expectations of another painful hike",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Senior detective who upskirted girl of 12 on way home from school jailed for 28 months",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Solemn Andrew is spotted ahead of tonight's Epstein documentary on Channel 4 - after he was excluded from King's Christmas lunch with senior royals",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Why Kate really invited Beatrice and Eugenie to carol service... and her 'hurt' at Harry and Meghan: Friends tell RICHARD EDEN truth behind olive branch",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Net migration of more than two million and 350,000 small boat arrivals during Burnham's 10 year plan, predicts Reform",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Rizla maker Imperial Brands rejects £28.5bn mega-bid by Marlboro man - but FTSE 100 firm leaves door open to takeover",
-   "source": "Mail",
-   "sev": 2,
    "good": false
   }
  ]
