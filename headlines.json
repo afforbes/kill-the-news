@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:05:31.863Z",
+ "updated": "2026-12-18T00:25:34.375Z",
  "headlines": [
   {
    "text": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
@@ -9,6 +9,12 @@
   },
   {
    "text": "What's in the prime minister's plan?",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "New Epstein files bill becomes law after US Congress overrides Trump veto",
    "source": "BBC",
    "sev": 2,
    "good": false
@@ -134,9 +140,15 @@
    "good": false
   },
   {
-   "text": "US population grows at lowest rate since records began, as more people leave than enter",
+   "text": "Two men charged as Spurs' Udogie allegedly threatened with gun",
    "source": "BBC",
-   "sev": 1,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+   "source": "BBC",
+   "sev": 4,
    "good": false
   },
   {
@@ -170,14 +182,8 @@
    "good": false
   },
   {
-   "text": "Live Aid promoter Harvey Goldsmith dies aged 80",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Download now",
-   "source": "BBC",
+   "text": "Epstein: Secrets, Power and Lies With Emily Maitlis review – she took on Andrew … now she’s digging into the files",
+   "source": "Guardian",
    "sev": 1,
    "good": false
   },
@@ -197,12 +203,6 @@
    "text": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Pass the square loo roll! How Shigeru Ban fixed the planet – with cardboard tube schools, shelters, cathedrals and more",
-   "source": "Guardian",
-   "sev": 2,
    "good": false
   },
   {
@@ -278,27 +278,27 @@
    "good": false
   },
   {
+   "text": "UK mosques warned to stay vigilant after emailed bomb threats",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
    "text": "Man found guilty of murdering Chloe Mitchell and hiding her remains in wheelie bins",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Paul Ince charged with assaulting a police officer and motoring offences",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
    "text": "Florida woman, 86, arrested 56 years after husband’s beheaded body found on country road",
    "source": "Guardian",
    "sev": 6,
-   "good": false
-  },
-  {
-   "text": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
@@ -320,19 +320,19 @@
    "good": false
   },
   {
-   "text": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
+   "text": "Pass the square loo roll! How Shigeru Ban fixed the planet – with cardboard tube schools, shelters, cathedrals and more",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "She had already decided to die. Then she fell in love",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
    "text": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "She had already decided to die. Then she fell in love",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -358,6 +358,36 @@
   {
    "text": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
    "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Radio station talkSPORT apologises after commentator made 'suicide' joke on air during England's Test match in South Africa",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Senior detective who upskirted girl of 12 on way home from school jailed for 28 months",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "World-famous pub which inspired Daphne du Maurier's Jamaica Inn under threat as it faces licence review after single complaint",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "ANDREW NEIL: This vacuous student essay of a plan is a socialist dud - just like our new PM",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "British man reveals what it's REALLY like living in the cottage from The Holiday - and how he's still 'swamped' by tourists 20 years on",
+   "source": "Mail",
    "sev": 1,
    "good": false
   },
@@ -398,12 +428,6 @@
    "good": false
   },
   {
-   "text": "World-famous pub which inspired Daphne du Maurier's Jamaica Inn under threat as it faces licence review after single complaint",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Is this Harry's olive branch to William? Sussexes Christmas card family photo bears a striking resemblance to Diana portrait featuring her sons 34 years ago",
    "source": "Mail",
    "sev": 1,
@@ -434,21 +458,9 @@
    "good": false
   },
   {
-   "text": "ANDREW NEIL: This vacuous student essay of a plan is a socialist dud - just like our new PM",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Moment disqualified BMW driver ploughs into couple's car and kills them both in 95mph crash as he tried to flee police following illegal 'car meet'",
    "source": "Mail",
    "sev": 6,
-   "good": false
-  },
-  {
-   "text": "Senior detective who upskirted girl of 12 on way home from school jailed for 28 months",
-   "source": "Mail",
-   "sev": 2,
    "good": false
   },
   {
@@ -527,18 +539,6 @@
    "text": "Cult priest who used his ruthless hold over vulnerable women in his 'rave' church facing lengthy jail term over rapes and assaults dating back years",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "British man reveals what it's REALLY like living in the cottage from The Holiday - and how he's still 'swamped' by tourists 20 years on",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Moment banker wields flick knife after stabbing homeless man outside Mayfair restaurant for making comment to his wife",
-   "source": "Mail",
-   "sev": 4,
    "good": false
   }
  ]
