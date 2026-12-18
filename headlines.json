@@ -1,32 +1,74 @@
 {
- "updated": "2026-12-18T12:28:32.390Z",
+ "updated": "2026-12-18T17:50:30.044Z",
  "headlines": [
   {
-   "text": "Palace statement was 'reasonable', Burnham says",
+   "text": "Britain can't be a 'museum state', says Burnham on Lords plans",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "text": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+   "text": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "text": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
+   "text": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Glasgow Carnival evacuated after people injured on ride",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Justin Timberlake tells documentary he was abused as a toddler",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Afghan men jailed for train sex attack on girl, 14",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "This year's whimsical Christmas trend is easy to create at home - here's how",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -38,31 +80,25 @@
    "good": false
   },
   {
-   "text": "Flood of console sales for GTA 6 drives up UK retail activity",
+   "text": "Tragedy of a social media moderator in Spain and her family's fight for justice",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "text": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "The 999 calls police say they shouldn't be answering",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Taxi driver accused of spying for Iran to face trial",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "This year's whimsical Christmas trend is easy to create at home - here's how",
+   "text": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -74,87 +110,45 @@
    "good": false
   },
   {
-   "text": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
+   "text": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
    "source": "BBC",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
-   "text": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "text": "Boy detained for 15 years for school murder attempt",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
+   "text": "Roger becomes first chimp to get pacemaker, sanctuary says",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
+   "text": "US man who faced nine execution dates told by judge he can walk free from court",
    "source": "BBC",
-   "sev": 2,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "Watch: Why is the US population growing at its lowest rate in history?",
+   "text": "Superb England take charge of first Test in SA",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Jade's Law to strip killers' parental rights from behind bars",
+   "text": "007 will return - James Bond game sequel revealed to be in the works",
    "source": "BBC",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "US politicians pressure PM on details of a potential united Ireland vote",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Drivers risking lives for online views at illegal street races and car meets, police warn",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Kanye West settles lawsuit over house music sample on Donda 2",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Chloe Mitchell's killer was among NI's most dangerous sex offenders",
-   "source": "BBC",
-   "sev": 2,
    "good": false
   },
   {
    "text": "Download now",
    "source": "BBC",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Flood Ready: Are We Prepared?",
-   "source": "BBC",
-   "sev": 3,
    "good": false
   },
   {
@@ -170,19 +164,37 @@
    "good": false
   },
   {
-   "text": "Pochettino happy with Rashford talks over nightclub appearance",
+   "text": "Why Arsenal spent £850k to make Cushing head coach",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Ferrari fire head of track engineering Togninalli",
+   "text": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
    "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Football regulator opens investigation into Hull City",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "From a QR code to a counter-film: the backlash against NAZA",
+   "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley",
+   "text": "King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords | Jonathan Freedland",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "‘Will whinging go out of fashion soon?‘ Our music experts on the Guardian’s 50 best albums of 2026 – as it happened",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -200,127 +212,115 @@
    "good": false
   },
   {
-   "text": "I don’t know if Burnham’s 10-year plan is a ‘socialist wishlist’ – but I now see hope for the future | Polly Toynbee",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
    "text": "How LA turned monster El Niño storms into a 3.3bn gallon water surplus",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+   "text": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan – UK politics live",
+   "text": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "text": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
    "source": "Guardian",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
+   "text": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Miliband warns US against renewing hostilities against Iran",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
    "source": "Guardian",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+   "text": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+   "text": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Cornwall pub that inspired Daphne du Maurier novel at threat of closure after customer complaint",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "UK immigration used child refugees’ images without consent to test AI age verification",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+   "text": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
+   "text": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘It will be a tough day. You will be tired’: long shifts and low pay in the UK’s Chinese warehouses",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "How Russia is trying to destroy Ukraine from within – video",
+   "text": "‘It makes us worried about the future’: inside growing security fears of Britain’s Muslim communities",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "What happened next: the shocking rise of Restore Britain",
+   "text": "Ask for advice, overshare and try the two-drinks trick: how to win at small talk",
    "source": "Guardian",
-   "sev": 2,
-   "good": false
+   "sev": 1,
+   "good": true
   },
   {
-   "text": "Best films of 2026 in the UK: No 1 – Minotaur",
+   "text": "The 50 best albums of 2026: No 1 – Tinashe: Popstar",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The gift that changed me: I got the perfect guitar at 15 – and have never looked back",
+   "text": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
+   "text": "And the 2026 Braddies go to … Peter Bradshaw’s film picks of the year",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Christmas in a brothel: from Munch to Leonardo, five festive masterpieces too disturbing for Christmas cards",
+   "text": "No more stuff! The best charity gifts, experiences and subscriptions for Christmas",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Is it true that … if you drink beer before wine, you’ll be fine?",
+   "text": "Look back in wonder – but Manchester City museum leaves out certain recent history",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -332,7 +332,19 @@
    "good": false
   },
   {
-   "text": "Amid claims my toddler was mistreated by a nursery worker, I wanted answers. But all I got was a defensive wall",
+   "text": "The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "I don’t know if Burnham’s 10-year plan is a ‘socialist wishlist’ – but I now see hope for the future | Polly Toynbee",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Hey, everyone, it’s Nigel Farage’s Christmas video. It’s as if Scrooge just turned nastier and vowed to stop the boats | Robert Hutton",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -344,25 +356,91 @@
    "good": false
   },
   {
-   "text": "Donald Trump: you can’t hide the Epstein files anymore",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "De Gaulle gave French presidents godlike powers. They have never seemed more dangerous | Alexander Hurst",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "JD Vance is sampling the language of the left. Will he ever choose a lane? | Ted Widmer",
+   "text": "Amid claims my toddler was mistreated by a nursery worker, I wanted answers. But all I got was a defensive wall",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
+   "text": "Kylie Jenner ditches her $300,000 giant Birkin for a micro Louis Vuitton as she leaves hotel in nude top and PVC skirt with former nemesis Jordyn Woods",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How to prepare in case of bank armageddon: The warnings are terrifying, now experts explain what to do",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Nicky Hilton regrets telling lobster salad story that sparked fan fury as aunt Kyle Richards rushes to her defense",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Justin Timberlake reveals he was sexually abused aged three while at church daycare, as singer fights back tears recalling 'heartbreak'",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "From Johnny Depp to Arnold Schwarzenegger: 14 new Christmas films to watch on Netflix, Disney+, Prime Video and more",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Father of racing driver convicted of sexually assaulting nurse in Michael Schumacher's home hits out at 'injustice' after court overturned son's acquittal",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Former death row inmate who only escaped execution due to mix-up can now walk free, judge rules",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Why Burnham's plan to abolish Lords and clash with Palace means we are now very much in 'constitutional crisis' territory: ROBERT HARDMAN",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Matt Hancock and his girlfriend Gina Coladangelo are 'no longer together but remain friends' - five years after viral CCTV of them kissing during pandemic cost him his marriage and job as health secretary",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
    "text": "The moment I lost all sympathy for Russell Brand's wife Laura. What she said is SO offensive after my experiences with him: BRYONY GORDON",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
+   "source": "Mail",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Kyle Kennedy's death certificate hints paralyzed Camelot heiress, 42, died very lonely death, after mom-of-two's marriage collapsed amid her 'drug issues'",
+   "source": "Mail",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "RICHARD LITTLEJOHN: I warned you in the summer Burnham was a failure. This week's G20, BBC licence shambles and ten-year plan is final proof he's a full-blown disaster",
    "source": "Mail",
    "sev": 1,
    "good": false
@@ -410,24 +488,6 @@
    "good": false
   },
   {
-   "text": "Former death row inmate who only escaped execution due to mix-up can now walk free, judge rules",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
-   "source": "Mail",
-   "sev": 6,
-   "good": false
-  },
-  {
-   "text": "Father of racing driver convicted of sexually assaulting nurse in Michael Schumacher's home hits out at 'injustice' after court overturned son's acquittal",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
    "text": "The three air fryers that aced Test Lab's roast potato cook-off: We tested eight bestsellers including Ninja and Our Place to find best value (in time for Christmas!)",
    "source": "Mail",
    "sev": 1,
@@ -440,39 +500,15 @@
    "good": false
   },
   {
-   "text": "How to prepare for bank armageddon: The warnings are terrifying. Now leading financial experts give their ten-point plan on what to do, how much to withdraw, where to keep it - and how to get your cash back",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Has Meghan finally retired her laid-back Montecito style? CHARLOTTE GRIFFITHS and other royal fashion experts on the Duchess' 'well-thought-out' outfits since returning to the UK",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Justin Timberlake reveals he was sexually abused aged three while at church daycare, as singer fights back tears recalling 'heartbreak'",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "KEMI BADENOCH: Burnham can't spell growth because he doesn't understand it. This is a plan for ten years of tax rises",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Why Burnham's plan to abolish Lords and clash with Palace means we are now very much in 'constitutional crisis' territory: ROBERT HARDMAN",
-   "source": "Mail",
-   "sev": 3,
    "good": false
   },
   {
@@ -494,18 +530,6 @@
    "good": false
   },
   {
-   "text": "Kylie Jenner ditches her $300,000 giant Birkin for a micro Louis Vuitton as she leaves hotel in nude top and PVC skirt with former nemesis Jordyn Woods",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "From Johnny Depp to Arnold Schwarzenegger: 14 new Christmas films to watch on Netflix, Disney+, Prime Video and more",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Harry and Meghan's Archewell charity spent more on PRs, lawyers and consultants than it gave away to good causes last year",
    "source": "Mail",
    "sev": 1,
@@ -515,30 +539,6 @@
    "text": "Asylum seeker with 'complete lack of understanding of consent' jailed for sex attack on young mother",
    "source": "Mail",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Moment cop picks up police dog by its neck as force issues statement over 'abuse' claims",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Furious hard-working Brits will refuse to pay new £150 BBC levy as they brand plans 'ridiculous' and 'not fair'",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Kyle Kennedy's death certificate hints paralyzed Camelot heiress, 42, died very lonely death, after mom-of-two's marriage collapsed amid her 'drug issues'",
-   "source": "Mail",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Nicky Hilton regrets telling lobster salad story that sparked fan fury as aunt Kyle Richards rushes to her defense",
-   "source": "Mail",
-   "sev": 2,
    "good": false
   }
  ]
