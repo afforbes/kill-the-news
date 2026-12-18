@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:50:30.044Z",
+ "updated": "2026-12-18T21:49:55.718Z",
  "headlines": [
   {
    "text": "Britain can't be a 'museum state', says Burnham on Lords plans",
@@ -20,6 +20,30 @@
    "good": false
   },
   {
+   "text": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Government publishes data on foreign national convictions after legal challenge",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
    "text": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
    "source": "BBC",
    "sev": 2,
@@ -32,33 +56,9 @@
    "good": false
   },
   {
-   "text": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Glasgow Carnival evacuated after people injured on ride",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
    "text": "Justin Timberlake tells documentary he was abused as a toddler",
    "source": "BBC",
    "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Huge demand for Grand Theft Auto VI drives up shop sales",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Afghan men jailed for train sex attack on girl, 14",
-   "source": "BBC",
-   "sev": 4,
    "good": false
   },
   {
@@ -110,15 +110,21 @@
    "good": false
   },
   {
-   "text": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+   "text": "'Cult' priest who abused congregation members jailed",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Fresh talks on future of Chagos Islands set for new year",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Boy detained for 15 years for school murder attempt",
+   "text": "Afghan men jailed for train sex attack on girl, 14",
    "source": "BBC",
-   "sev": 3,
+   "sev": 4,
    "good": false
   },
   {
@@ -128,21 +134,21 @@
    "good": false
   },
   {
+   "text": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "US man who faced nine execution dates told by judge he can walk free from court",
    "source": "BBC",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Superb England take charge of first Test in SA",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "007 will return - James Bond game sequel revealed to be in the works",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -164,7 +170,7 @@
    "good": false
   },
   {
-   "text": "Why Arsenal spent £850k to make Cushing head coach",
+   "text": "A day later, England show glimpses of new era",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -176,12 +182,6 @@
    "good": true
   },
   {
-   "text": "Football regulator opens investigation into Hull City",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "From a QR code to a counter-film: the backlash against NAZA",
    "source": "Guardian",
    "sev": 1,
@@ -191,12 +191,6 @@
    "text": "King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords | Jonathan Freedland",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "‘Will whinging go out of fashion soon?‘ Our music experts on the Guardian’s 50 best albums of 2026 – as it happened",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
@@ -218,13 +212,13 @@
    "good": false
   },
   {
-   "text": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
+   "text": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+   "text": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
    "source": "Guardian",
    "sev": 2,
    "good": false
@@ -236,27 +230,33 @@
    "good": false
   },
   {
+   "text": "Luigi Mangione sentenced to more than 35 years in prison – live updates",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Woman very seriously injured on ride at Glasgow indoor carnival",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Miliband warns US against renewing hostilities against Iran",
+   "text": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
    "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-   "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
@@ -266,9 +266,9 @@
    "good": false
   },
   {
-   "text": "Cornwall pub that inspired Daphne du Maurier novel at threat of closure after customer complaint",
+   "text": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
@@ -284,9 +284,15 @@
    "good": false
   },
   {
-   "text": "‘It makes us worried about the future’: inside growing security fears of Britain’s Muslim communities",
+   "text": "‘It makes us worried about the future’: the growing fears of Britain’s Muslim communities",
    "source": "Guardian",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Why everyone is talking about the Justin Timberlake documentary - The Latest",
+   "source": "Guardian",
+   "sev": 1,
    "good": false
   },
   {
@@ -326,22 +332,28 @@
    "good": false
   },
   {
+   "text": "Strictly’s ‘throuple’ may have found their groove as series reaches climax",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "The Guardian’s best illustrations of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The new TV ads about motor neurone disease are brutal. They need to be: take it from me, that’s the reality | Nick Varley",
+   "text": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "I don’t know if Burnham’s 10-year plan is a ‘socialist wishlist’ – but I now see hope for the future | Polly Toynbee",
+   "text": "Digested week: Warren Buffett’s will is a fascinating insight into where the fortunes of the ultra-rich end up",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
    "text": "Hey, everyone, it’s Nigel Farage’s Christmas video. It’s as if Scrooge just turned nastier and vowed to stop the boats | Robert Hutton",
@@ -350,15 +362,9 @@
    "good": false
   },
   {
-   "text": "Insults hurled by Boris Johnson at Andy Burnham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Amid claims my toddler was mistreated by a nursery worker, I wanted answers. But all I got was a defensive wall",
-   "source": "Guardian",
-   "sev": 1,
+   "text": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
+   "source": "Mail",
+   "sev": 6,
    "good": false
   },
   {
@@ -425,12 +431,6 @@
    "text": "Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch",
-   "source": "Mail",
-   "sev": 6,
    "good": false
   },
   {
