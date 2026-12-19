@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T21:49:55.718Z",
+ "updated": "2026-12-19T01:09:19.520Z",
  "headlines": [
+  {
+   "text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Married at First Sight UK cast members urge Ofcom to investigate show",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
   {
    "text": "Britain can't be a 'museum state', says Burnham on Lords plans",
    "source": "BBC",
@@ -38,15 +50,9 @@
    "good": false
   },
   {
-   "text": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "text": "Grooming gangs made victims 'dig their own graves', inquiry told",
    "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-   "source": "BBC",
-   "sev": 2,
+   "sev": 4,
    "good": false
   },
   {
@@ -56,13 +62,19 @@
    "good": false
   },
   {
-   "text": "Justin Timberlake tells documentary he was abused as a toddler",
+   "text": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
    "source": "BBC",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
    "text": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -74,15 +86,15 @@
    "good": false
   },
   {
-   "text": "Why some cyclists run red lights - and what could stop them",
+   "text": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "text": "Why some cyclists run red lights - and what could stop them",
    "source": "BBC",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
@@ -98,12 +110,6 @@
    "good": false
   },
   {
-   "text": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "How one AI tool is supercharging hacking",
    "source": "BBC",
    "sev": 1,
@@ -113,6 +119,18 @@
    "text": "'Cult' priest who abused congregation members jailed",
    "source": "BBC",
    "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Justin Timberlake tells documentary he was abused as a toddler",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "source": "BBC",
+   "sev": 5,
    "good": false
   },
   {
@@ -129,18 +147,6 @@
   },
   {
    "text": "Roger becomes first chimp to get pacemaker, sanctuary says",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Huge demand for Grand Theft Auto VI drives up shop sales",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -174,12 +180,6 @@
    "source": "BBC",
    "sev": 1,
    "good": false
-  },
-  {
-   "text": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
   },
   {
    "text": "From a QR code to a counter-film: the backlash against NAZA",
@@ -224,21 +224,21 @@
    "good": false
   },
   {
-   "text": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+   "text": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
    "source": "Guardian",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Luigi Mangione sentenced to more than 35 years in prison – live updates",
-   "source": "Guardian",
-   "sev": 3,
    "good": false
   },
   {
    "text": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
    "source": "Guardian",
    "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+   "source": "Guardian",
+   "sev": 4,
    "good": false
   },
   {
@@ -278,22 +278,22 @@
    "good": false
   },
   {
+   "text": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘It makes us worried about the future’: the growing fears of Britain’s Muslim communities",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Why everyone is talking about the Justin Timberlake documentary - The Latest",
+   "text": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
    "source": "Guardian",
    "sev": 1,
-   "good": false
+   "good": true
   },
   {
    "text": "Ask for advice, overshare and try the two-drinks trick: how to win at small talk",
@@ -311,6 +311,12 @@
    "text": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘It makes us worried about the future’: the growing fears of Britain’s Muslim communities",
+   "source": "Guardian",
+   "sev": 2,
    "good": false
   },
   {
@@ -332,32 +338,32 @@
    "good": false
   },
   {
-   "text": "Strictly’s ‘throuple’ may have found their groove as series reaches climax",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "The Guardian’s best illustrations of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+   "text": "Australia v New Zealand: second men’s Test, day three – live",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Digested week: Warren Buffett’s will is a fascinating insight into where the fortunes of the ultra-rich end up",
+   "text": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Hey, everyone, it’s Nigel Farage’s Christmas video. It’s as if Scrooge just turned nastier and vowed to stop the boats | Robert Hutton",
-   "source": "Guardian",
+   "text": "Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael",
+   "source": "Mail",
    "sev": 1,
    "good": false
   },
@@ -455,12 +461,6 @@
    "text": "From housing to AI and buses, Andy Burnham's 10-year vision",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael",
-   "source": "Mail",
-   "sev": 1,
    "good": false
   },
   {
