@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-19T13:04:17.210Z",
+ "updated": "2026-12-19T17:31:53.688Z",
  "headlines": [
+  {
+   "text": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
   {
    "text": "Cambridge chancellor denies misconduct towards students after university investigation",
    "source": "BBC",
@@ -14,31 +20,19 @@
    "good": false
   },
   {
-   "text": "Married at First Sight UK cast members urge Ofcom to investigate show",
+   "text": "Glasgow carnival ride accident 'was like watching a car crash'",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Three dead in Londonderry house fire",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Dune apologises for costume designer's comments after China premiere cancelled",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The best albums and songs of 2026",
+   "text": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -50,31 +44,43 @@
    "good": false
   },
   {
+   "text": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "You love your partner, but whose family gets you for Christmas?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "You love your partner, but who wins the fight over where to spend Christmas?",
+   "text": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
    "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust",
-   "source": "BBC",
-   "sev": 1,
+   "sev": 5,
    "good": false
   },
   {
-   "text": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
+   "text": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+   "text": "Three dead in Londonderry house fire",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "West End star 'unnerved' after hotel staff entered room",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -86,31 +92,31 @@
    "good": false
   },
   {
-   "text": "Grooming gangs made victims 'dig their own graves', inquiry told",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "US says thousands of Somali refugees could be deported",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Church gave 'cult' priest licence to abuse, says victim",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "The 116-year-old Christmas tree that is still used every year",
+   "text": "Sydney to host William's environmental Earthshot Prize in 2027",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Busker's joy as friend tops charts with Babydoll",
+   "text": "Letter bomb seized in NI was intended for police station",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Meet the 103-year-old man mistaken for a toddler",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'We got a £25 dessert for £2.87' - the discount food shoppers out on Christmas Eve",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Friends win Christmas card competition with design inspired by their heart conditions",
    "source": "BBC",
    "sev": 1,
    "good": true
@@ -120,12 +126,6 @@
    "source": "BBC",
    "sev": 2,
    "good": false
-  },
-  {
-   "text": "Boy's 'normal Christmas' after life-saving op",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
   },
   {
    "text": "Download now",
@@ -146,19 +146,13 @@
    "good": false
   },
   {
-   "text": "Door 'even more closed' on Endrick exit - Mourinho",
+   "text": "Emotional Root leads England before Ackerman ton",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "New Zealand lead despite another Head century",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Beauden who? Russell shows off Prem star quality",
+   "text": "Greaves last woman standing as Chisnall beats Ashton",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -188,15 +182,21 @@
    "good": false
   },
   {
+   "text": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
    "text": "Our 26 favourite travel discoveries of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
+   "text": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
    "source": "Guardian",
-   "sev": 4,
+   "sev": 1,
    "good": false
   },
   {
@@ -206,15 +206,27 @@
    "good": false
   },
   {
-   "text": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "text": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "British man deported from Sweden ended up sleeping rough in UK",
+   "text": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Liverpool v Tottenham: Premier League – live",
+   "source": "Guardian",
+   "sev": 1,
    "good": false
   },
   {
@@ -224,33 +236,15 @@
    "good": false
   },
   {
-   "text": "Julie Walters criticises Samaritans’ decision to close 100 branches",
+   "text": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Brentford v Newcastle United: Premier League – live",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
@@ -260,21 +254,27 @@
    "good": false
   },
   {
-   "text": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
+   "text": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
+  },
+  {
+   "text": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Know your boy kibble from your body tea? A guide to this year’s UK gen-Z slang",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
    "source": "Guardian",
    "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Alfie Allen: ‘My closest brush with the law? Being in a police chase and not getting caught’",
-   "source": "Guardian",
-   "sev": 2,
    "good": false
   },
   {
@@ -284,37 +284,31 @@
    "good": false
   },
   {
-   "text": "‘This film shows the courage we need in these times’: what you told us about NAZA",
+   "text": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The gift that changed me: focaccia is now part of my personality – all because of a lovely leaving present",
+   "text": "Alfie Allen: ‘My closest brush with the law? Being in a police chase and not getting caught’",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "South Africa v England: first men’s cricket Test, day three – live",
+   "text": "Haaland double earns Manchester City win despite late Donnarumma howler",
    "source": "Guardian",
    "sev": 1,
-   "good": false
+   "good": true
   },
   {
-   "text": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Travis Head hits historic century before Australia collapse allows New Zealand to build lead",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+   "text": "Sakamoto grabs late point for Coventry to extend Bournemouth’s poor run",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -326,21 +320,21 @@
    "good": false
   },
   {
-   "text": "Fallon Sherrock falls at first hurdle at PDC world darts with defeat by Keane Barry",
+   "text": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+   "text": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
-   "text": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+   "text": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
    "source": "Guardian",
-   "sev": 4,
+   "sev": 1,
    "good": false
   },
   {
