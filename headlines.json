@@ -1,8 +1,20 @@
 {
- "updated": "2026-12-19T06:52:25.359Z",
+ "updated": "2026-12-19T13:04:17.210Z",
  "headlines": [
   {
    "text": "Cambridge chancellor denies misconduct towards students after university investigation",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Married at First Sight UK cast members urge Ofcom to investigate show",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -14,55 +26,19 @@
    "good": false
   },
   {
-   "text": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Married at First Sight UK cast members urge Ofcom to investigate show",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Grooming gangs made victims 'dig their own graves', inquiry told",
+   "text": "Three dead in Londonderry house fire",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "text": "Dune apologises for costume designer's comments after China premiere cancelled",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "text": "The best albums and songs of 2026",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -74,15 +50,9 @@
    "good": false
   },
   {
-   "text": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+   "text": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
    "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The best albums and songs of 2026",
-   "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
@@ -92,64 +62,70 @@
    "good": true
   },
   {
-   "text": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+   "text": "How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "text": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "How one AI tool is supercharging hacking",
+   "text": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+   "text": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Government publishes data on foreign national convictions after legal challenge",
+   "text": "Grooming gangs made victims 'dig their own graves', inquiry told",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "US says thousands of Somali refugees could be deported",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Church gave 'cult' priest licence to abuse, says victim",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "The 116-year-old Christmas tree that is still used every year",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Busker's joy as friend tops charts with Babydoll",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Missing cat found at hotel 40 miles from home",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "'Check on your mates' - the parents calling for change after their son died on a night out",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "text": "Boy's 'normal Christmas' after life-saving op",
    "source": "BBC",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Afghan men jailed for train sex attack on girl, 14",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
+   "good": true
   },
   {
    "text": "Download now",
@@ -170,16 +146,40 @@
    "good": false
   },
   {
-   "text": "A day later, England show glimpses of new era",
+   "text": "Door 'even more closed' on Endrick exit - Mourinho",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Russell leads Bath to record away win at Newcastle",
+   "text": "New Zealand lead despite another Head century",
    "source": "BBC",
    "sev": 1,
-   "good": true
+   "good": false
+  },
+  {
+   "text": "Beauden who? Russell shows off Prem star quality",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘It’s me but not me’: can AI give good beauty advice?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
   },
   {
    "text": "Predators, power trips – and pushing back: the women in comedy changing an industry in crisis",
@@ -188,45 +188,21 @@
    "good": false
   },
   {
-   "text": "Blind date: ‘It was relaxing to be with someone who hadn’t already finished his meal by my third mouthful’",
+   "text": "Our 26 favourite travel discoveries of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "From a QR code to a counter-film: the backlash against NAZA",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords | Jonathan Freedland",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+   "text": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
    "source": "Guardian",
    "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+   "source": "Guardian",
+   "sev": 2,
    "good": false
   },
   {
@@ -236,91 +212,121 @@
    "good": false
   },
   {
-   "text": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Woman very seriously injured on ride at Glasgow indoor carnival",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "British man deported from Sweden ended up sleeping rough in UK",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Tim Dowling: it’s taken a lifetime to realise which side my bread is buttered",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "This is the greatest show! Your ultimate festive movie guide 2026",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘It makes us worried about the future’: the growing fears of Britain’s Muslim communities",
+   "text": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Australia v New Zealand: second men’s Test, day three – live",
+   "text": "Julie Walters criticises Samaritans’ decision to close 100 branches",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Brentford v Newcastle United: Premier League – live",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Will Russia attack Europe? Spy agencies on what could happen next",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Alfie Allen: ‘My closest brush with the law? Being in a police chase and not getting caught’",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘This film shows the courage we need in these times’: what you told us about NAZA",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The gift that changed me: focaccia is now part of my personality – all because of a lovely leaving present",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "South Africa v England: first men’s cricket Test, day three – live",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Travis Head hits historic century before Australia collapse allows New Zealand to build lead",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Medical records, neurologist letters, MRI scans and raw data: what else were rugby’s brain injured players supposed to provide?",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Fallon Sherrock falls at first hurdle at PDC world darts with defeat by Keane Barry",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -332,33 +338,9 @@
    "good": true
   },
   {
-   "text": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Fallon Sherrock falls at first hurdle at PDC world darts with defeat against Barry",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "A chocolate box of wickets: is this really the world’s No 1 Test team? | Daniel Gallan",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
    "source": "Guardian",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
