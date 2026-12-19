@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-19T01:09:19.520Z",
+ "updated": "2026-12-19T06:52:25.359Z",
  "headlines": [
+  {
+   "text": "Cambridge chancellor denies misconduct towards students after university investigation",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
   {
    "text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
    "source": "BBC",
    "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -14,21 +32,9 @@
    "good": false
   },
   {
-   "text": "Britain can't be a 'museum state', says Burnham on Lords plans",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
    "source": "BBC",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
-   "source": "BBC",
-   "sev": 2,
    "good": false
   },
   {
@@ -38,21 +44,15 @@
    "good": false
   },
   {
-   "text": "Government publishes data on foreign national convictions after legal challenge",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Grooming gangs made victims 'dig their own graves', inquiry told",
    "source": "BBC",
    "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -68,10 +68,28 @@
    "good": false
   },
   {
-   "text": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+   "text": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
    "source": "BBC",
    "sev": 1,
    "good": false
+  },
+  {
+   "text": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The best albums and songs of 2026",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "You love your partner, but who wins the fight over where to spend Christmas?",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
   },
   {
    "text": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
@@ -80,33 +98,9 @@
    "good": false
   },
   {
-   "text": "This year's whimsical Christmas trend is easy to create at home - here's how",
+   "text": "How Tulum's 'barefoot-luxury' tourism boom went bust",
    "source": "BBC",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Why some cyclists run red lights - and what could stop them",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Weekly quiz: Which motorway inspired the poem that won this year's Turner Prize?",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "The 999 calls police say they shouldn't be answering",
-   "source": "BBC",
-   "sev": 2,
    "good": false
   },
   {
@@ -116,43 +110,43 @@
    "good": false
   },
   {
-   "text": "'Cult' priest who abused congregation members jailed",
+   "text": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
    "source": "BBC",
-   "sev": 4,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Justin Timberlake tells documentary he was abused as a toddler",
+   "text": "Government publishes data on foreign national convictions after legal challenge",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "'Check on your mates' - the parents calling for change after their son died on a night out",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "text": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
    "source": "BBC",
-   "sev": 5,
+   "sev": 3,
    "good": false
   },
   {
-   "text": "Fresh talks on future of Chagos Islands set for new year",
+   "text": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
    "text": "Afghan men jailed for train sex attack on girl, 14",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Roger becomes first chimp to get pacemaker, sanctuary says",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "US man who faced nine execution dates told by judge he can walk free from court",
    "source": "BBC",
    "sev": 4,
    "good": false
@@ -182,6 +176,36 @@
    "good": false
   },
   {
+   "text": "Russell leads Bath to record away win at Newcastle",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Predators, power trips – and pushing back: the women in comedy changing an industry in crisis",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Blind date: ‘It was relaxing to be with someone who hadn’t already finished his meal by my third mouthful’",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "From a QR code to a counter-film: the backlash against NAZA",
    "source": "Guardian",
    "sev": 1,
@@ -191,30 +215,6 @@
    "text": "King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords | Jonathan Freedland",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The 50 best TV shows of 2026: No 2 – Widow’s Bay",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘I’ll have my head up a turkey, pretending I’m not on TV!’ Janet McTeer on magic, monsters and coping with Harry Potter nerves",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "How LA turned monster El Niño storms into a 3.3bn gallon water surplus",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
@@ -248,13 +248,13 @@
    "good": false
   },
   {
-   "text": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+   "text": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "text": "British man deported from Sweden ended up sleeping rough in UK",
    "source": "Guardian",
    "sev": 2,
    "good": false
@@ -272,13 +272,13 @@
    "good": false
   },
   {
-   "text": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
+   "text": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 3,
    "good": false
   },
   {
-   "text": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
+   "text": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -290,25 +290,25 @@
    "good": false
   },
   {
-   "text": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Ask for advice, overshare and try the two-drinks trick: how to win at small talk",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "The 50 best albums of 2026: No 1 – Tinashe: Popstar",
+   "text": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
+   "text": "Tim Dowling: it’s taken a lifetime to realise which side my bread is buttered",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "This is the greatest show! Your ultimate festive movie guide 2026",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "What happened next: six people on their life-changing eclipse experiences – from marriage to giving birth",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -320,31 +320,31 @@
    "good": false
   },
   {
-   "text": "And the 2026 Braddies go to … Peter Bradshaw’s film picks of the year",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "No more stuff! The best charity gifts, experiences and subscriptions for Christmas",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Look back in wonder – but Manchester City museum leaves out certain recent history",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The Guardian’s best illustrations of 2026",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Australia v New Zealand: second men’s Test, day three – live",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Fallon Sherrock falls at first hurdle at PDC world darts with defeat against Barry",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "A chocolate box of wickets: is this really the world’s No 1 Test team? | Daniel Gallan",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -356,7 +356,7 @@
    "good": false
   },
   {
-   "text": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+   "text": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
    "source": "Guardian",
    "sev": 1,
    "good": false
