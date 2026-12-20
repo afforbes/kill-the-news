@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-19T23:23:05.575Z",
+ "updated": "2026-12-20T02:15:33.562Z",
  "headlines": [
   {
-   "text": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "text": "Briefings against King over Lords plan must stop, says No 10",
    "source": "BBC",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Police officers injured as Israel anti-government protests turn violent",
+   "source": "BBC",
+   "sev": 4,
    "good": false
   },
   {
@@ -20,15 +26,15 @@
    "good": false
   },
   {
-   "text": "King's Christmas message to come from Highgrove for first time",
+   "text": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+   "text": "King's Christmas message to come from Highgrove for first time",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
@@ -38,33 +44,51 @@
    "good": false
   },
   {
-   "text": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+   "text": "Discovering birdsong's secret language during my painful year",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
+   "text": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+   "text": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "I asked an AI bot to make my phone calls. Here's what happened",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "text": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "You love your partner, but whose family gets you for Christmas?",
+   "text": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
    "source": "BBC",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+   "source": "BBC",
+   "sev": 2,
    "good": false
   },
   {
@@ -80,12 +104,6 @@
    "good": false
   },
   {
-   "text": "Cambridge chancellor denies misconduct towards students after university investigation",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Three dead in Londonderry house fire",
    "source": "BBC",
    "sev": 4,
@@ -93,18 +111,6 @@
   },
   {
    "text": "West End star 'unnerved' after hotel staff entered room",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Sydney to host William's environmental Earthshot Prize in 2027",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -152,12 +158,6 @@
    "good": false
   },
   {
-   "text": "Match of the Day",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Pochettino was once his 'protection', now Arteta is the benchmark",
    "source": "BBC",
    "sev": 1,
@@ -176,31 +176,19 @@
    "good": false
   },
   {
-   "text": "Donnarumma slips up again to leave questions over Man City keeper",
+   "text": "Cacace beats Ball in thriller to retain world title",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Strictly Come Dancing: winners crowned in high-scoring final – as it happened",
+   "text": "Let’s dance! Calls grow for South Korea to shake up small-club dancing ban",
    "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The moment I knew: I insisted we should just be friends. Then at the airport I realised I didn’t want to leave",
-   "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
    "text": "Know your boy kibble from your body tea? A guide to this year’s UK gen-Z slang",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Our 26 favourite travel discoveries of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -212,9 +200,21 @@
    "good": false
   },
   {
+   "text": "Our 26 favourite travel discoveries of 2026",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "‘It’s me but not me’: can AI give good beauty advice?",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Predators, power trips – and pushing back: the women in comedy changing an industry in crisis",
+   "source": "Guardian",
+   "sev": 3,
    "good": false
   },
   {
@@ -230,9 +230,9 @@
    "good": false
   },
   {
-   "text": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
+   "text": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
    "source": "Guardian",
-   "sev": 4,
+   "sev": 3,
    "good": false
   },
   {
@@ -242,15 +242,15 @@
    "good": false
   },
   {
-   "text": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+   "text": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+   "text": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 3,
    "good": false
   },
   {
@@ -260,19 +260,13 @@
    "good": false
   },
   {
-   "text": "Police and courts crack down on France’s pre-Christmas protests",
+   "text": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
    "text": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis",
    "source": "Guardian",
    "sev": 2,
    "good": false
@@ -284,15 +278,21 @@
    "good": false
   },
   {
+   "text": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
+   "text": "The moment I knew: I insisted we should just be friends. Then at the airport I realised I didn’t want to leave",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
@@ -344,6 +344,12 @@
    "good": false
   },
   {
+   "text": "Nathan Aspinall fights back to beat Jimmy van Schie at PDC World Darts",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
    "source": "Guardian",
    "sev": 2,
@@ -356,9 +362,15 @@
    "good": false
   },
   {
-   "text": "Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves",
-   "source": "Guardian",
-   "sev": 1,
+   "text": "Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Justin Timberlake reveals he was sexually abused aged three while at church daycare, as singer fights back tears recalling 'heartbreak'",
+   "source": "Mail",
+   "sev": 2,
    "good": false
   },
   {
@@ -398,12 +410,6 @@
    "good": false
   },
   {
-   "text": "Justin Timberlake reveals he was sexually abused aged three while at church daycare, as singer fights back tears recalling 'heartbreak'",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "From Johnny Depp to Arnold Schwarzenegger: 14 new Christmas films to watch on Netflix, Disney+, Prime Video and more",
    "source": "Mail",
    "sev": 1,
@@ -437,12 +443,6 @@
    "text": "The moment I lost all sympathy for Russell Brand's wife Laura. What she said is SO offensive after my experiences with him: BRYONY GORDON",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices",
-   "source": "Mail",
-   "sev": 2,
    "good": false
   },
   {
