@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:11:11.930Z",
+ "updated": "2026-12-20T19:31:30.699Z",
  "headlines": [
   {
    "text": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -8,15 +8,15 @@
    "good": false
   },
   {
-   "text": "Briefings against King over Lords plan must stop, says No 10",
+   "text": "Watch: BBC reports from Hezbollah protest in Beirut",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+   "text": "Briefings against King over Lords plan must stop, says No 10",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
@@ -32,9 +32,39 @@
    "good": false
   },
   {
+   "text": "Snow is on the way - but will it last until Christmas?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Maldives says it has documents showing historic claim to Chagos Islands",
    "source": "BBC",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Safety warning issued two years before Glasgow carnival ride accident",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Root leads England to statement win in South Africa",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Iran bans sale of GTA 6 over violence and nudity",
+   "source": "BBC",
+   "sev": 2,
    "good": false
   },
   {
@@ -68,21 +98,9 @@
    "good": false
   },
   {
-   "text": "Doctors could have saved my husband's life - but they let him die",
+   "text": "Jordan executes three men over deadly church shooting",
    "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Snow is on the way - but will it last until Christmas?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Two men held after British man's death in Pakistan",
-   "source": "BBC",
-   "sev": 3,
+   "sev": 4,
    "good": false
   },
   {
@@ -92,46 +110,22 @@
    "good": false
   },
   {
-   "text": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+   "text": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Jordan executes three men over deadly church shooting",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Iran bans sale of GTA 6 over violence and nudity",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "New press-up world record goes to 98-year-old man",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "'Exceptional' stained-glass windows found in storage to go on display",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Killer whales spotted off Welsh coast 'truly remarkable'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Friends win Christmas card competition with design inspired by their heart conditions",
+   "text": "Doctors could have saved my husband's life - but they let him die",
    "source": "BBC",
    "sev": 1,
    "good": true
+  },
+  {
+   "text": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "Download now",
@@ -152,20 +146,38 @@
    "good": false
   },
   {
-   "text": "England begin Fleming era with statement win in South Africa",
+   "text": "England still 'miles off' despite SA win - Root",
    "source": "BBC",
    "sev": 1,
    "good": true
   },
   {
-   "text": "Has Tribe created selection decision? SA-England player ratings",
+   "text": "Man Utd bottom of the table at Christmas - what does history tell us?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "text": "Moyes questions desire as Everton's season continues to drift",
    "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Spurs make WSL strides as Man Utd seek forward power",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Another collapse and a worrying injury - Palace rue latest costly finale",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Will Burnham’s 10-year plan really change Britain? This family’s story shows the scale of the challenge | John Harris",
+   "source": "Guardian",
    "sev": 1,
    "good": false
   },
@@ -200,25 +212,13 @@
    "good": false
   },
   {
-   "text": "The empath strikes back",
+   "text": "Labour peers push back on Burnham plan to scrap House of Lords",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "No 10 tries to find source of briefing against king in House of Lords row",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+   "text": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
    "source": "Guardian",
    "sev": 3,
    "good": false
@@ -230,34 +230,40 @@
    "good": false
   },
   {
-   "text": "Health experts issue Christmas warning after early start to UK flu season",
+   "text": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Christmas Day temperatures in UK could hit 15C, says Met Office",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+   "text": "Trump claims US report on election fraud and foreign interference submitted",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "England deliver statement win after Atkinson and Robinson end South Africa resistance",
+   "text": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
    "text": "Romantic partners offer only modest boost to life satisfaction, study finds",
    "source": "Guardian",
    "sev": 1,
    "good": true
+  },
+  {
+   "text": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
@@ -284,16 +290,16 @@
    "good": false
   },
   {
-   "text": "How long can organisations keep your data, and should you be concerned?",
+   "text": "Can getting caught in the rain give you a cold?",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Stage Tour review – Guitar Hero revival hits a bum note",
+   "text": "Tom Gauld on Scrooge – cartoon",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
    "text": "‘Fun’ to ‘abysmal’: viewers’ verdicts on the new Pride and Prejudice",
@@ -308,45 +314,51 @@
    "good": true
   },
   {
-   "text": "Die Hard v The Muppet Christmas Carol | Culture Swap",
+   "text": "PDC World Darts second round: Beau Greaves and Luke Littler in action – live",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
+   "text": "England deliver statement win after Atkinson and Robinson end South Africa resistance",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "NFL week 15: Bengals v Panthers, Browns v Giants, Ravens v Steelers, and more – live",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Arsenal v Manchester United: Premier League – live",
+   "text": "Bristol hold off Harlequins to move into title contention before Barrett era starts",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Manchester United v Tottenham, Manchester City 5-1 Everton: Women’s Super League – live",
+   "text": "Ipswich fans turn on O’Neil after Gómez double inspires Brighton thrashing",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "US Senate sends landmark college sports overhaul to Trump’s desk",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Antti Niemi, Finnish ice hockey legend and former Stanley Cup winner, dies aged 43",
+   "text": "Antti Niemi, Finnish ice hockey legend and Stanley Cup winner, dies aged 43",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "How the Guardian ranked the 100 best male footballers in the world 2026",
+   "text": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Miliband's catastrophic embrace of Net Zero has left us with the grid on the brink of collapse and power cuts looming: ANDREW MONTFORD",
+   "source": "Mail",
+   "sev": 4,
    "good": false
   },
   {
@@ -467,12 +479,6 @@
    "text": "'Don't send me to prison': Woman's plea over prosecution for failing to pay TV licence after she accidentally cancelled direct debit",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Miliband's catastrophic embrace of Net Zero has left us with a National Grid on the brink of collapse and power cuts looming: ANDREW MONTFORD",
-   "source": "Mail",
-   "sev": 4,
    "good": false
   },
   {
