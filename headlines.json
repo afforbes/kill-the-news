@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:15:33.562Z",
+ "updated": "2026-12-20T08:40:49.383Z",
  "headlines": [
   {
    "text": "Briefings against King over Lords plan must stop, says No 10",
@@ -8,19 +8,13 @@
    "good": false
   },
   {
-   "text": "Police officers injured as Israel anti-government protests turn violent",
+   "text": "Dozens injured as Israel anti-government protests turn violent",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Strictly Come Dancing crowns its latest winner",
+   "text": "Vance calls out hecklers as he's booed at conservative conference",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -32,37 +26,19 @@
    "good": false
   },
   {
+   "text": "Strictly Come Dancing crowns its latest winner",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "King's Christmas message to come from Highgrove for first time",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Glasgow carnival ride accident 'was like watching a car crash'",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
    "text": "Discovering birdsong's secret language during my painful year",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "I asked an AI bot to make my phone calls. Here's what happened",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -74,55 +50,67 @@
    "good": false
   },
   {
+   "text": "His stunning exam results sparked suspicions of cheating, then he was found dead",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "I asked an AI bot to make my phone calls. Here's what happened",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
    "text": "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "text": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "When is the 2026 winter solstice, and what does it mean?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Three dead in Londonderry house fire",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "West End star 'unnerved' after hotel staff entered room",
+   "text": "New press-up world record goes to 98-year-old man",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Meet the 103-year-old man mistaken for a toddler",
+   "text": "Donkey twins born on farm in 'one in 10,000' Christmas miracle",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "'We got a £25 dessert for £2.87' - the discount food shoppers out on Christmas Eve",
+   "text": "'Exceptional' stained-glass windows found in storage to go on display",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -132,12 +120,6 @@
    "source": "BBC",
    "sev": 1,
    "good": true
-  },
-  {
-   "text": "Missing cat found at hotel 40 miles from home",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
   },
   {
    "text": "Download now",
@@ -158,6 +140,12 @@
    "good": false
   },
   {
+   "text": "Man Utd's January signings need 'mentality for a relegation battle'",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Pochettino was once his 'protection', now Arteta is the benchmark",
    "source": "BBC",
    "sev": 1,
@@ -170,49 +158,61 @@
    "good": false
   },
   {
-   "text": "Brook defended after ugly dismissal in first Test",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Cacace beats Ball in thriller to retain world title",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Let’s dance! Calls grow for South Korea to shake up small-club dancing ban",
+   "text": "'I don't bounce any more' - Whitaker still jumping at 71",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The empath strikes back",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Know your boy kibble from your body tea? A guide to this year’s UK gen-Z slang",
+   "text": "Die Hard v The Muppet Christmas Carol | Culture Swap",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Our 26 favourite travel discoveries of 2026",
+   "text": "The Christmas I broke the rules: I felt sad to have no roast dinner – until I tasted the Chinese hotpot",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘It’s me but not me’: can AI give good beauty advice?",
+   "text": "20 fascinating facts about turkeys: tiny boots, sperm storage – and secrets in their droppings",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Predators, power trips – and pushing back: the women in comedy changing an industry in crisis",
+   "text": "I’m worried about my friend’s partner – he shouts at his kids and it scares mine | Ask Annalisa Barbieri",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
    "source": "Guardian",
    "sev": 3,
    "good": false
@@ -224,7 +224,13 @@
    "good": false
   },
   {
-   "text": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "text": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+   "source": "Guardian",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -236,33 +242,21 @@
    "good": false
   },
   {
-   "text": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Refugee in Hull filmed being kicked in face launches legal challenge after police shut case",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+   "text": "Charities call on ministers to prioritise women’s rights at next year’s G20",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+   "text": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+   "source": "Guardian",
+   "sev": 2,
    "good": false
   },
   {
@@ -272,45 +266,75 @@
    "good": false
   },
   {
-   "text": "Will Russia attack Europe? Spy agencies on what could happen next",
+   "text": "Slide two hands across the face: how experts create AI-related signs for BSL",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "What happened next: the Peter Mandelson vetting scandal – and the downfall of Keir Starmer",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
+   "text": "Macaulay Culkin on the decks! Bob Mortimer’s Shipping Forecast! Your guide to the greatest Christmas radio",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The moment I knew: I insisted we should just be friends. Then at the airport I realised I didn’t want to leave",
+   "text": "Behind the scenes at Pinocchio panto in Edinburgh – in pictures",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll",
+   "text": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Alfie Allen: ‘My closest brush with the law? Being in a police chase and not getting caught’",
+   "text": "South Africa v England: first men’s cricket Test, day four – live",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How the Guardian ranked the 100 best male footballers in the world 2026",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Australia v New Zealand: second men’s cricket Test, day four – as it happened",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Olympics hero Toby Roberts on his year of hell: ‘I questioned if I would ever climb again’",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat",
+   "source": "Guardian",
+   "sev": 1,
    "good": false
   },
   {
@@ -320,43 +344,13 @@
    "good": false
   },
   {
-   "text": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
+   "text": "Nathan Aspinall fights back at PDC World Darts after Kumar denies De Decker",
    "source": "Guardian",
    "sev": 1,
    "good": false
-  },
-  {
-   "text": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
   },
   {
    "text": "Saracens go second after Daly and George dampen Gloucester’s fast start",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Nathan Aspinall fights back to beat Jimmy van Schie at PDC World Darts",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
    "source": "Guardian",
    "sev": 1,
    "good": false
