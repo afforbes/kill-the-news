@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:22:26.078Z",
+ "updated": "2026-12-23T01:39:46.095Z",
  "headlines": [
   {
    "text": "Police hunt seventh suspect in Joanne Young case",
@@ -14,21 +14,51 @@
    "good": false
   },
   {
-   "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "text": "Trump confirms deal to sell historic property near White House to his library foundation",
    "source": "BBC",
-   "sev": 3,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "SpaceX makes historic double catch of Starship rocket",
+   "text": "Inside Trump's $25m deal to buy American Red Cross building",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Six members of Maradona's medical team guilty of contributing to his death",
+   "text": "Teenager found with fatal stab wounds after crash",
    "source": "BBC",
-   "sev": 4,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Exceptionally mild weather could break Christmas temperature records",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+   "source": "BBC",
+   "sev": 2,
    "good": false
   },
   {
@@ -38,43 +68,31 @@
    "good": false
   },
   {
-   "text": "Festive 1p supermarket veg sale causes farmer fury",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Man convicted of threatening Andrew Mountbatten-Windsor",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Severe weather threatens busy US holiday travel",
+   "text": "SpaceX makes historic double catch of Starship rocket",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "text": "How to enjoy playing family games at Christmas (no arguments necessary)",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+   "text": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
    "text": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Why are tensions high between the US and Cuba right now?",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -92,28 +110,16 @@
    "good": false
   },
   {
-   "text": "On the front line of the fight to stop Ebola spreading in DR Congo",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Inside the benefits hotspot where young people are fighting to escape joblessness",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Iranians tell of escalating torture and executions",
+   "text": "Festive 1p supermarket veg sale causes farmer fury",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
-  },
-  {
-   "text": "Watch: Winter solstice sunrise celebrations at Stonehenge",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
   },
   {
    "text": "Rain and wind forecast ahead of mild Christmas Day",
@@ -134,7 +140,25 @@
    "good": false
   },
   {
-   "text": "'I used to dread Christmas' - an athlete's experience of festive challenges",
+   "text": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Severe weather threatens busy US holiday travel",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -146,39 +170,15 @@
    "good": false
   },
   {
-   "text": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "text": "Six members of Maradona's medical team guilty of contributing to his death",
    "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "source": "BBC",
-   "sev": 1,
+   "sev": 4,
    "good": false
   },
   {
    "text": "Deported foosball champ back in UK for Christmas",
    "source": "BBC",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Source of Mers virus cases in China remains unexplained",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -236,37 +236,37 @@
    "good": false
   },
   {
-   "text": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+   "text": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
    "source": "Guardian",
    "sev": 4,
    "good": false
   },
   {
-   "text": "UK grid operator says it may need more cash as balancing costs rise",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Man found guilty of threatening Andrew Mountbatten-Windsor",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
+   "text": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
    "source": "Guardian",
    "sev": 6,
    "good": false
   },
   {
-   "text": "El Niño to peak in January and remain ‘very strong’ for months, says UN agency",
+   "text": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Chile charges Anglo American executives over copper mine river spill",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -314,7 +314,7 @@
    "good": true
   },
   {
-   "text": "First trailer for The Legend of Zelda movie released",
+   "text": "New York governor pardons 50 Cent for decades-old drug convictions",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -362,6 +362,30 @@
    "good": false
   },
   {
+   "text": "Mother polar bear and her cub 'float hundreds of miles' to Iceland - before being shot dead",
+   "source": "Mail",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Moment jealous husband deliberately rams Mercedes carrying his cheating wife and love rival off the road before crashing outside pub",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Moment security guard beats innocent boy, 16, with belt after 'racially profiling' him as a thief at popular shopping centre",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Iran's horrific 'chickening' torture method revealed in report into regime jails where women face 'all kinds of sexual assault'",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
    "text": "Marco Pierre White's estranged wife Mati Conejero who was left devastated by acrimonious split dies aged 62 following pancreatic cancer battle",
    "source": "Mail",
    "sev": 5,
@@ -377,12 +401,6 @@
    "text": "Home is where the heart is... and it's NOT Britain! Meghan Markle 'really misses' California and still considers Montecito home despite moving back to UK, pro-Sussex magazine claims",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Mother polar bear and her cub 'float hundreds of miles' to Iceland - before being shot dead",
-   "source": "Mail",
-   "sev": 5,
    "good": false
   },
   {
@@ -404,12 +422,6 @@
    "good": false
   },
   {
-   "text": "Iran's horrific 'chickening' torture method revealed in report into regime jails where women face 'all kinds of sexual assault'",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
    "text": "I haven't owned a TV since 1985 - why should I pay £150 for the BBC? We speak to those who never tune in but will soon get a bill",
    "source": "Mail",
    "sev": 1,
@@ -419,12 +431,6 @@
    "text": "Globetrotting MPs racked up £1.6MILLION bill for 'fact-finding' jaunts to destinations including US, Brazil, Japan, India and Australia since election",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Moment security guard beats innocent boy, 16, with belt after 'racially profiling' him as a thief at popular shopping centre",
-   "source": "Mail",
-   "sev": 1,
    "good": false
   },
   {
@@ -441,12 +447,6 @@
   },
   {
    "text": "Ed Miliband and Lisa Nandy had to be split up at Cabinet meetings because they were 'always chatting'",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Moment jealous husband deliberately rams Mercedes carrying his cheating wife and love rival off the road before crashing outside pub",
    "source": "Mail",
    "sev": 1,
    "good": false
