@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-23T08:39:00.104Z",
+ "updated": "2026-12-23T16:28:11.929Z",
  "headlines": [
+  {
+   "text": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "source": "BBC",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Medals stolen from ex armed forces minister's home",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Joanne Young praised for 'remarkable' volunteering during court case",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Farage to receive state-funded armed security after increase in threats",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Mother of Henry Nowak's killer refused major deportation appeal",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Girl, 12, finds 700,000-year-old mammoth tooth",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The Man With No Name who became a giant of American cinema",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "In pictures: Legendary actor and director's life on screen and off",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
   {
    "text": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
    "source": "BBC",
@@ -8,13 +86,7 @@
    "good": false
   },
   {
-   "text": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "source": "BBC",
-   "sev": 6,
-   "good": false
-  },
-  {
-   "text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "text": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -26,73 +98,13 @@
    "good": false
   },
   {
-   "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Mistletoe claims world record for its super-sized genome",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Girl, 12, finds 700,000-year-old mammoth tooth",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "In pictures: Clint Eastwood's life on screen and off",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "How to enjoy playing family games at Christmas (no arguments necessary)",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
+   "text": "Why new US chip controls will be all but impossible to enforce",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -110,51 +122,51 @@
    "good": false
   },
   {
-   "text": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+   "text": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Why are tensions high between the US and Cuba right now?",
+   "text": "Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The night of football violence outside Villa Park that took three years to unpick",
+   "text": "Ex-officer from same Met unit as Sarah Everard's killer jailed for rape",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Mistletoe claims world record for its super-sized genome",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Teenager found with fatal stab wounds after crash",
+   "text": "Bolton Wanderers footballer charged with rape",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "text": "Travis Scott teases GTA 6 music video with Lucia actress",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Severe weather threatens busy US holiday travel",
+   "text": "Joey Barton remains in prison as bail refused",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
@@ -164,115 +176,25 @@
    "good": false
   },
   {
-   "text": "Festive 1p supermarket veg sale causes farmer fury",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "How a London insult sparked a Christmas tradition",
+   "text": "Download now",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "When are roads busiest and have I missed the last post? Your essential guide to Christmas",
-   "source": "BBC",
+   "text": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
+   "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
    "text": "Clint Eastwood – a monumental figure in movie-making",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "‘I was proud of growing bigger on camera’: Justine Lupe on pregnancy, sex anthems and TV’s kiss of the year",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Penisgate, Clicky Ponting and Man City: the year cheating rows consumed sport",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The best theatre, comedy and dance of 2026",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "What happened next: the Anne Hathaway baby bump conspiracy theory",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Survivors of England’s forced adoption scandal launch charity to ensure it is not forgotten",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘Look at the blank stares’: life for Cubans in US crosshairs becomes a desperate struggle",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-   "source": "Guardian",
-   "sev": 6,
-   "good": false
-  },
-  {
-   "text": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -284,7 +206,103 @@
    "good": false
   },
   {
-   "text": "From tax returns to KFC: what Britons do with their cash on Christmas Day",
+   "text": "The gift that changed me: the video games console that led to a career, a partner and a family",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘I was proud of growing bigger on camera’: Justine Lupe on pregnancy, sex anthems and TV’s kiss of the year",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Cambridge University chancellor and vice-chancellor both face calls to resign",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Ex-Met officer who served in same unit as Sarah Everard’s killer jailed for rape",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "‘So many systemic failings’: vulnerable prison leavers need support, say bereaved London family",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Coroner raises concerns over NHS trust after death of diabetic man left without help",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Clint Eastwood’s 10 best movies, from Dirty Harry to Unforgiven",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘I never thought I was making a western’: 60 years of The Good, the Bad and the Ugly – in pictures",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Clint Eastwood – a life in pictures",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'I have a mission' - Gavin Newsom is weighing up a 2028 run | Politics Weekly America",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘A unique, safe place’: community mourns loss of rail ticket office in digital era",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -296,249 +314,231 @@
    "good": false
   },
   {
-   "text": "Britain’s top chefs reveal their tips for cooking the perfect Christmas turkey",
+   "text": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The Christmas I broke the rules: I was young, free, far from my family – and fantastically liberated",
+   "text": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The 100 best male footballers in the world 2026 – Nos 100-11",
+   "text": "From cheese bread to Mackeson punch, the festive traditions that make hearts and tastebuds sing",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Christmas turkeys: the 10 worst films released in 2026",
+   "text": "The 20 best podcasts of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Julian Clary, Lena Dunham, Bez, Sandra Oh and more! The best Guardian portraits of 2026 – in pictures",
+   "text": "‘We got sucked into the story’: the rural Sussex church confronting its colonial legacy",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The WhatsApp trap: have hundreds of young people accused of blasphemy in Pakistan been framed?",
+   "text": "What to drink with Christmas lunch",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The best year: Before Thatcher triumphed and found her footing, in 1975, a different Britain seemed possible | Helen McCarthy",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Have you heard the one about the terrible Christmas cracker gag – and how it’s just what we all need? | Robin Ince",
+   "text": "Sara Pascoe on being a show-off, comedy, and the calf that made her a vegetarian",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "The hard right want to hijack Christmas – and Christianity. The Church of England should tell them where to go | Polly Toynbee",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The Best Year: Cool Britannia, heroin chic and the Fendi baguette bag – for fashion, 1997 was truly seismic | Morwenna Ferrier",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Home is where the heart is... and it's NOT Britain! Meghan Markle 'really misses' California and still considers Montecito home despite moving back to UK, pro-Sussex magazine claims",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Moment 'chemical rapist' Philip Young admits to police that he used Grindr to recruit men to sexually abuse his drugged and bound wife Joanne",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Mother polar bear and her cub 'float hundreds of miles' to Iceland - before being shot dead",
-   "source": "Mail",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Moment jealous husband deliberately rams Mercedes carrying his cheating wife and love rival off the road before crashing outside pub",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Moment security guard beats innocent boy, 16, with belt after 'racially profiling' him as a thief at popular shopping centre",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Iran's horrific 'chickening' torture method revealed in report into regime jails where women face 'all kinds of sexual assault'",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Marco Pierre White's estranged wife Mati Conejero who was left devastated by acrimonious split dies aged 62 following pancreatic cancer battle",
-   "source": "Mail",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Thailand sentences two men to death for raping and murdering foreign tourist, 22, and killing her teen brother in party resort",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Burnham praises communist China's 'clear direction' while plugging his 10-year plan",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Hunt for masked thugs who smashed up Range Rover with swords and poles in west London",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "I haven't owned a TV since 1985 - why should I pay £150 for the BBC? We speak to those who never tune in but will soon get a bill",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Globetrotting MPs racked up £1.6MILLION bill for 'fact-finding' jaunts to destinations including US, Brazil, Japan, India and Australia since election",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Bible worker who claims God told her she should not be forced to move to a new ministry loses bid to sue church after judge rules that the Lord's will 'is not something we can determine'",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Doctor sacked over 'laughing gas party' on children's ward is suspended from practising after sexually harassing female colleagues at Christmas parties",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Ed Miliband and Lisa Nandy had to be split up at Cabinet meetings because they were 'always chatting'",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Former Airbnb boss defeats ex-wife in multi-million-pound divorce battle after she claimed she signed 'unfair' deal whilst high on enough drugs to 'sedate a horse'",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Mayfair private members' club ordered to shut down amid claims of drink spiking and robberies by 'Somali gang'",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Young Sicilians are offered £5,000 a year to 'stay put' in bid to combat population decline on Italian island",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Heroic schoolboy, 13, saved four family members after huge blaze 'sparked by e-bike battery' ripped through their home",
-   "source": "Mail",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Meghan Markle shares another glimpse of her and Prince Harry's borrowed home - with clip of her running around with dog Pula",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "I don't want British businesses to be 'destroyed by AI slop', says Kemi - as she reveals the story behind THAT Union Jack jumper",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "HMRC accused of a 'cover-up' after hackers stole data on 8.5million taxpayers",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "RICHARD KAY: The downfall of Chris Smith, Chancellor of Cambridge University... a once-trailblazing Labour Cabinet minister brought low by an ill-advised dalliance with a young man",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Harrods versus the shoplifters: Security guards fight back against brazen thieves by forcing them back inside - without a police officer in sight",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Newlywed, 60, died of Legionnaires' disease picked up in honeymoon suite hot tub days after getting hitched - as hotel operator fined £129,000",
+   "text": "Britain could block Argentina's bid to join Pacific trade deal due to 'economic warfare' against Falklands",
    "source": "Mail",
    "sev": 3,
    "good": false
   },
   {
-   "text": "AI 'could blast £110bn-a-year hole in Britain's public finances' as companies replace workers with robots",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Labour's £5.9bn raid on students keeps lid on borrowing as Government spending and interest on public sector debt mountain surge",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "UK economic growth downgraded in third quarter as households see disposable incomes stall",
+   "text": "Well-rested Andy Burnham 'living his best life watching Everton' while Louise Haigh 'does the hard yards', say allies of PM's deputy in explosive claims that threaten a rift in Labour",
    "source": "Mail",
    "sev": 2,
    "good": false
   },
   {
-   "text": "The Morning Poll: Are Christmas chocolate selection tubs still worth buying?",
+   "text": "Clint Eastwood: The Hollywood cowboy who rounded up countless women, racked up innumerable affairs and had eight children by six women... but was adored by middle America",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "NHS doctor who called David Lammy a 'monkey bought by Zionists' avoids being struck off medical register",
+   "text": "The imam who stole Christmas: Preacher at Rotherham mosque tells followers advent calendars, festive jumpers and even saying 'Merry Christmas' are banned, as he mocks Jesus and calls Christianity 'stupid'",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Fugitive billionaire's son suspected of murdering beautiful student in London laughs as he hints another man was involved... but could release of more Epstein Files offer fresh hope of solving 18-year mystery?",
+   "source": "Mail",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Ex-Armed Forces Minister Al Carns reveals all his military medals have been stolen in home burglary as he urges thieves to 'hand them back'",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Grandmother, 79, is fined £150 for littering after tissue falls out of her pocket as she tries to give change to rough sleeper",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'Like a tornado ripping through my heart': Mother reveals heartbreaking moment she found out her son plunged to his death from balcony after looking out for pizza delivery",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Mother of Henry Nowak's killer loses initial bid to challenge deportation to India after being freed from prison under Labour's early release scheme",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Barbour hit by cyber attack: Hackers steal names, email addresses and telephone numbers of clothing and lifestyle company's customers",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Delivery driver sexually assaulted woman after tricking his way into her home using fake parcel",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Historic Black Boy figure to be moved from town's clock tower after 250 years and placed inside so it is 'no longer on public display'",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Moment masseur who sexually assaulted 17 women before he was snared by his own Strava runs away from one of his victims after attacking her on night-time walk",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Pupils could be banned from singing Christmas carols under SNP plans to curb 'worship' in non-religious state schools",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Is Harry here to stay? Duke of Sussex switches his country of residence from US to UK months after shock return with family",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "British world table foosball champion detained by ICE and kicked out of the United States reunites with family days before Christmas",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Russia blew up Serbian munitions factory with armed drone swarm, Western spies believe as death toll climbs",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Angela Rayner reveals her Christmas morning tipple of choice... a BuzzBall",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Vets must publish lists breaking down costs in major clampdown after watchdog probe into pet rip-offs found prices rising at twice rate of inflation",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Never Knowingly Hazardous: Grandmother, 73, wins £9,000 after fracturing her shoulder tripping over John Lewis Christmas cracker display",
+   "source": "Mail",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Woman, 32, appears in court accused of murdering 60-year-old mother-of-two in Welsh seaside town",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Furious residents demand half-built luxury estate of unfinished £475,000 homes be bulldozed after being left to rot for 16 years",
    "source": "Mail",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "The Battle of Blackheath is NOT over! Angela Rayner considers pleas from celebs Jude Law, Sarah Hadland and Mark Knopfler to halt 45-home new-build plan",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Former British soldier facing second Christmas behind bars as he awaits extradition over sex worker's murder",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Birmingham council accused of 'driving communities apart' for posting picture which included Palestine flags after Union Jack ban",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Andrew Mountbatten-Windsor's bodyguards quizzed by Met Police over sexual abuse claims against Jeffrey Epstein in UK",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Austrian man is threatened with jail and fined for repeatedly waking up furious neighbour with his 5am alarm clock",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "ISIS fanatics are hunting and beheading Christians in Mozambique with 'infidel' victims chosen because of their religion, churches reveal",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Burnham 'set to halve the number of police forces' in radical shake-up - but PM 'shuns more drastic action' wanted by Home Secretary and Scotland Yard",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Moment Amazon driver is caught on doorbell camera brazenly throwing Christmas present in front garden, 'destroying' gift inside",
+   "source": "Mail",
+   "sev": 1,
    "good": false
   }
  ]
