@@ -1,22 +1,16 @@
 {
- "updated": "2026-12-24T16:19:30.428Z",
+ "updated": "2026-12-24T21:25:47.061Z",
  "headlines": [
   {
-   "text": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "text": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "text": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
    "source": "BBC",
    "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Drone restrictions introduced at over 150 UK defence sites",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -32,19 +26,19 @@
    "good": false
   },
   {
-   "text": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "At least 19 people killed in suicide bombing at Pakistan funeral",
    "source": "BBC",
    "sev": 6,
    "good": false
   },
   {
-   "text": "Australian mainland set for first white Christmas in 20 years",
+   "text": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Where's Santa? Follow his sleigh with US military's annual tracker",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -56,85 +50,7 @@
    "good": false
   },
   {
-   "text": "Medal thieves are scum of the earth, MP Carns says",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Sale of Meta smart glasses banned in Netherlands",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Chris Mason: How a chart about disposable income helps explain politics now",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Why the King's Christmas message is coming from Highgrove this year",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Are female athletes being left behind in battle for brand power?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Watch: Santa takes to the slopes, seas and skies around the world",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Smithfield Market holds Christmas Eve meat auction",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "UK could see one of its warmest Christmas Days on record",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "text": "Sharon Osbourne donation feeds hundreds at Christmas meal",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -146,19 +62,73 @@
    "good": false
   },
   {
-   "text": "'I feel like an alien' says Zoella as she returns to YouTube",
+   "text": "Exceptionally mild Christmas puts century-old record at risk",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Boys, 15, face attempted murder charges over shooting",
+   "text": "The snow art Christmas scenes that have taken over part of Glasgow",
    "source": "BBC",
-   "sev": 5,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "One in four Church of England senior bishop posts vacant at Christmas",
+   "text": "Chris Mason: How a chart about disposable income helps explain politics now",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Take on BBC Sport's Christmas crossword",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Drone restrictions introduced at over 150 UK defence sites",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Medal thieves are scum of the earth, MP Carns says",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Tube strike on New Year's Eve called off",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "One in four senior bishop posts vacant at Christmas",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -176,7 +146,37 @@
    "good": true
   },
   {
+   "text": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Barry to remain with England as Ipswich move off",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How England might reshuffle with Tribe 'in isolation' after illness",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Draper won't make injury comeback in Australia",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -218,6 +218,12 @@
    "good": true
   },
   {
+   "text": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "Make it easier for women to have babies, says Bridget Phillipson",
    "source": "Guardian",
    "sev": 1,
@@ -230,21 +236,27 @@
    "good": false
   },
   {
-   "text": "Russia summons former UK defence secretary Ben Wallace to military court",
+   "text": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+   "text": "Several UK festive swims cancelled over new water safety guidelines",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+   "text": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+   "source": "Guardian",
+   "sev": 1,
    "good": false
   },
   {
@@ -254,19 +266,7 @@
    "good": false
   },
   {
-   "text": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Stunning supermoon lights up Christmas Eve sky",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -284,6 +284,12 @@
    "good": false
   },
   {
+   "text": "I’ve been stressed for weeks ahead of Christmas. How do I tolerate my intolerable family? | Leading questions",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "‘Taking control back’: the local communities prepping for climate catastrophe",
    "source": "Guardian",
    "sev": 2,
@@ -293,12 +299,6 @@
    "text": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "I’ve been stressed for weeks ahead of Christmas. How do I tolerate my intolerable family? | Leading questions",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
