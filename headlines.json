@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:28:26.319Z",
+ "updated": "2026-12-24T01:46:07.099Z",
  "headlines": [
   {
    "text": "Two-day Christmas ceasefire between Ukraine and Russia begins",
@@ -8,9 +8,9 @@
    "good": false
   },
   {
-   "text": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+   "text": "Drone restrictions introduced at over 150 UK defence sites",
    "source": "BBC",
-   "sev": 5,
+   "sev": 1,
    "good": false
   },
   {
@@ -20,9 +20,15 @@
    "good": false
   },
   {
-   "text": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+   "text": "Who died in 2026? Notable deaths of the year",
    "source": "BBC",
-   "sev": 1,
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "US and China agree to extend trade truce by six months",
+   "source": "BBC",
+   "sev": 2,
    "good": false
   },
   {
@@ -32,21 +38,27 @@
    "good": false
   },
   {
-   "text": "Man jailed after abuse victim signalled stranger",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "text": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
    "source": "BBC",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "source": "BBC",
+   "sev": 2,
    "good": false
   },
   {
@@ -62,9 +74,9 @@
    "good": false
   },
   {
-   "text": "Mother of Henry Nowak's killer refused major deportation appeal",
+   "text": "The complicated politics of Clint Eastwood",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
@@ -74,7 +86,7 @@
    "good": false
   },
   {
-   "text": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+   "text": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -92,13 +104,31 @@
    "good": false
   },
   {
+   "text": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Final supermoon of 2026 to brighten UK skies tonight",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "How to enjoy playing family games at Christmas (no arguments necessary)",
+   "text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The Papers: 'A fistful of memories and 'Have more babies'",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -110,25 +140,7 @@
    "good": false
   },
   {
-   "text": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Why new US chip controls will be all but impossible to enforce",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Lily Collins hints Emily in Paris could return after final series",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -137,6 +149,12 @@
    "text": "Girl, 12, finds 700,000-year-old mammoth tooth",
    "source": "BBC",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Man jailed after abuse victim signalled stranger",
+   "source": "BBC",
+   "sev": 4,
    "good": false
   },
   {
@@ -159,24 +177,6 @@
   },
   {
    "text": "Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Ex-officer from same Met unit as Sarah Everard's killer jailed for rape",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Joey Barton remains in prison as bail refused",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Exceptionally mild weather could break Christmas temperature records",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -224,6 +224,12 @@
    "good": false
   },
   {
+   "text": "Burnham puts homelessness pledge at heart of first Christmas message",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation",
    "source": "Guardian",
    "sev": 2,
@@ -236,9 +242,9 @@
    "good": false
   },
   {
-   "text": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+   "text": "Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 2,
    "good": false
   },
   {
@@ -248,27 +254,21 @@
    "good": false
   },
   {
-   "text": "Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
+   "text": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+   "source": "Guardian",
+   "sev": 3,
    "good": false
   },
   {
    "text": "Cambridge academics to file formal complaints over alleged governance and oversight failures",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘So many systemic failings’: vulnerable prison leavers need support, say bereaved London family",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Former Labour aide sentenced for expenses fraud",
-   "source": "Guardian",
-   "sev": 3,
    "good": false
   },
   {
@@ -281,6 +281,12 @@
    "text": "‘A unique, safe place’: community mourns loss of rail ticket office in digital era",
    "source": "Guardian",
    "sev": 3,
+   "good": false
+  },
+  {
+   "text": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
+   "source": "Guardian",
+   "sev": 1,
    "good": false
   },
   {
@@ -332,10 +338,10 @@
    "good": false
   },
   {
-   "text": "The best year: Before Thatcher triumphed and found her footing, in 1975, a different Britain seemed possible | Helen McCarthy",
+   "text": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
    "text": "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
@@ -356,8 +362,8 @@
    "good": false
   },
   {
-   "text": "Yes, it’s nativity season – and here’s why you must fight the urge to post footage of your child online | Lola Okolosie",
-   "source": "Guardian",
+   "text": "Clint Eastwood: The Hollywood cowboy who rounded up countless women, racked up innumerable affairs and had eight children by six women... but was adored by middle America",
+   "source": "Mail",
    "sev": 1,
    "good": false
   },
@@ -419,12 +425,6 @@
    "text": "Well-rested Andy Burnham 'living his best life watching Everton' while Louise Haigh 'does the hard yards', say allies of PM's deputy in explosive claims that threaten a rift in Labour",
    "source": "Mail",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Clint Eastwood: The Hollywood cowboy who rounded up countless women, racked up innumerable affairs and had eight children by six women... but was adored by middle America",
-   "source": "Mail",
-   "sev": 1,
    "good": false
   },
   {
