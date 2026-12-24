@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-24T08:39:43.125Z",
+ "updated": "2026-12-24T16:19:30.428Z",
  "headlines": [
   {
-   "text": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "text": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
    "source": "BBC",
    "sev": 3,
    "good": false
@@ -14,73 +20,73 @@
    "good": false
   },
   {
+   "text": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "Who died in 2026? Notable deaths of the year",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "One in four Church of England senior bishop posts vacant at Christmas",
+   "text": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+   "text": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "source": "BBC",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Australian mainland set for first white Christmas in 20 years",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Final and biggest supermoon of 2026 brightens night sky around the world",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The complicated politics of Clint Eastwood",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
+   "text": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Peru landslide death toll jumps as rescue efforts continue",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "US and China agree to extend trade truce by six months",
+   "text": "Medal thieves are scum of the earth, MP Carns says",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Farage taxes not being investigated by HMRC, Reform UK says",
+   "text": "Sale of Meta smart glasses banned in Netherlands",
    "source": "BBC",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Chris Mason: How a chart about disposable income helps explain politics now",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Why the King's Christmas message is coming from Highgrove this year",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
    "text": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Watch: Santa takes to the slopes, seas and skies around the world",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -92,7 +98,7 @@
    "good": false
   },
   {
-   "text": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+   "text": "Watch: Santa takes to the slopes, seas and skies around the world",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -104,25 +110,7 @@
    "good": false
   },
   {
-   "text": "The Papers: 'A fistful of memories and 'Have more babies'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "O Come All Ye Faithfuls: How to play The Traitors this Christmas",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -134,43 +122,49 @@
    "good": false
   },
   {
-   "text": "£50k reward offered in hunt for ex-minister's stolen medals",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "text": "Smithfield Market holds Christmas Eve meat auction",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "text": "UK could see one of its warmest Christmas Days on record",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "BBC appeals to UN against Iran after being called 'military target'",
+   "text": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Man jailed after abuse victim signalled stranger",
+   "text": "Nasa shares image of 'Christmas Tree' star cluster",
    "source": "BBC",
-   "sev": 4,
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'I feel like an alien' says Zoella as she returns to YouTube",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Boys, 15, face attempted murder charges over shooting",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "One in four Church of England senior bishop posts vacant at Christmas",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
    "text": "Download now",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "RAYE performs her Mercury Prize-winning album with a live orchestra",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -182,87 +176,93 @@
    "good": true
   },
   {
-   "text": "The 2026 sports time capsule: 20 stories we want to remember",
+   "text": "Barry to remain with England as Ipswich move off",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
+   "text": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘He just thinks he’s a monster’: Josh Finan on playing a tormented prison teacher, an addict and Gerry Adams",
+   "text": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How Christians and the Manchester counterculture came together to protect a communist at Christmas",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Make it easier for women to have babies, says Bridget Phillipson",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Russia summons former UK defence secretary Ben Wallace to military court",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Emily in Paris final season review – watching this is an absolute chore",
+   "text": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Stunning supermoon lights up Christmas Eve sky",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The best art, photography and architecture of 2026 – from the Bayeux tapestry to Tracey Emin laid bare",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-   "source": "Guardian",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-   "source": "Guardian",
-   "sev": 2,
    "good": false
   },
   {
@@ -272,49 +272,43 @@
    "good": false
   },
   {
-   "text": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+   "text": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "If the Commonwealth must change to survive, what could it become?",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+   "text": "‘Taking control back’: the local communities prepping for climate catastrophe",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "I’ve been stressed for weeks ahead of Christmas. How do I tolerate my intolerable family? | Leading questions",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "How 2026 turned into an ‘omni-crisis’ for the University of Cambridge",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+   "text": "The 100 best male footballers in the world 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "You be the judge: My wife is a rector. Should she move her Christmas Day services to fit round our meals?",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Around the world in 50 cities: the big Christmas travel quiz",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The Christmas I broke the rules: I was on holiday in Colombia – and my feet were covered in pus-filled bites",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "What to watch this Christmas, by Guardian culture experts | The Close Up",
+   "text": "The 10 best folk albums of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -326,13 +320,31 @@
    "good": false
   },
   {
+   "text": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Most people thought Clint Eastwood was a Republican. The truth was complicated | David Smith",
+   "text": "We need longer tables to counter hate crime in the UK – not higher walls | Aamna Mohdin",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -344,25 +356,13 @@
    "good": false
   },
   {
-   "text": "Self-censorship is one of the most insidious issues of our time: please help us combat it",
+   "text": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Clint Eastwood: The Hollywood cowboy who rounded up countless women, racked up innumerable affairs and had eight children by six women... but was adored by middle America",
+   "text": "The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America",
    "source": "Mail",
    "sev": 1,
    "good": false
