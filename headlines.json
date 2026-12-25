@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:25:47.061Z",
+ "updated": "2026-12-25T01:40:40.424Z",
  "headlines": [
   {
    "text": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
@@ -14,21 +14,45 @@
    "good": false
   },
   {
-   "text": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+   "text": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Who died in 2026? Notable deaths of the year",
+   "text": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Spacewalk disrupted by 'finicky' connector on International Space Station",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Storms bring flight chaos and flood warnings to US",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "text": "What it's like to work the Christmas shift - by those on the NHS front line",
    "source": "BBC",
-   "sev": 6,
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Warning for festive swims as large waves and high tides forecast",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Emotional tributes to Glen Hansard at Dublin Christmas Eve busk",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -38,31 +62,25 @@
    "good": false
   },
   {
-   "text": "Where's Santa? Follow his sleigh with US military's annual tracker",
+   "text": "Congo river floods kill dozens in Kinshasa",
+   "source": "BBC",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Where's Santa? Trump answers kids' calls to Norad tracker",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+   "text": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Nasa shares image of 'Christmas Tree' star cluster",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Exceptionally mild Christmas puts century-old record at risk",
+   "text": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -86,49 +104,43 @@
    "good": false
   },
   {
-   "text": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Drone restrictions introduced at over 150 UK defence sites",
+   "text": "Flu cases in hospital ease but numbers remain high",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Exceptionally mild Christmas puts century-old record at risk",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "text": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "source": "BBC",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Demand for cash jumps in Canada after cyber-attack warning",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Medal thieves are scum of the earth, MP Carns says",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Tube strike on New Year's Eve called off",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "One in four senior bishop posts vacant at Christmas",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -146,25 +158,19 @@
    "good": true
   },
   {
-   "text": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+   "text": "Who will be football's winners and losers in 2027? BBC Sport predictions",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Barry to remain with England as Ipswich move off",
+   "text": "Briton Cameron outpoints Mayer in enthralling title rematch",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "How England might reshuffle with Tribe 'in isolation' after illness",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "text": "Paul knocked out before farcical KSI confrontation",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -176,8 +182,8 @@
    "good": false
   },
   {
-   "text": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
-   "source": "BBC",
+   "text": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+   "source": "Guardian",
    "sev": 1,
    "good": false
   },
@@ -212,25 +218,19 @@
    "good": false
   },
   {
-   "text": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
    "text": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Make it easier for women to have babies, says Bridget Phillipson",
+   "text": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+   "text": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
    "source": "Guardian",
    "sev": 2,
    "good": false
@@ -260,9 +260,9 @@
    "good": false
   },
   {
-   "text": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "text": "Kate says need for connection ‘never greater’ in Christmas message",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
@@ -290,6 +290,18 @@
    "good": false
   },
   {
+   "text": "Overstuffed? How to reduce that bloated feeling when you’re too full at Christmas",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
    "text": "‘Taking control back’: the local communities prepping for climate catastrophe",
    "source": "Guardian",
    "sev": 2,
@@ -299,18 +311,6 @@
    "text": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "The 100 best male footballers in the world 2026",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The 10 best folk albums of 2026",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
