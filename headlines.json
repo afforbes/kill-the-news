@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:26:26.201Z",
+ "updated": "2026-12-25T21:29:46.080Z",
  "headlines": [
   {
    "text": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
@@ -14,7 +14,7 @@
    "good": false
   },
   {
-   "text": "Camilla misses traditional service at Sandringham due to flu",
+   "text": "Strictly Come Dancing crowns its Christmas champions",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -50,21 +50,9 @@
    "good": false
   },
   {
-   "text": "Couple who let a stranger in at Christmas hope their story has inspired others",
+   "text": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
    "source": "BBC",
    "sev": 1,
-   "good": true
-  },
-  {
-   "text": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "What it's like to work the Christmas shift - by those on the NHS front line",
-   "source": "BBC",
-   "sev": 2,
    "good": false
   },
   {
@@ -86,7 +74,31 @@
    "good": false
   },
   {
-   "text": "UK records its mildest Christmas Day morning on record",
+   "text": "UK sees one of its mildest Christmas Days on record",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Bruce Willis' wife calls for US dementia registry",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Camilla misses traditional service at Sandringham due to flu",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -101,18 +113,6 @@
    "text": "Murder arrest after man found stabbed in Birmingham house",
    "source": "BBC",
    "sev": 6,
-   "good": false
-  },
-  {
-   "text": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-   "source": "BBC",
-   "sev": 2,
    "good": false
   },
   {
@@ -164,6 +164,24 @@
    "good": false
   },
   {
+   "text": "This year I spoke out about predatory behaviour – and discovered an army of people who care | Lucy Beaumont",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "We can be heroes: the inspiring people we met around the world in 2026",
    "source": "Guardian",
    "sev": 1,
@@ -182,21 +200,9 @@
    "good": true
   },
   {
-   "text": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+   "text": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
    "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Experience: I turned myself into a human chatbot",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Christmas Day TV: Richard Curtis returns with a new romcom – and the leading lady is a penguin",
-   "source": "Guardian",
-   "sev": 1,
+   "sev": 3,
    "good": false
   },
   {
@@ -218,6 +224,12 @@
    "good": false
   },
   {
+   "text": "Potent US Christmas storm knocks out power and disrupts travel",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
    "source": "Guardian",
    "sev": 3,
@@ -227,12 +239,6 @@
    "text": "Alarm at US building new Jerusalem embassy on Palestinian land",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
@@ -260,7 +266,19 @@
    "good": false
   },
   {
+   "text": "The party that went wrong: I ate some cake. Then some more. Suddenly I was catatonic",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "The gift that changed me: I opened the music box – and was suddenly in another world",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Strictly Come Dancing Christmas Special 2026 – join in the cha-cha-chat",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -272,31 +290,13 @@
    "good": false
   },
   {
-   "text": "Children’s and teens roundup – the best new picture books and novels",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "From Robert Pattinson to Grand Theft Auto VI: it’s the 2026 pop culture quiz",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The party that went wrong: I ate some cake. Then some more. Suddenly I was catatonic",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "The best of the long read in 2026",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "This year I spoke out about predatory behaviour – and discovered an army of people who care | Lucy Beaumont",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -338,9 +338,9 @@
    "good": false
   },
   {
-   "text": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
+   "text": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
