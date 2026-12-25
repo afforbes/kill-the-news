@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-25T01:40:40.424Z",
+ "updated": "2026-12-25T08:51:56.365Z",
  "headlines": [
   {
-   "text": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "text": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "text": "'We're on constant combat alert': Unease near front line as ceasefire begins",
    "source": "BBC",
    "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Royal Family to attend traditional service at Sandringham",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -21,12 +27,6 @@
   },
   {
    "text": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Spacewalk disrupted by 'finicky' connector on International Space Station",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -44,37 +44,13 @@
    "good": false
   },
   {
-   "text": "Warning for festive swims as large waves and high tides forecast",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Emotional tributes to Glen Hansard at Dublin Christmas Eve busk",
+   "text": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Congo river floods kill dozens in Kinshasa",
-   "source": "BBC",
-   "sev": 6,
-   "good": false
-  },
-  {
-   "text": "Where's Santa? Trump answers kids' calls to Norad tracker",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+   "text": "The Nairobi roundabout home to 50 churches",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -86,49 +62,43 @@
    "good": false
   },
   {
-   "text": "The snow art Christmas scenes that have taken over part of Glasgow",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Chris Mason: How a chart about disposable income helps explain politics now",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Take on BBC Sport's Christmas crossword",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Flu cases in hospital ease but numbers remain high",
+   "text": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Exceptionally mild Christmas puts century-old record at risk",
+   "text": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "text": "Man, 18, dies after being hit by police car",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Exceptionally mild weather puts century-old record at risk",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Where's Santa? Trump answers kids' calls to Norad tracker",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Congo river floods kill dozens in Kinshasa",
    "source": "BBC",
    "sev": 6,
    "good": false
   },
   {
-   "text": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+   "text": "Emotional tributes to Glen Hansard at Dublin Christmas Eve busk",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -140,7 +110,7 @@
    "good": false
   },
   {
-   "text": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "text": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -158,7 +128,19 @@
    "good": true
   },
   {
+   "text": "The 26 best sports photos of 2026 - and the stories behind them",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "BBC Sport's big cricket quiz of the year",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -176,9 +158,39 @@
    "good": false
   },
   {
-   "text": "Draper won't make injury comeback in Australia",
+   "text": "What is it like to play sport on Christmas Day?",
    "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace",
+   "source": "Guardian",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Experience: I turned myself into a human chatbot",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The gift that changed me: my mother made me a recipe book for my 21st – and gave me a new sense of self",
+   "source": "Guardian",
+   "sev": 1,
    "good": false
   },
   {
@@ -194,45 +206,15 @@
    "good": false
   },
   {
-   "text": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+   "text": "Most Britons uncomfortable over use of smart glasses, poll finds",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position",
+   "text": "Former head of civil service says he is ‘big into’ power of AI to transform state",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "How Christians and the Manchester counterculture came together to protect a communist at Christmas",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "source": "Guardian",
-   "sev": 2,
    "good": false
   },
   {
@@ -242,21 +224,27 @@
    "good": false
   },
   {
+   "text": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
    "text": "Several UK festive swims cancelled over new water safety guidelines",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+   "text": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
    "source": "Guardian",
-   "sev": 4,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+   "text": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
@@ -266,25 +254,43 @@
    "good": false
   },
   {
-   "text": "Stunning supermoon lights up Christmas Eve sky",
+   "text": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Alarm at US building new Jerusalem embassy on Palestinian land",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Could an exit tax end Italy’s position as a haven for the super-rich?",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "If the Commonwealth must change to survive, what could it become?",
+   "text": "The Christmas I broke the rules: I had Covid and spent the day alone, with a vegan cheeseboard",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "I’ve been stressed for weeks ahead of Christmas. How do I tolerate my intolerable family? | Leading questions",
+   "text": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The Sheffield Carols at Christmas – in pictures",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -296,49 +302,25 @@
    "good": false
   },
   {
-   "text": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "‘Taking control back’: the local communities prepping for climate catastrophe",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "The best of the long read in 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "We need longer tables to counter hate crime in the UK – not higher walls | Aamna Mohdin",
+   "text": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes",
+   "text": "The best year: In 1986, my lab made a discovery that would change our understanding of life | Paul Nurse",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -357,6 +339,12 @@
   },
   {
    "text": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "A mystery in my apartment building offered a twist on the Christmas story | Yahia Lababidi",
    "source": "Guardian",
    "sev": 1,
    "good": false
