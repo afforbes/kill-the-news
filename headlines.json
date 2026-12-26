@@ -1,14 +1,8 @@
 {
- "updated": "2026-12-26T14:49:42.071Z",
+ "updated": "2026-12-26T19:21:23.040Z",
  "headlines": [
   {
    "text": "Police investigating double murderer Simon Levy over new sexual assault reports",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Russia resumes strikes across Ukraine after ceasefire ends",
    "source": "BBC",
    "sev": 4,
    "good": false
@@ -20,13 +14,31 @@
    "good": false
   },
   {
-   "text": "Heavy rain and strong winds to disrupt Boxing Day plans",
+   "text": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Boxing Day sales off to steady start, early data suggests",
+   "text": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Watch: Are Boxing Day sales as popular as they used to be?",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -38,25 +50,7 @@
    "good": false
   },
   {
-   "text": "Harry Potter fans and critics give their verdicts on new TV show",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Squeezable and stretchable - the year of the squishy",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "How to make money from unwanted Christmas presents",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The ice swimmer who lost her tolerance to cold and then found it again",
+   "text": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -68,39 +62,33 @@
    "good": true
   },
   {
-   "text": "Watch: Thousands gather on beaches for festive swims",
+   "text": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Unlicensed betting sponsors to be banned from Premier League",
+   "text": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Heavy rain and strong winds sweep in on Boxing Day",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Man arrested on suspicion of Christmas Day murder",
+   "text": "Hezbollah protests hit airport again after Christmas pause in Beirut",
    "source": "BBC",
-   "sev": 4,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Two men die in Christmas Day house fire",
+   "text": "Temba Bavuma battles before England dismiss South Africa for 247",
    "source": "BBC",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Japan's defence minister admits failures over soldier's death",
-   "source": "BBC",
-   "sev": 4,
    "good": false
   },
   {
@@ -108,6 +96,12 @@
    "source": "BBC",
    "sev": 1,
    "good": true
+  },
+  {
+   "text": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
   },
   {
    "text": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
@@ -158,9 +152,21 @@
    "good": true
   },
   {
+   "text": "Bavuma battles before England dismiss South Africa for 247",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "‘She said, your eyes just took my breath away’: the women ‘groomed’ by their female therapists",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+   "source": "Guardian",
+   "sev": 2,
    "good": false
   },
   {
@@ -170,10 +176,10 @@
    "good": false
   },
   {
-   "text": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
+   "text": "If AI is so good, why is no one using it? | Eduardo Porter",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
    "text": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
@@ -188,7 +194,7 @@
    "good": false
   },
   {
-   "text": "Blind date: ‘I accidentally pulled a face when he mentioned a mutual acquaintance’",
+   "text": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -200,15 +206,9 @@
    "good": false
   },
   {
-   "text": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+   "text": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
    "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
-   "source": "Guardian",
-   "sev": 1,
+   "sev": 6,
    "good": false
   },
   {
@@ -218,7 +218,19 @@
    "good": false
   },
   {
-   "text": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+   "text": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Hull City v Liverpool: Premier League – live",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -230,22 +242,10 @@
    "good": false
   },
   {
-   "text": "Aston Villa 2-0 Leeds United: Premier League – live reaction",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "King Charles wins Christmas Day TV ratings battle",
    "source": "Guardian",
    "sev": 1,
    "good": true
-  },
-  {
-   "text": "‘We all need a bit more love in this world’: the English town home to two new romance bookshops",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
   },
   {
    "text": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
@@ -254,15 +254,9 @@
    "good": false
   },
   {
-   "text": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "text": "Hundreds flood streets of London for Critical Mass Christmas Day bike ride – in pictures",
    "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
-   "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
@@ -272,19 +266,25 @@
    "good": false
   },
   {
-   "text": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+   "text": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘Tastes like a celebration’: our favorite leftover recipes, from extra cheesy enchiladas to zippy cranberry scones",
+   "text": "Massive missions and family play-alongs: 15 great games to binge on into next year",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
-   "text": "The big books quiz of 2026",
+   "text": "‘We all need a bit more love in this world’: the English town home to two new romance bookshops",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -296,43 +296,43 @@
    "good": false
   },
   {
-   "text": "Year in wildlife – in pictures",
+   "text": "Newcastle United v Manchester City: Premier League – live",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "South Africa v England: second men’s cricket Test, day one – live",
+   "text": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Maddison’s early goal rewards tenacious Spurs and extends Bournemouth’s lean run",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+   "text": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "King George VI Chase at Kempton and more: Boxing Day horse racing – live",
+   "text": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+   "text": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
+   "text": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
    "source": "Guardian",
    "sev": 1,
    "good": false
