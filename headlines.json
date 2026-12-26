@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-25T21:29:46.080Z",
+ "updated": "2026-12-26T01:34:25.270Z",
  "headlines": [
+  {
+   "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
   {
    "text": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
    "source": "BBC",
@@ -20,7 +26,7 @@
    "good": false
   },
   {
-   "text": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "text": "Harry Potter fans and critics give their verdicts on new TV show",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -32,43 +38,55 @@
    "good": false
   },
   {
+   "text": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The ice swimmer who lost her tolerance to cold... and then found it again",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "China warns of global economic chaos over US chip law",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Harry Potter fans and critics give their verdicts on new TV show",
+   "text": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+   "text": "German voice actors fear being dubbed out of existence by AI",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
    "text": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The 26 best sports photos of 2026 - and the stories behind them",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Why the world's seemingly unshakeable powers may be more fragile than they look",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -81,30 +99,6 @@
   },
   {
    "text": "Bruce Willis' wife calls for US dementia registry",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Camilla misses traditional service at Sandringham due to flu",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -140,6 +134,12 @@
    "good": false
   },
   {
+   "text": "The 26 best sports photos of 2026 - and the stories behind them",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Tribe out of tour after Christmas Eve eye surgery",
    "source": "BBC",
    "sev": 1,
@@ -158,8 +158,8 @@
    "good": false
   },
   {
-   "text": "What is it like to play sport on Christmas Day?",
-   "source": "BBC",
+   "text": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness",
+   "source": "Guardian",
    "sev": 1,
    "good": false
   },
@@ -194,21 +194,15 @@
    "good": false
   },
   {
-   "text": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
    "text": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
    "source": "Guardian",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "text": "Nato to bolster defences after suspected Russian missile shot down over Finland",
    "source": "Guardian",
-   "sev": 6,
+   "sev": 5,
    "good": false
   },
   {
@@ -278,12 +272,6 @@
    "good": false
   },
   {
-   "text": "Strictly Come Dancing Christmas Special 2026 – join in the cha-cha-chat",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Phone sick: can a weekend away at a silent retreat calm my algorithm-addled brain?",
    "source": "Guardian",
    "sev": 1,
@@ -296,10 +284,22 @@
    "good": false
   },
   {
+   "text": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "The best of the long read in 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
+  },
+  {
+   "text": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
   },
   {
    "text": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
@@ -333,12 +333,6 @@
   },
   {
    "text": "What other tests can you do on Boxing Day? | Jess Harwood",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
    "source": "Guardian",
    "sev": 1,
    "good": false
