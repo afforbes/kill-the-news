@@ -1,50 +1,38 @@
 {
- "updated": "2026-12-27T09:19:19.669Z",
+ "updated": "2026-12-27T16:31:03.261Z",
  "headlines": [
   {
-   "text": "England faces more water restrictions this summer unless heavy rain falls",
+   "text": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "source": "BBC",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Hezbollah's top military commander killed in Israeli air strike",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "text": "El Niño-linked heatwave in Bolivia kills 13, president says",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+   "text": "Two police motorcyclists seriously injured in M40 crash",
    "source": "BBC",
-   "sev": 2,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "Man charged with murdering woman on Christmas Day",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Rare The Hobbit book found in charity shop sells for £5,200",
+   "text": "Ruth Jones vows Gavin and Stacey will not return to screens",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+   "text": "Deluxe albums are keeping us hooked - for better or worse",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -56,49 +44,55 @@
    "good": false
   },
   {
-   "text": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+   "text": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "text": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Watch: Landslide captured on CCTV in Indonesia",
+   "text": "England faces more water restrictions this summer unless heavy rain falls",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+   "text": "Record Himalayan snow and rain raises threat of avalanches and landslides",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+   "text": "Man charged with murder of teen stabbed in Eltham",
+   "source": "BBC",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+   "text": "Darts ace, 13, 'buzzing' after skills land him share of £10k prize",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Rare The Hobbit book found in charity shop sells for £5,200",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -152,7 +146,7 @@
    "good": true
   },
   {
-   "text": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+   "text": "Atkinson keeps England alive in gripping Test",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -164,121 +158,7 @@
    "good": false
   },
   {
-   "text": "'She's world class' - Greaves' stock continues to rise",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "‘Twelve restaurants from 2026 that shine fluorescently in my mind’ | Grace Dent on restaurants",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Coming to America v Culinary Class Wars: the perfect Betwixtmas watch? | The Close Up Culture Swap",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "The best year: Taskmaster, Peep Show, David Cameron piggate? It’s no contest – 2015 was the funniest year of all | Sara Pascoe",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The party that went wrong: I was 16, my parents were away – and drinking was only my first mistake",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘There is nothing left’: a Ukrainian woman’s escape from Russian-occupied Oleshky",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Large protest against new government in Israel erupts into ‘severe violence’",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "South Africa v England: second Test, day two – live",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Fast track: Eurostar gears up for new future with rival Virgin",
+   "text": "Nostalgia is in – but constantly hankering for the past has made me miserable",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -290,75 +170,171 @@
    "good": false
   },
   {
-   "text": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+   "text": "I walked crotch-first into a bollard. That wasn’t the worst part",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+   "text": "Think our prisons are bad? They’re worse than that. After six years as chief inspector, I need you to see what I’ve seen | Charlie Taylor",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+   "text": "My secret tip for getting into the Christmas spirit? Listen to some German kosmische musik | John Harris",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "My libido is high, but I feel my wife sees sex as something to cross off her to-do list | Ask Annalisa Barbieri",
+   "text": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Hot springs, hot tubs and hygiene rules: Iceland’s bathing culture",
+   "text": "Cold end to 2026 expected in UK with snow possible in some areas",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+   "text": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Australia’s bowlers fight back against New Zealand to leave Boxing Day Test up for grabs",
+   "text": "Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Manchester United v Nottingham Forest: Premier League – live",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+   "text": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "How snacks are attempting a healthy makeover with a protein injection",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats’ next hope?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The party that went wrong: it started at 11am – and no one wanted to be there. Welcome to hell",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Dining across the divide: ‘As a Green, I’d never met anyone who’d worked in the oil and gas industry before’",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "This is how we do it: ‘He is my plaything – but I’d never spank him for forgetting a household chore’",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Philippa Dunne looks back: ‘Anne in Motherland is me at 13, trying to fit in’",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "To Ally Pally and beyond: Buzz Lightyear joins costume capers at the darts",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Festive action continues with big races from Kempton and Leopardstown: horse racing – live",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "From sandpapergate to the Sydney Swans saga: 2026 was the year of the sporting scandal | Jonathan Horn",
+   "source": "Guardian",
+   "sev": 2,
    "good": false
   },
   {
    "text": "Denver Post photo casts doubt on Pat Bryant fumble that sank Broncos against Bills",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Lulamba makes serious Gold Cup statement with outstanding King George win",
-   "source": "Guardian",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Gloucester roar into Prem top four after red mist descends on Sale",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
