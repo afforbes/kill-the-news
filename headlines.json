@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:58:09.651Z",
+ "updated": "2026-12-27T02:24:54.506Z",
  "headlines": [
   {
    "text": "Police investigating double murderer Simon Levy over new sexual assault reports",
@@ -44,13 +44,19 @@
    "good": false
   },
   {
-   "text": "Watch: Are Boxing Day sales as popular as they used to be?",
+   "text": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+   "text": "Korean food is having a global moment - but is struggling at home",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -60,12 +66,6 @@
    "source": "BBC",
    "sev": 1,
    "good": false
-  },
-  {
-   "text": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
   },
   {
    "text": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
@@ -80,9 +80,9 @@
    "good": false
   },
   {
-   "text": "Heavy rain and strong winds sweep in on Boxing Day",
+   "text": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
    "source": "BBC",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
@@ -110,31 +110,31 @@
    "good": false
   },
   {
-   "text": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+   "text": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Why TV prices are beating inflation",
+   "text": "Was a Warwick man last in England executed for witchcraft?",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Blind horse beats sighted rivals to national title",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "My £83 a year pension forecast was a shock - it's never too late to start saving",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Meet Donut - a deaf cat with the world's loudest miaow",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Scottish dad goes viral for New York subway La Bamba performance",
+   "text": "Lottery winner 'believed I'd be a millionaire by 21'",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -150,6 +150,18 @@
    "source": "BBC",
    "sev": 1,
    "good": true
+  },
+  {
+   "text": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
@@ -206,25 +218,19 @@
    "good": false
   },
   {
-   "text": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
    "source": "Guardian",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Police investigate nine new allegations against rapist and murderer Simon Levy",
+   "text": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
    "source": "Guardian",
-   "sev": 4,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "text": "Police investigate nine new allegations against rapist and murderer Simon Levy",
    "source": "Guardian",
    "sev": 4,
    "good": false
@@ -236,7 +242,7 @@
    "good": false
   },
   {
-   "text": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "text": "Large protest against new government in Israel erupts into ‘severe violence’",
    "source": "Guardian",
    "sev": 3,
    "good": false
@@ -245,6 +251,12 @@
    "text": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
    "source": "Guardian",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
+   "source": "Guardian",
+   "sev": 3,
    "good": false
   },
   {
@@ -257,12 +269,6 @@
    "text": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
-   "source": "Guardian",
-   "sev": 3,
    "good": false
   },
   {
@@ -338,13 +344,19 @@
    "good": false
   },
   {
+   "text": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Gloucester roar into Prem top four after red mist descends on Sale",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+   "text": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
    "source": "Guardian",
    "sev": 1,
    "good": false
