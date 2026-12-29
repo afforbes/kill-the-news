@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T18:52:35.565Z",
+ "updated": "2026-12-29T02:17:31.795Z",
  "headlines": [
   {
-   "text": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "text": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
    "source": "BBC",
    "sev": 3,
    "good": false
@@ -14,13 +14,31 @@
    "good": false
   },
   {
+   "text": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
    "text": "What we know so far about US attack on Cuba",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Macron and UN say US strikes on Cuba violated international law",
+   "text": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Putin admits Russian cruise missile entered Finnish airspace",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "British couple in Iran sign letter appealing for help",
    "source": "BBC",
    "sev": 2,
    "good": false
@@ -32,27 +50,9 @@
    "good": false
   },
   {
-   "text": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+   "text": "Sir Tony Robinson to join EastEnders for special appearance",
    "source": "BBC",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Public sector workers can't afford pay cuts, TUC leader warns",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "source": "BBC",
-   "sev": 2,
    "good": false
   },
   {
@@ -68,7 +68,31 @@
    "good": false
   },
   {
-   "text": "Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?",
+   "text": "Man accused of teen's murder appears in court",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "I travelled six hours a day to watch my husband die",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -80,27 +104,33 @@
    "good": false
   },
   {
-   "text": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
+   "text": "Hibs hit with double stand closure over pyro displays",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "text": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "I was love-bombed and stalked on Snapchat",
+   "text": "1,000 goals would top winning Ballon d'Or - Ronaldo",
    "source": "BBC",
-   "sev": 3,
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Former fetish club site could reopen as church",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Jake Paul considering retirement after knockout defeat on Christmas Eve",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -110,37 +140,7 @@
    "good": false
   },
   {
-   "text": "Parents urged to swap screens for balls and bats or risk skills crisis",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Man in court accused of Christmas Day murder",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "British couple in Iran sign letter appealing for help",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Horner in the running to be Ferrari team boss",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Man accused of teen's murder appears in court",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Japan executes man who stabbed 19 people in a care home",
+   "text": "Public sector workers can't afford pay cuts, TUC leader warns",
    "source": "BBC",
    "sev": 3,
    "good": false
@@ -158,27 +158,27 @@
    "good": true
   },
   {
-   "text": "Anderson through but Self's dream run ends",
+   "text": "Stokesian Sonny shows he can handle the heat",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Sutton's predictions v superstar DJ Paul Oakenfold",
+   "text": "Second seed Van Veen out after superb Gurney comeback",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Sunderland great Kerr dies aged 79",
+   "text": "Horner in the running to be Ferrari team boss",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Everton owners at heart of crisis - but Moyes must also take blame",
    "source": "BBC",
    "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Paul considering retirement after defeat by Doumbe",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -218,7 +218,7 @@
    "good": false
   },
   {
-   "text": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+   "text": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
    "source": "Guardian",
    "sev": 3,
    "good": false
@@ -242,9 +242,9 @@
    "good": false
   },
   {
-   "text": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+   "text": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 5,
    "good": false
   },
   {
@@ -266,27 +266,21 @@
    "good": false
   },
   {
-   "text": "Weight-loss drugs could slow ageing process, say scientists",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "London has had biggest exodus of residents among global capitals, says OECD",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+   "text": "Weight-loss drugs could slow ageing process, say scientists",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
+   "text": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 4,
    "good": false
   },
   {
@@ -297,6 +291,12 @@
   },
   {
    "text": "Bakers bemoan impossible cake designs inspired by AI",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Virginia zoo welcomes birth of baby pygmy hippo",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -326,9 +326,9 @@
    "good": false
   },
   {
-   "text": "‘Bondage, war, migration and resilience’: two centuries of Michelle Obama’s family history explored",
+   "text": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
@@ -356,9 +356,63 @@
    "good": false
   },
   {
-   "text": "Europe’s left is down but not out – and in defeat there are clues for revival | Cas Mudde",
+   "text": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
    "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "What does strike on Cuba mean for Caribbean and US holidays? EU and US ban airlines from Cuban airspace as Brits warned against travel to island nation",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Trump threatens Cuba with 'crippling and devastating' attack 'the likes of which they've never contemplated' as Americans in Havana are warned to shelter in place",
+   "source": "Mail",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Conspiracy theories claiming Trump attacked Cuba to distract from Epstein files flood the internet",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Burnham facing Labour revolt over US strike on Cuba: No10 voices 'concern' at Trump's attack on Havana - but Left-wing MPs urge PM to condemn 'war crime'",
+   "source": "Mail",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Ethnic minorities in UK countryside are suffering with PTSD because of 'racially motivated hostility' from white people, report says",
+   "source": "Mail",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Trump faces MAGA revolt after US president ordered 'precision strike' on Cuba and threatens 'more powerful and severe attack' as Iran war continues",
+   "source": "Mail",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Teenage killer who lured his ex-girlfriend to woods and bludgeoned her to death with a rock 'for a bet' could be freed from prison",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Labour council spends £200,000 of taxpayers' money on mile-long wellness walk in one of its most deprived wards",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Defense Secretary Pete Hegseth shares photos of Cuba's air and sea attack drones after Trump blitzed communist nation with '32 precision bombs'",
+   "source": "Mail",
+   "sev": 5,
    "good": false
   },
   {
@@ -374,57 +428,15 @@
    "good": false
   },
   {
-   "text": "Trump threatens Cuba with 'crippling and devastating' attack 'the likes of which they've never contemplated' as Americans in Havana are warned to shelter in place",
-   "source": "Mail",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Teenage killer who lured his ex-girlfriend to woods and bludgeoned her to death with a rock 'for a bet' could be freed from prison",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Ethnic minorities in UK countryside are suffering with PTSD because of 'racially motivated hostility' from white people, report says",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Mountain rescuers abandon Christmas dinner to save two freezing walkers stuck 3,500ft up Ben Nevis",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Conspiracy theories claiming Trump attacked Cuba to distract from Epstein files flood the internet",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
    "text": "The Triceratops that could have given T. rex a run for his money: Scientists discover remains of enormous 13-tonne dinosaur dubbed 'Willard'",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Labour council spends £200,000 of taxpayers' money on mile-long wellness walk in one of its most deprived wards",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "What does strike on Cuba mean for Caribbean and US holidays? EU and US ban airlines from Cuban airspace as Brits warned against travel to island nation",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Burnham facing Labour revolt over US strike on Cuba: No10 voices 'concern' at Trump's attack on Havana - but Left-wing MPs urge PM to condemn 'war crime'",
-   "source": "Mail",
-   "sev": 6,
    "good": false
   },
   {
@@ -453,12 +465,6 @@
   },
   {
    "text": "Pictured: Man, 59, accused of attacking his partner and killing her friend on Christmas Day as he appears in court charged with murder",
-   "source": "Mail",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Defense Secretary Pete Hegseth shares photos of Cuba's air and sea attack drones after Trump blitzed communist nation with '32 precision bombs'",
    "source": "Mail",
    "sev": 5,
    "good": false
@@ -533,12 +539,6 @@
    "text": "CNN star blasts Trump's 'ludicrous' rationale for bombing Cuba live on air, as legal experts suggests president has technically started another war",
    "source": "Mail",
    "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Trump faces MAGA revolt after US president ordered 'precision strike' on Cuba and threatens 'more powerful and severe attack' as Iran war continues",
-   "source": "Mail",
-   "sev": 6,
    "good": false
   }
  ]
