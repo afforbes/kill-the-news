@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:24:39.685Z",
+ "updated": "2026-12-30T03:41:18.650Z",
  "headlines": [
   {
    "text": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -8,9 +8,45 @@
    "good": false
   },
   {
+   "text": "Cuba backlash at UN meeting puts distance between US and European allies",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "UK 'can't support' US strikes on Cuba, says Burnham",
    "source": "BBC",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Google says cutting-edge AI code stolen in Christmas hack",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Newly released government files show concerns over George Best's funeral funding",
+   "source": "BBC",
+   "sev": 3,
    "good": false
   },
   {
@@ -26,45 +62,15 @@
    "good": false
   },
   {
-   "text": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "'Giant of Northern Soul' DJ Russ Winstanley dies",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
    "text": "Tribute to dad stabbed outside home on Christmas Day",
    "source": "BBC",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Discount retailer Poundstretcher on brink of administration",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -98,9 +104,27 @@
    "good": false
   },
   {
-   "text": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+   "text": "New video games and industry trends to watch in 2027",
    "source": "BBC",
-   "sev": 2,
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'She's world class' - Beau Greaves' historic run is just the start for darts world's new star",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Will shops open on New Year's Day and are trains running? Your festive guide",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -116,25 +140,19 @@
    "good": false
   },
   {
-   "text": "Samantha Morton says being in The Odyssey 'has changed my life'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "How my childhood inspired me to become a magistrate",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "text": "Four dead after storms in US northeast as West Coast braces for severe weather",
    "source": "BBC",
-   "sev": 1,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "I travelled six hours a day by bus to watch my husband die",
+   "text": "Eleven-year-old becomes Mongolia's top Buddhist leader",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -152,31 +170,13 @@
    "good": false
   },
   {
+   "text": "Discount retailer Poundstretcher on brink of administration",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "Mum killed at Christmas was kind friend, say family",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Appeal for women sexually assaulted in Canary Wharf",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Pope welcomes Chow Chow puppy Max to Vatican",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Chinese trail runner stripped of 100km title over missing cable",
    "source": "BBC",
    "sev": 3,
    "good": false
@@ -242,7 +242,7 @@
    "good": false
   },
   {
-   "text": "People aged 65 and over projected to outnumber children in UK next year for first time",
+   "text": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -266,15 +266,15 @@
    "good": false
   },
   {
-   "text": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
+   "text": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+   "text": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
    "source": "Guardian",
-   "sev": 2,
+   "sev": 6,
    "good": false
   },
   {
@@ -362,33 +362,69 @@
    "good": false
   },
   {
-   "text": "Clint Eastwood's devastated daughter Francesca opens up about Hollywood legend's final moments before death at 96",
+   "text": "Rubio says America will 'never apologize' for Cuba strikes in defiant message as he pushes for democracy after US attack on drone facility: Live updates",
    "source": "Mail",
-   "sev": 5,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "Pictured: Woman 'murdered' by her friend's 'on-off partner of 30 years' on Christmas Day",
+   "text": "Ralf Schumacher's ex-wife 'disinherits their son' over his 'gross ingratitude' since his dad came out as gay in latest 'hurtful' row plaguing Michael Schumacher's family",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Three Frontier Airlines passengers are arrested after pilot's frightening dispatch about 'multiple bombs' allegedly onboard flight to New York City",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Kate's perfect princess mask has slipped for the first time and revealed what really lies underneath... and I'm delighted: CLARE FOGES",
+   "source": "Mail",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Real-life Artful Dodger Victorian child crooks are revealed in unearthed mugshots",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Trump's Epstein nightmare that may never end... Democrats prepare secret investigative plan and more files set to be released in the new year",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Trump ends the year with staggeringly low approval rating as he faces a MAGA revolt and growing Republican fury over Cuba strikes",
    "source": "Mail",
    "sev": 3,
    "good": false
   },
   {
-   "text": "At least 34 Christians are beheaded while taking part in Christmas prayer session at church in latest Islamist massacre in Mozambique",
+   "text": "Two F-16 fighter jets erupt in flames after collision on tarmac at Arizona airport",
    "source": "Mail",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Moment row erupts on Bakerloo line train as cyclist refuses to fold his Brompton bike - causing eight-minute delay for frustrated commuters",
+   "text": "Bungling ram-raid gang were arrested when thief's smartwatch dialled 999 when they smashed tractor into shop, thinking he'd been in an accident",
    "source": "Mail",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Andy Burnham 'waiting for Larry the Cat to die' so he can move his dog into Downing Street, raising prospect of no replacement for the Chief Mouser",
+   "text": "The Morning Poll: Are you a fan of the 'half-bottle' of wine?",
    "source": "Mail",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Mother of Henry Nowak's killer 'is granted an appeal days before her planned deportation'",
+   "source": "Mail",
+   "sev": 2,
    "good": false
   },
   {
@@ -398,147 +434,111 @@
    "good": false
   },
   {
-   "text": "Coleen Rooney stuns in a £535 plunging swimsuit set as she and Wayne are mobbed on the beach on annual family holiday to Barbados",
+   "text": "New website for nationalised rail firms to cost taxpayers more than £800million, documents show",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Warning over cult LED face masks as reports emerge of scarring, eye damage and changes to skin colour... here are the products to avoid",
+   "text": "Police are racing to prosecute prime suspect in Madeleine McCann case as 20th anniversary since her disappearance approaches",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Google suffers cyberattack as hackers breach system used by 130 million Americans",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Revealed: Less than half of tenants feel Labour's Renters' Rights Act has given them 'more security and stability' - as landlords sell up, making it harder for them to find somewhere to live",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Theranos fraudster Elizabeth Holmes can appeal her conviction, judge rules, as husband Billy shows up to court with her lawyers",
    "source": "Mail",
    "sev": 2,
    "good": false
   },
   {
-   "text": "The 'unbelievably sophisticated' drones Trump claims Cuba has developed to attack US... which you can buy online for £150",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Revealed: British businessman rekindles romance with the daughter-in-law lover he 'tried to drown in a Florida swimming pool'",
+   "text": "Patient safety is being put at risk because of a huge rise in the number of GP appointments conducted online, campaigners warn",
    "source": "Mail",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Pictured: Tennis chairwoman found dead in Dulwich Village - as man, 43, arrested over her 'murder'",
+   "text": "Labour's mansion tax inspectors will be given power to demand entry into homes - and those who refuse 'face fines'",
    "source": "Mail",
-   "sev": 5,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Dystopian moment robot housekeeper loses control and smashes vase, before launching terrifying series of kicks",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "ANDREW NEIL: Trump has failed to resolve two major wars he promised to end. Now he could start a third in Cuba",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Burnham says Britain 'can't support' Trump's strike against Cuba after he faced severe pressure from Labour MPs to condemn US action",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Truth about Jeffrey Epstein's Zorro ranch exposed: New report to shed light on twisted breeding experiments and secret burials as new owners vow to make it a Christian retreat",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "What day is it? Why the period between Christmas and New Year leaves you feeling so out of sorts, according to science",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Boy, 17, stabbed in front of horrified passersby near Westfield shopping centre",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "What's healthier, tea or coffee? As studies suggest we drink more brews than ever at Twixmas, experts reveal the hot drink that's best for heart, brain and waistline",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Rubio could be hauled before Congress within days as Democrats ramp up 'all hands on deck' offensive against Trump team over Cuba strikes",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "The tragedy of Cuba: The island was once the jewel of the Caribbean - now its hotels are falling apart, its people are struggling and its future looks bleaker than ever",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Plan to dig up car park 'holding lost remains of Alfred the Great' was blocked by 'elitists', researchers claim",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Coroner condemns councils over failure to shut 'dangerous' level crossings amid rise in number of people being hit by trains when looking at their phones",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Convertible BMW driver gets a sinking feeling after trying to blast his way through Essex flood",
+   "text": "Russia's 'Doomsday Radio' blasts new message sparking claims of impending 'mega strike'",
    "source": "Mail",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Putin drops nuclear threat as he makes rare apology for 'unintentionally' firing cruise missile into NATO territory",
+   "text": "Burnham and Miliband fail to back Trump's blitz on Havana",
    "source": "Mail",
-   "sev": 5,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Why we think the Bullseye Killer is innocent: Amateur sleuths reveal identity of ANOTHER suspect in notorious murder case - 15 years after TV darts show contestant was snared",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "House prices will crash 15% in 2027 says the man who has predicted previous slumps: Here's what five other experts forecast",
+   "text": "US says it was 'damn right' to attack Cuba: As usual suspects at the UN round on America, defiant envoy calls Cuba the 'Houthis of the Caribbean'",
    "source": "Mail",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Now Sadiq Khan unveils plans for trees, benches...and dining tables on Britain's busiest shopping street: Next phase in Oxford Street's £150m car-free revamp will see another cycle lane and green spaces",
+   "text": "More people left London in the last two decades than any other major global capital with a net loss of 1.8million residents, report finds",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The cheapest package holidays in Europe for summer 2027, including the Greek island where you could save you hundreds - based on research comparing more than 10,000 trips",
+   "text": "Residents of areas with the most pubs feel greatest sense of community pride",
    "source": "Mail",
    "sev": 1,
    "good": false
   },
   {
-   "text": "New Harry Potter trailer gives fans a first glimpse of the boy wizard's parents as viewers question why they are 'so young'",
+   "text": "The 'Made in Britain' fish finger... after a 30,000-mile round trip: How cod caught off Scotland is sent to CHINA before they're shipped back to UK and sold in supermarkets",
    "source": "Mail",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Breakout World Cup star's wife dies aged just 35: Julian Quinones in mourning days after spending Christmas with their children",
+   "text": "What it's like to be a British inmate in one of America's toughest jails: How a man locked up for the cold-blooded murder of his wife's lover survives a supermax...from gangs and beatings to rules of the prison yard",
    "source": "Mail",
    "sev": 4,
+   "good": false
+  },
+  {
+   "text": "'It still brings me to tears...I lost so much money': Property tycoon who calls herself the 'HMO Doctor' and uses two aliases leaves families hundreds of thousands of pounds out of pocket",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "PROFESSOR FRANK FUREDI: It's spiteful, divisive nonsense for woke academics to claim the countryside is so racist minorities suffer PTSD",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "RICHARD EDEN: How Rivals star Aidan Turner's historic London home could be yours for £1.6million",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "I left Britain for Cuba 10 years ago - life is getting harder over here, but coming home is Plan D",
+   "source": "Mail",
+   "sev": 1,
    "good": false
   }
  ]
