@@ -1,68 +1,62 @@
 {
- "updated": "2026-12-30T11:43:55.337Z",
+ "updated": "2026-12-30T19:22:20.122Z",
  "headlines": [
   {
-   "text": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Cuba backlash at UN meeting puts distance between US and European allies",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "New UK-funded French task force to target small boat crossings from remote spots",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Google says cutting-edge AI code stolen in Christmas hack",
+   "text": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Man charged with murder of woman in Dulwich",
+   "text": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
    "source": "BBC",
-   "sev": 4,
+   "sev": 3,
    "good": false
   },
   {
-   "text": "The end of the world? Why some experts are worried - and others aren't",
+   "text": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Watch: Ukrainians hope for respite as two-day ceasefire due to begin",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
+   "text": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Newly released government files show concerns over George Best's funeral funding",
+   "text": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "source": "BBC",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Brazilian player Diogenes missing after fatal boat accident",
+   "text": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
    "source": "BBC",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Resident investigated after eight killed in German building collapse",
+   "text": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
    "source": "BBC",
-   "sev": 6,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "text": "Santos goalkeeper and baby son die in speedboat accident",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -74,13 +68,13 @@
    "good": false
   },
   {
-   "text": "New video games and industry trends to watch in 2027",
+   "text": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "'The space mission that's kept me awake at night'",
+   "text": "Will shops open on New Year's Day and are trains running? Your festive guide",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -92,58 +86,76 @@
    "good": false
   },
   {
-   "text": "Will shops open on New Year's Day and are trains running? Your festive guide",
+   "text": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "text": "The end of the world? Why some experts are worried - and others aren't",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured",
+   "text": "Vikings lead thousands in torchlight procession through Edinburgh",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "What reasons are US leaders giving for Cuba strikes?",
    "source": "BBC",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Isle of Barra faces empty supermarket shelves into the new year as ferries cancelled",
+   "text": "New video games and industry trends to watch in 2027",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Man in his 30s stabbed to death in south London",
+   "text": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
    "source": "BBC",
-   "sev": 5,
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Man charged with murder of his mother in south-east London",
+   "source": "BBC",
+   "sev": 4,
    "good": false
   },
   {
-   "text": "'Giant of Northern Soul' Russ Winstanley dies",
+   "text": "Fifteen taken to hospital after tower block fire",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Bishop says more than 30 Christians beheaded in Mozambique",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Co-pilot who survived Nigeria plane crash dies in hospital",
-   "source": "BBC",
-   "sev": 6,
-   "good": false
-  },
-  {
-   "text": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "text": "Sainsbury's cashier admits stealing more than £18k",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "text": "Mum gives birth on Christmas Day for second year running",
    "source": "BBC",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
    "text": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -158,135 +170,111 @@
    "good": false
   },
   {
-   "text": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+   "text": "A fairy-tale comedy about a troll, a ghost and a witch",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "'Be careful what you wish for' - Moyes warns Everton fans",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Santos' Diogenes missing after fatal boat accident",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Rain denies New Zealand chance of victory against Australia",
+   "text": "A story of joy, release and love in the face of Parkinson's disease",
    "source": "BBC",
    "sev": 1,
    "good": true
   },
   {
-   "text": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
+   "text": "‘Who is living there?’ Argentinian film-maker’s passion project reveals Falkland islanders as they are",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Arise, queen Nigella! It’s the ultimate TV quiz of the year",
+   "text": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The party that went wrong: I spoke to no one – and ate 16 crabsticks",
+   "text": "The best of the best: 2026’s most unmissable books, shows, films, music and games",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
+   "text": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The relationship that made me: Kayleigh, my best friend, who taught me what closeness really means",
+   "text": "‘Used the resources and cooked the planet’: views on the UK’s postwar generation",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+   "text": "Sali Hughes’s best new beauty products of 2026",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Chinese MI6 informant jailed in UK for murder could be freed after 18 years",
+   "text": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
    "source": "Guardian",
    "sev": 4,
    "good": false
   },
   {
-   "text": "AI agents could be tasked with running disinformation drives, experts warn",
+   "text": "NHS has used private ambulance firms to respond to millions of 999 calls",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
+   "text": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
    "source": "Guardian",
-   "sev": 3,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+   "text": "Badenoch and Farage criticised for silence over US attack on Cuba",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Landline users to be moved on to emergency backups as BT switches off copper network",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
-   "source": "Guardian",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+   "text": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Son charged with murder of mother after body found in south London home",
+   "source": "Guardian",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
+   "source": "Guardian",
+   "sev": 3,
    "good": false
   },
   {
@@ -296,7 +284,7 @@
    "good": false
   },
   {
-   "text": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+   "text": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -308,31 +296,31 @@
    "good": false
   },
   {
-   "text": "Has trout taken the crown from ‘king of fishes’ salmon?",
+   "text": "Everything everywhere not all at once: why scientists are working to redefine the second",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Lebanon’s video game developers on a quest to remake their country",
+   "text": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Anglesey in miniature: a two-day winter walk around Holy Island",
+   "text": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "The best sports photos of 2026 and the stories behind them",
+   "text": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "The best year: In 1176BCE, the ‘downfall of civilisation’ gave many their first taste of freedom | Josephine Quinn",
+   "text": "Black Box: The Chatbots | Happy Accident | Episode 3",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -344,27 +332,75 @@
    "good": false
   },
   {
+   "text": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "The best year: In 1176BCE, the ‘downfall of civilisation’ gave many their first taste of freedom | Josephine Quinn",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The space arms race is pushing us towards destruction. But it can be stopped – and this is how | Laura Grego",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
+   "text": "The Guardian view on loneliness: we ignore the need for social connection at our peril | Editorial",
    "source": "Guardian",
    "sev": 1,
-   "good": true
+   "good": false
   },
   {
-   "text": "Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us | Valerii Zaluzhnyi",
-   "source": "Guardian",
+   "text": "'Six children' are rushed to hospital after huge fire rips through 16-storey block of flats in Maida Vale",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Royals invited to recreate Diana's famous landmine walk 30 years on but will it be Wills or Harry who follows in her footsteps?",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Royal Marines save 'delirious' American teenager after he fell down crevice, broke his wrist and was left clinging on to mountain in Snowdonia",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Pictured: Son accused of murdering tennis chairwoman who was found dead in Dulwich Village",
+   "source": "Mail",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Girl, 15, who bravely refused to marry 70-year-old Taliban commander is seriously ill after two years in hell-hole Afghanistan prison",
+   "text": "Brace for Storm Eric: Snow warning is issued for London and the South East on New Year's Day",
    "source": "Mail",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Ruth Jones reveals she fell out with James Corden and vowed to 'never speak to him again' after 'insensitive' awards show joke at her expense",
+   "source": "Mail",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Breaking Bad star Dean Norris and wife reveal the shockingly small profit their California restaurant made a month in bankruptcy filing",
+   "source": "Mail",
+   "sev": 1,
    "good": false
   },
   {
@@ -374,27 +410,123 @@
    "good": false
   },
   {
-   "text": "Mahmood's Home Office PR team is twice the size of the illegal migrant unit",
+   "text": "Microsoft AI boss issues his terrifying predictions for 2027 - including a cyber attack on critical infrastructure and a rogue bot breaking free",
    "source": "Mail",
-   "sev": 2,
+   "sev": 3,
    "good": false
   },
   {
-   "text": "Six foreign nationalities are at least 10 times more likely to be convicted of rape or sexual assault than British citizens, Tory analysis shows",
+   "text": "Learner driver breaks record after failing their theory test 176 times - costing them £4,000",
    "source": "Mail",
-   "sev": 5,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Man charged with murdering tennis chairwoman who was found dead in Dulwich Village",
+   "text": "Parents fined more than £9m in a single year for letting their children skip school as record numbers are hauled before the courts",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Barber, 30, who abused position as 'young cool hairdresser' to groom children into sharing explicit images over Snapchat jailed for seven years",
    "source": "Mail",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Two F-16 fighter jets erupt in flames after collision on tarmac at Arizona airport",
+   "text": "Goodbye, Angel (for now): Tube station forced to shut indefinitely on weekends due to old escalators - which are the longest on the network - in latest blow for commuters after strike misery",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Brazilian footballer Diogenes is confirmed dead by police: Neymar's team-mate killed in tragic speedboat accident which also claimed the lives of his baby son, mother and nanny",
+   "source": "Mail",
+   "sev": 6,
+   "good": false
+  },
+  {
+   "text": "Superdry founder loses battle to keep outdoor pergola at his boutique Cheltenham hotel after the 'ugly bus shelter' was built without planning permission",
    "source": "Mail",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Clint Eastwood's secret daughter finally breaks silence on Hollywood legend's death at 96... over 30 years after reconnecting with him",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Child rapists will undergo chemical castration under new crackdown on paedophiles in former Soviet nation",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "I travelled to Michael Schumacher's Majorca mansion - this is the heartbreaking news I learned about wheelchair-bound F1 legend, fake stories around his daughter's wedding and the inner circle allowed to visit him",
+   "source": "Mail",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Ottoman bed warning as woman is left disabled after frame collapsed on her - as coroner says beds are 'a risk to life'",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Bet365 tycoon Denise Coates confirms status as Britain's best-paid woman after scooping £276m last year",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Civil servant sacked for saying people cannot change sex wins discrimination case against the Scottish Government",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Rave reviews of 'breathtaking waterfall' attracting tourists around the world turns out to be 'puddle' in Manchester",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Yellowstone creator Taylor Sheridan in terrifying armed showdown after rifle-wielding nutcase storms his multi-million-dollar ranch",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The areas of Britain with the weakest communities: UK's social fabric is eroding most in Labour's heartlands as pubs, libraries and banks disappear and cost of living crisis bites",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Pregnant woman forced to spend Christmas alone after ferry sails a DAY early - with staff admitting they 'FORGOT' to tell passengers",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Locals condemn plans for doggy day care centre at posh wedding venue over fears of 'barking, howling and whining'",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "War in the Middle East, soaring oil prices, thousands of cancelled flights and airport chaos - it's been a miserable 2026 for holidaymakers. But there are a few rays of sunshine...",
+   "source": "Mail",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "Girl, 15, who bravely refused to marry 70-year-old Taliban commander is seriously ill after two years in hell-hole Afghanistan prison",
+   "source": "Mail",
+   "sev": 2,
    "good": false
   },
   {
@@ -404,141 +536,9 @@
    "good": false
   },
   {
-   "text": "British consumer goods giant Reckitt agrees to pay $425m to settle 15,000 baby formula cases in the US",
+   "text": "What's healthier, tea or coffee? As studies suggest we drink more brews than ever at Twixmas, experts reveal the hot drink that's best for heart, brain and waistline",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Owner of holiday let where guests seen cavorting naked is hauled to court over giant 18ft window",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Meta AI chief told secret gathering humans are 'retards' who will soon be replaced",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Mother's fury after 'controlling' thug whose abuse led to 'beautiful' daughter being hospitalised with severe brain damage could be freed in 18 months",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Pioneering radio DJ Russ Winstanley dead aged 74 as tributes pour in for 'giant of Northern Soul'",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Britain's fly-tipping shame laid bare: The residents left with huge piles of rubbish and all manner of horrors, including fridges and dead dogs... as they deliver their withering verdicts on Burnham's clean-up promise",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Inside Nasa's $1 BILLION plan to destroy the ISS: As astronauts avert yet another disaster, experts reveal how the doomed space station will be destroyed in 2030",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Brazilian footballer is missing after his infant son, mum and nanny are killed in horror speedboat crash",
-   "source": "Mail",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Labour's new train ticket app and website is set to cost taxpayers an 'astronomical' £800million",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The 'Made in Britain' fish finger... after a 30,000-mile round trip: How cod caught off Scotland is sent to CHINA before they're shipped back to UK and sold in supermarkets",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "What it's like to be a British inmate in one of America's toughest jails: How a man locked up for the cold-blooded murder of his wife's lover survives a supermax...from gangs and beatings to rules of the prison yard",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Delivery drivers use my driveway to turn around: Is this trespass and can I stop them? DEAN DUNHAM replies",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Pictured: 'Loving' father stabbed to death outside his home on Christmas Day after trying to break up fight",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Canadian man, 24, approved for euthanasia because his disability means he cannot manage by himself at home, as country kills one person every 29 minutes",
-   "source": "Mail",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Is this the new Dubai? The surprisingly under-the-radar Middle East city offering luxury resorts, pristine beaches and a slower pace of life - where a famous face is already buying up property",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Most and least reliable hybrid cars: We reveal the models you can - and can't - rely on",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Inside grotesque world of new London haunt for millionaires, music stars and footballers: We reveal dancers in cages, waitresses in bikinis and men leering at women who have to send in a picture to gain entry",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Labour's mansion tax inspectors will be given power to demand entry into homes - and those who refuse 'face fines'",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Are you being kept around for the holidays? The five subtle signs your partner is planning a January breakup",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Donald Trump says Iran 'could've been' behind Cuba's secret weapons arsenal - as it's revealed Israel warned of potential Mar-a-Lago attack last year",
-   "source": "Mail",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Ralf Schumacher's ex-wife 'disinherits their son' over his 'gross ingratitude' since his dad came out as gay in latest 'hurtful' row plaguing Michael Schumacher's family",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Real-life Artful Dodger Victorian child crooks are revealed in unearthed mugshots",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Trump ends the year with staggeringly low approval rating as he faces a MAGA revolt and growing Republican fury over Cuba strikes",
-   "source": "Mail",
-   "sev": 3,
    "good": false
   }
  ]
