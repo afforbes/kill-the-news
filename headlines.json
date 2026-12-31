@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-30T19:22:20.122Z",
+ "updated": "2026-12-31T00:36:42.726Z",
  "headlines": [
   {
-   "text": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "text": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "text": "Mums who pushed for online safety changes get New Year Honours",
    "source": "BBC",
-   "sev": 3,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "text": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
    "source": "BBC",
-   "sev": 5,
+   "sev": 4,
    "good": false
   },
   {
-   "text": "Watch: Ukrainians hope for respite as two-day ceasefire due to begin",
+   "text": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
    "source": "BBC",
-   "sev": 3,
+   "sev": 2,
    "good": false
   },
   {
@@ -32,9 +32,21 @@
    "good": false
   },
   {
-   "text": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
+   "text": "The dogs that survived a house of 'horror' and found loving homes",
    "source": "BBC",
-   "sev": 2,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "England's record-breaking coastal path facing rerouting in battle with sea",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -44,73 +56,13 @@
    "good": false
   },
   {
-   "text": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Santos goalkeeper and baby son die in speedboat accident",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Stolen Christmas presents tracked down by police and returned within two hours",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Will shops open on New Year's Day and are trains running? Your festive guide",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
+   "text": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
    "source": "BBC",
    "sev": 3,
    "good": false
   },
   {
-   "text": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The end of the world? Why some experts are worried - and others aren't",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Vikings lead thousands in torchlight procession through Edinburgh",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "What reasons are US leaders giving for Cuba strikes?",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "New video games and industry trends to watch in 2027",
+   "text": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -122,9 +74,87 @@
    "good": true
   },
   {
+   "text": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Rabbi who barricaded doors in synagogue attack honoured",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "How does the UK honours system work?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Will shops open on New Year's Day and are trains running? Your festive guide",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Vikings lead thousands in torchlight procession through Edinburgh",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "New video games and industry trends to watch in 2027",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Man charged with murder of his mother in south-east London",
    "source": "BBC",
    "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+   "source": "BBC",
+   "sev": 2,
    "good": false
   },
   {
@@ -146,40 +176,22 @@
    "good": false
   },
   {
-   "text": "Sainsbury's cashier admits stealing more than £18k",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
    "text": "Mum gives birth on Christmas Day for second year running",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-   "source": "BBC",
-   "sev": 1,
+   "text": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+   "source": "Guardian",
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Download now",
-   "source": "BBC",
-   "sev": 1,
+   "text": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+   "source": "Guardian",
+   "sev": 3,
    "good": false
-  },
-  {
-   "text": "A fairy-tale comedy about a troll, a ghost and a witch",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "A story of joy, release and love in the face of Parkinson's disease",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
   },
   {
    "text": "‘Who is living there?’ Argentinian film-maker’s passion project reveals Falkland islanders as they are",
@@ -188,19 +200,7 @@
    "good": false
   },
   {
-   "text": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The best of the best: 2026’s most unmissable books, shows, films, music and games",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
+   "text": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -212,43 +212,49 @@
    "good": false
   },
   {
-   "text": "Sali Hughes’s best new beauty products of 2026",
+   "text": "The best of the best: 2026’s most unmissable books, shows, films, music and games",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+   "text": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
    "source": "Guardian",
    "sev": 4,
    "good": false
   },
   {
-   "text": "NHS has used private ambulance firms to respond to millions of 999 calls",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Badenoch and Farage criticised for silence over US attack on Cuba",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+   "text": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
    "source": "Guardian",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "text": "NHS using private ambulance firms to respond to millions of 999 calls",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "UK study finds Black and Asian women much less likely to have successful IVF",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -260,15 +266,15 @@
    "good": false
   },
   {
-   "text": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
    "source": "Guardian",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+   "source": "Guardian",
+   "sev": 2,
    "good": false
   },
   {
@@ -278,13 +284,7 @@
    "good": false
   },
   {
-   "text": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
-   "source": "Guardian",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+   "text": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -302,25 +302,13 @@
    "good": false
   },
   {
-   "text": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Black Box: The Chatbots | Happy Accident | Episode 3",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -362,6 +350,30 @@
    "good": false
   },
   {
+   "text": "The Guardian view on Russia: an insecure Putin will rely more on provocation | Editorial",
+   "source": "Guardian",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Ordinary Cubans are caught in the ideological crossfire | Letters",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Pictured: Son accused of murdering tennis chairwoman who was found dead in Dulwich Village",
+   "source": "Mail",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Yellowstone creator Taylor Sheridan in terrifying armed showdown after rifle-wielding nutcase storms his multi-million-dollar ranch",
+   "source": "Mail",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "'Six children' are rushed to hospital after huge fire rips through 16-storey block of flats in Maida Vale",
    "source": "Mail",
    "sev": 2,
@@ -377,12 +389,6 @@
    "text": "Royal Marines save 'delirious' American teenager after he fell down crevice, broke his wrist and was left clinging on to mountain in Snowdonia",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Pictured: Son accused of murdering tennis chairwoman who was found dead in Dulwich Village",
-   "source": "Mail",
-   "sev": 4,
    "good": false
   },
   {
@@ -489,12 +495,6 @@
   },
   {
    "text": "Rave reviews of 'breathtaking waterfall' attracting tourists around the world turns out to be 'puddle' in Manchester",
-   "source": "Mail",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Yellowstone creator Taylor Sheridan in terrifying armed showdown after rifle-wielding nutcase storms his multi-million-dollar ranch",
    "source": "Mail",
    "sev": 1,
    "good": false
