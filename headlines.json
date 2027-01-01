@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-31T21:47:51.029Z",
+ "updated": "2027-01-01T02:36:05.520Z",
  "headlines": [
   {
-   "text": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "text": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
    "source": "BBC",
-   "sev": 6,
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Energy bills rise for millions as new price cap kicks in",
+   "source": "BBC",
+   "sev": 2,
    "good": false
   },
   {
-   "text": "'This is no way to live': Cubans call for change after US strikes",
+   "text": "At least 60 dead after avalanche buries Kashmir village",
    "source": "BBC",
-   "sev": 2,
+   "sev": 4,
    "good": false
   },
   {
@@ -20,9 +26,33 @@
    "good": false
   },
   {
-   "text": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "text": "Lifelong smoking ban for under-18s starts in UK",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Poker player, pilot and part-time wrestler among new Traitors contestants",
    "source": "BBC",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "source": "BBC",
+   "sev": 5,
+   "good": false
+  },
+  {
+   "text": "'They only want change' - One Cuban's hope for the future of the island",
+   "source": "BBC",
+   "sev": 1,
+   "good": true
+  },
+  {
+   "text": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "source": "BBC",
+   "sev": 3,
    "good": false
   },
   {
@@ -32,39 +62,9 @@
    "good": false
   },
   {
-   "text": "Trump signs legislation to ban Chinese cars from US market",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Mother found dead at Dulwich home helped women flee violence, family say",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "text": "Murder arrest as Battersea stab victim named",
    "source": "BBC",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Wildcats breed in England for first time in a century",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -98,28 +98,40 @@
    "good": false
   },
   {
-   "text": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Why has the US banned Chinese cars?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Can the food we eat boost our mood?",
+   "text": "Weekly quiz: Which famous location does this puppy call his new home?",
    "source": "BBC",
    "sev": 1,
    "good": true
+  },
+  {
+   "text": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Four things to consider as energy prices soar",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Will I get the £100 energy payment and when will I receive it?",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Why your hangover might feel especially bad - and food swaps to try today",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "Will shops open on New Year's Day and are trains running? Your festive guide",
@@ -128,45 +140,33 @@
    "good": false
   },
   {
-   "text": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
-   "text": "Teen dies and eight in hospital after Dudley car and bus crash",
-   "source": "BBC",
-   "sev": 6,
-   "good": false
-  },
-  {
-   "text": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+   "text": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
+   "text": "Stop young people being 'left behind', archbishop to say in new year speech",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Crowd cheers as off-duty officer detains suspect",
+   "text": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Trump says US working to get stranded Americans out of Cuba",
    "source": "BBC",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "'Sabotage' ruled out after HMS Glasgow warship flooded",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Google Maps waterfall joke got 'a bit out of hand'",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -212,15 +212,15 @@
    "good": false
   },
   {
+   "text": "UK, Europe, Middle East and Africa welcome in 2027 as world celebrates New Year’s Eve – live",
+   "source": "Guardian",
+   "sev": 1,
+   "good": true
+  },
+  {
    "text": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
    "source": "Guardian",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-   "source": "Guardian",
-   "sev": 2,
    "good": false
   },
   {
@@ -230,10 +230,10 @@
    "good": false
   },
   {
-   "text": "Middle East, India, Thailand, China and others welcome in 2027 as world celebrates New Year’s Eve – live",
+   "text": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
    "source": "Guardian",
-   "sev": 1,
-   "good": true
+   "sev": 2,
+   "good": false
   },
   {
    "text": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
@@ -242,7 +242,13 @@
    "good": false
   },
   {
-   "text": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+   "text": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "New Traitors contestants include professional poker player and wrestler",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -254,13 +260,7 @@
    "good": false
   },
   {
-   "text": "Hundreds turn out to testify against Trump’s Washington DC park renovation",
-   "source": "Guardian",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+   "text": "Lana Del Rey announces two new albums in 2027: Stove and You’ve Got a Friend",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -272,7 +272,7 @@
    "good": false
   },
   {
-   "text": "South Africa learn lessons and leave England looking for answers before decider | Daniel Gallan",
+   "text": "27 for 2027: unmissable sporting events over the next 12 months",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -362,7 +362,7 @@
    "good": false
   },
   {
-   "text": "It's 2027... in Dubai! Dazzling fireworks display lights up the Burj Khalifa skyscraper as the Middle East rings in the New Year",
+   "text": "Stunning London New Year's Eve fireworks display rings in 2027",
    "source": "Mail",
    "sev": 1,
    "good": false
