@@ -1,10 +1,28 @@
 {
- "updated": "2027-01-02T00:00:19.275Z",
+ "updated": "2027-01-02T05:51:04.518Z",
  "headlines": [
+  {
+   "text": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "What we know about US and Israel's latest strikes on Iran",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
   {
    "text": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
    "source": "BBC",
    "sev": 3,
+   "good": false
+  },
+  {
+   "text": "We're hearing sirens and seeing flares: BBC reporter in Jerusalem",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
@@ -14,19 +32,13 @@
    "good": false
   },
   {
-   "text": "Energy bills rise for millions as price cap jumps by 26%",
+   "text": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
    "source": "BBC",
-   "sev": 2,
-   "good": false
+   "sev": 1,
+   "good": true
   },
   {
    "text": "Inside the Havana shipyard targeted by US strikes",
-   "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Cuba says drones targeted in US strikes were for 'defensive' use",
    "source": "BBC",
    "sev": 2,
    "good": false
@@ -50,28 +62,34 @@
    "good": false
   },
   {
-   "text": "Teen dies after car carrying seven people crashes",
-   "source": "BBC",
-   "sev": 5,
-   "good": false
-  },
-  {
    "text": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "source": "BBC",
    "sev": 6,
    "good": false
   },
   {
-   "text": "As war drags on, what are Russians' hopes and fears for 2027?",
+   "text": "How Pepsi lost its fizz in the soda wars",
    "source": "BBC",
-   "sev": 4,
+   "sev": 1,
    "good": false
   },
   {
-   "text": "In pictures: World rings in new year with spectacular celebrations",
+   "text": "I kept my new year's resolution all year - here's how I did it",
    "source": "BBC",
    "sev": 1,
-   "good": true
+   "good": false
+  },
+  {
+   "text": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
   },
   {
    "text": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
@@ -86,21 +104,33 @@
    "good": false
   },
   {
-   "text": "Weekly quiz: Which famous location does this puppy call his new home?",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Truck explosion in New York City injures eight people",
+   "text": "As war drags on, what are Russians' hopes and fears for 2027?",
    "source": "BBC",
    "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Littler to face Humphries in huge semi-final clash",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "source": "BBC",
+   "sev": 1,
    "good": false
   },
   {
    "text": "Five-year-old boy dies in parents' arms after developing sepsis",
    "source": "BBC",
    "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Truck explosion in New York City injures eight people",
+   "source": "BBC",
+   "sev": 4,
    "good": false
   },
   {
@@ -119,30 +149,6 @@
    "text": "Brazilian footballer dies after suffering head injury in training",
    "source": "BBC",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Two arrested after man dies in Slough triple stabbing",
-   "source": "BBC",
-   "sev": 6,
-   "good": false
-  },
-  {
-   "text": "New Year's Day parade brings colour to London",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "New video games and industry trends to watch in 2027",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-   "source": "BBC",
-   "sev": 1,
    "good": false
   },
   {
@@ -173,12 +179,6 @@
    "text": "Moyes 'knows Everton DNA' - but can he stop their slump?",
    "source": "BBC",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "My family received death threats - Calvert-Lewin",
-   "source": "BBC",
-   "sev": 4,
    "good": false
   },
   {
@@ -218,9 +218,9 @@
    "good": false
   },
   {
-   "text": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "text": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
    "source": "Guardian",
-   "sev": 5,
+   "sev": 6,
    "good": false
   },
   {
@@ -236,27 +236,9 @@
    "good": false
   },
   {
-   "text": "Outcry after Trump seeks use of cold war-era anti-communist law",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
    "text": "Nuclear plant could be built in south Wales without UK government signoff",
    "source": "Guardian",
    "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "GWR train drivers offered 18% pay rise and end to Sunday premium",
-   "source": "Guardian",
-   "sev": 1,
    "good": false
   },
   {
@@ -266,7 +248,25 @@
    "good": false
   },
   {
-   "text": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "text": "‘Exactly what Putin hopes for’: Ukraine fears loss of key allies as far right ascends in Europe",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Manhattan explosion linked to makeshift stove on truck injures eight",
+   "source": "Guardian",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "‘I wanted to change myself’: what’s behind China’s boom in weight-loss camps?",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -275,12 +275,6 @@
    "text": "‘You’d think I’m some kind of monster’: Green party’s Mothin Ali on being a rightwing target",
    "source": "Guardian",
    "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
-   "source": "Guardian",
-   "sev": 4,
    "good": false
   },
   {
@@ -296,7 +290,7 @@
    "good": false
   },
   {
-   "text": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire",
+   "text": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -315,6 +309,12 @@
   },
   {
    "text": "Black Box: The Chatbots | The Line | Episode 5",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -356,27 +356,27 @@
    "good": false
   },
   {
-   "text": "My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox",
+   "text": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
    "source": "Guardian",
-   "sev": 1,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "Live snow updates: Drivers are warned to stay home as New Year's Day swims and fun run are axed and major race meeting cancelled",
+   "text": "Drivers are warned to stay home as New Year's Day swims and fun run are axed and major race meeting cancelled",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Number of small-boat migrants claiming modern slavery surges 54 per cent in a year - amid fears thousands are trying to derail deportation flights",
-   "source": "Mail",
-   "sev": 3,
    "good": false
   },
   {
    "text": "Nigel Farage, 62, marries French girlfriend Laure Ferrari, 47, in surprise New Year ceremony",
    "source": "Mail",
    "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Number of small-boat migrants claiming modern slavery surges 54 per cent in a year - amid fears thousands are trying to derail deportation flights",
+   "source": "Mail",
+   "sev": 3,
    "good": false
   },
   {
