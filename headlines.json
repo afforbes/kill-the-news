@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T18:27:03.732Z",
+ "updated": "2027-01-02T00:00:19.275Z",
  "headlines": [
+  {
+   "text": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "source": "BBC",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Storm Eric brings snow and ice for parts of the UK",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
   {
    "text": "Energy bills rise for millions as price cap jumps by 26%",
    "source": "BBC",
@@ -14,31 +26,25 @@
    "good": false
   },
   {
+   "text": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "source": "BBC",
+   "sev": 2,
+   "good": false
+  },
+  {
    "text": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
-   "text": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+   "text": "Nigel Farage marries long-term partner Laure Ferrari",
    "source": "BBC",
-   "sev": 6,
+   "sev": 2,
    "good": false
   },
   {
-   "text": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "source": "BBC",
-   "sev": 3,
-   "good": false
-  },
-  {
-   "text": "In pictures: World rings in new year with spectacular celebrations",
-   "source": "BBC",
-   "sev": 1,
-   "good": true
-  },
-  {
-   "text": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "text": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
    "source": "BBC",
    "sev": 6,
    "good": false
@@ -50,21 +56,9 @@
    "good": false
   },
   {
-   "text": "Lifelong smoking ban for under-18s starts in UK",
+   "text": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "source": "BBC",
-   "sev": 2,
-   "good": false
-  },
-  {
-   "text": "Man arrested over attempted rape of girl, 14",
-   "source": "BBC",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-   "source": "BBC",
-   "sev": 3,
+   "sev": 6,
    "good": false
   },
   {
@@ -74,9 +68,21 @@
    "good": false
   },
   {
-   "text": "New consumer rules make it easier to cancel subscriptions",
+   "text": "In pictures: World rings in new year with spectacular celebrations",
    "source": "BBC",
    "sev": 1,
+   "good": true
+  },
+  {
+   "text": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+   "source": "BBC",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "source": "BBC",
+   "sev": 3,
    "good": false
   },
   {
@@ -86,33 +92,27 @@
    "good": true
   },
   {
-   "text": "Will I get the £100 energy payment and when will I receive it?",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The rising cost of running a marathon",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Truck explosion in New York City injures at least three",
+   "text": "Truck explosion in New York City injures eight people",
    "source": "BBC",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+   "text": "Five-year-old boy dies in parents' arms after developing sepsis",
    "source": "BBC",
-   "sev": 1,
+   "sev": 3,
    "good": false
   },
   {
-   "text": "Lana Del Rey reveals release date for two new albums",
+   "text": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
    "source": "BBC",
-   "sev": 1,
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Man arrested over attempted rape of girl, 14",
+   "source": "BBC",
+   "sev": 4,
    "good": false
   },
   {
@@ -129,12 +129,6 @@
   },
   {
    "text": "New Year's Day parade brings colour to London",
-   "source": "BBC",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "'Christmas ruined' after woman's car locked in car park",
    "source": "BBC",
    "sev": 1,
    "good": false
@@ -176,37 +170,37 @@
    "good": false
   },
   {
-   "text": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "text": "Moyes 'knows Everton DNA' - but can he stop their slump?",
    "source": "BBC",
    "sev": 1,
    "good": false
   },
   {
+   "text": "My family received death threats - Calvert-Lewin",
+   "source": "BBC",
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "What’s behind the rise of the ROM (ripped older man)?",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "I may not understand ‘mog-offs’ – but don’t teens have a right to be silly in public? | Gaby Hinsliff",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "The 52 must-see TV shows for 2027",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -218,21 +212,39 @@
    "good": false
   },
   {
+   "text": "I may not understand ‘mog-offs’ – but don’t teens have a right to be silly in public? | Gaby Hinsliff",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
+   "text": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "source": "Guardian",
+   "sev": 5,
+   "good": false
+  },
+  {
    "text": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
    "source": "Guardian",
    "sev": 2,
    "good": false
   },
   {
-   "text": "Nuclear plant could be built in south Wales without UK government signoff",
+   "text": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
    "source": "Guardian",
    "sev": 4,
    "good": false
   },
   {
-   "text": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "text": "Outcry after Trump seeks use of cold war-era anti-communist law",
    "source": "Guardian",
-   "sev": 6,
+   "sev": 4,
+   "good": false
+  },
+  {
+   "text": "Nuclear plant could be built in south Wales without UK government signoff",
+   "source": "Guardian",
+   "sev": 4,
    "good": false
   },
   {
@@ -243,18 +255,6 @@
   },
   {
    "text": "GWR train drivers offered 18% pay rise and end to Sunday premium",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Outcry after Trump seeks use of cold war-era anti-communist law",
-   "source": "Guardian",
-   "sev": 4,
-   "good": false
-  },
-  {
-   "text": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -284,7 +284,13 @@
    "good": false
   },
   {
-   "text": "‘Community is fundamental’: how to inspire young black people to give blood",
+   "text": "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
+   "source": "Guardian",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -296,25 +302,13 @@
    "good": false
   },
   {
+   "text": "‘Community is fundamental’: how to inspire young black people to give blood",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "A role in stone: British teenagers carve out futures in medieval building skills",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "What’s behind the rise of the ROM (ripped older man)?",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
-   "source": "Guardian",
-   "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Set small goals, start something new: how to make new year resolutions that stick, from the experts",
    "source": "Guardian",
    "sev": 1,
    "good": false
@@ -362,9 +356,39 @@
    "good": false
   },
   {
+   "text": "My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox",
+   "source": "Guardian",
+   "sev": 1,
+   "good": false
+  },
+  {
    "text": "Live snow updates: Drivers are warned to stay home as New Year's Day swims and fun run are axed and major race meeting cancelled",
    "source": "Mail",
    "sev": 1,
+   "good": false
+  },
+  {
+   "text": "Number of small-boat migrants claiming modern slavery surges 54 per cent in a year - amid fears thousands are trying to derail deportation flights",
+   "source": "Mail",
+   "sev": 3,
+   "good": false
+  },
+  {
+   "text": "Nigel Farage, 62, marries French girlfriend Laure Ferrari, 47, in surprise New Year ceremony",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Bettina Trump leads best dressed MAGA WAGs at Mar-a-Lago New Year's Eve party as Lara shows off her incredibly toned arms",
+   "source": "Mail",
+   "sev": 2,
+   "good": false
+  },
+  {
+   "text": "Hundreds turn up to non-existent New Year's fireworks display in Birmingham - after being fooled by fake adverts for THIRD year in a row",
+   "source": "Mail",
+   "sev": 2,
    "good": false
   },
   {
@@ -377,12 +401,6 @@
    "text": "Revealed: Russian woman, 23, wanted for hacking supermarket freezers across Europe",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Bettina Trump leads best dressed MAGA WAGs at Mar-a-Lago New Year's Eve party as Lara shows off her incredibly toned arms",
-   "source": "Mail",
-   "sev": 2,
    "good": false
   },
   {
@@ -404,12 +422,6 @@
    "good": false
   },
   {
-   "text": "Nigel Farage, 62, marries French girlfriend Laure Ferrari, 47, in surprise New Year ceremony",
-   "source": "Mail",
-   "sev": 2,
-   "good": false
-  },
-  {
    "text": "Teenager dies after car carrying seven people crashes in the early hours of New Year's Day - as police arrest five",
    "source": "Mail",
    "sev": 6,
@@ -419,12 +431,6 @@
    "text": "Ringing the changes! BT makes 10,000 iconic public pay phones free to use",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Number of small-boat migrants claiming modern slavery surges 54 per cent in a year - amid fears thousands are trying to derail deportation flights",
-   "source": "Mail",
-   "sev": 3,
    "good": false
   },
   {
@@ -449,12 +455,6 @@
    "text": "Nationwide blackouts could last up to FIVE days and cost £13billion",
    "source": "Mail",
    "sev": 1,
-   "good": false
-  },
-  {
-   "text": "Hundreds turn up to non-existent New Year's fireworks display in Birmingham - after being fooled by fake adverts for THIRD year in a row",
-   "source": "Mail",
-   "sev": 2,
    "good": false
   },
   {
